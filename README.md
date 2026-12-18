@@ -36,6 +36,8 @@ O abre `censosperu.Rproj` en RStudio y ejecuta los mismos scripts.
 
 ## Dashboard (Streamlit)
 
+**En línea:** https://censosperu.streamlit.app/
+
 Mapa interactivo del Perú con tres pestañas (2007, 2017 y 2025). La vista principal es por
 **departamento** (26 unidades: Lima Metropolitana va separada del resto de Lima y el Callao aparte),
 con **provincias** como nivel opcional (al elegir una provincia se lista el detalle de sus distritos). Al hacer clic en una unidad (o buscarla) el mapa se acerca a ella y se muestran sus
