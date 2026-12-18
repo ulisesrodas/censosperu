@@ -34,6 +34,20 @@ Rscript R/01_descargar_datos.R   # descarga las bases 2007 y 2017 (~1,2 GB)
 
 O abre `censosperu.Rproj` en RStudio y ejecuta los mismos scripts.
 
+## Dashboard (Streamlit)
+
+Dashboard con tres pestañas (2007, 2017 y 2025), indicadores por departamento (con Lima
+Metropolitana separada del resto de Lima) y detalle por provincia. Lee las tablas de
+`outputs/tables/`, así que no necesita las bases pesadas.
+
+```bash
+pip install -r dashboard/requirements.txt
+streamlit run dashboard/app.py
+```
+
+Para publicarlo gratis: en https://share.streamlit.io, conectar este repositorio y elegir
+`dashboard/app.py` como archivo principal.
+
 ## Fuentes de datos
 
 - **2007 y 2017:** bases completas (todo el universo censado) en formato REDATAM,
