@@ -36,9 +36,11 @@ O abre `censosperu.Rproj` en RStudio y ejecuta los mismos scripts.
 
 ## Dashboard (Streamlit)
 
-Dashboard con tres pestañas (2007, 2017 y 2025), indicadores por departamento (con Lima
-Metropolitana separada del resto de Lima) y detalle por provincia. Lee las tablas de
-`outputs/tables/`, así que no necesita las bases pesadas.
+Mapa interactivo del Perú por provincia, con tres pestañas (2007, 2017 y 2025). Al hacer clic
+en una provincia (o buscarla) se muestran sus indicadores frente al promedio nacional y la
+lista de sus distritos. Incluye un ranking por departamento con Lima Metropolitana separada.
+Lee las tablas de `outputs/tables/` y los límites de `dashboard/data/peru_provincias.geojson`,
+así que no necesita las bases pesadas.
 
 ```bash
 pip install -r dashboard/requirements.txt

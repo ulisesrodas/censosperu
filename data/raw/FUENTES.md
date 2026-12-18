@@ -13,6 +13,7 @@ Los archivos de datos no se suben a git. Para obtenerlos: `Rscript R/01_descarga
 | Archivo | Fuente | Notas |
 |---------|--------|-------|
 | `poblacion_total_2017_inei.csv` | INEI, *Perú: Crecimiento y distribución de la población total, 2017*, anexo: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1673/libro.pdf | Población censada y total (con omisión) por ubigeo. Extraída del PDF con `pdftotext`; 1.874 distritos; suma 29.381.884 censada y 31.237.385 total. |
+| `dashboard/data/peru_provincias.geojson` | Límites provinciales del Geoservidor MINAM, vía https://github.com/juaneladio/peru-geojson (`peru_provincial_simple.geojson` y `peru_distrital_simple.geojson`) | 196 provincias. Putumayo (creada en 2014) no estaba en la capa: se construyó con sus distritos 160109 y 160114 y se recortó de Maynas. Geometría simplificada (230 KB). |
 | `ubigeo_2025.csv` | API de geografía de censos2025.inei.gob.pe (`R/04_ubigeos_2025.R`) | 1.893 distritos con ubigeo. |
 
 Catálogo REDATAM 2007/2017: https://redatam.org/en/microdatos

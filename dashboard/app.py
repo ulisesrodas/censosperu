@@ -1,21 +1,26 @@
 """Dashboard de los censos de Perú 2007, 2017 y 2025.
 
-Lee las tablas distritales de outputs/tables/ (generadas con R/07_tabla_distrital.R),
-las agrega por departamento (con Lima Metropolitana separada) y por provincia, y
-recalcula los porcentajes sumando numeradores y denominadores.
+Mapa interactivo por provincia: al hacer clic en una provincia se muestran sus indicadores
+y los de sus distritos. Lee las tablas distritales de outputs/tables/ (R/07_tabla_distrital.R)
+y los límites provinciales de dashboard/data/peru_provincias.geojson.
 
 Ejecutar desde la raíz del proyecto:
     streamlit run dashboard/app.py
 """
 
+import json
 from pathlib import Path
 
 import pandas as pd
 import plotly.express as px
+import plotly.graph_objects as go
 import streamlit as st
 
-DIR_TABLAS = Path(__file__).resolve().parent.parent / "outputs" / "tables"
+RAIZ = Path(__file__).resolve().parent.parent
+DIR_TABLAS = RAIZ / "outputs" / "tables"
+GEOJSON = Path(__file__).resolve().parent / "data" / "peru_provincias.geojson"
 ANIOS = ["2007", "2017", "2025"]
+AZUL = "#1F4E79"
 
 DEPARTAMENTOS = {
     "01": "Amazonas", "02": "Áncash", "03": "Apurímac", "04": "Arequipa", "05": "Ayacucho",
@@ -28,13 +33,12 @@ DEPARTAMENTOS = {
 # Distritos de 2007 que hoy pertenecen a la provincia de Putumayo (creada en 2014 desde Maynas)
 PUTUMAYO_2007 = {"160109", "160114"}
 
-# Indicadores: etiqueta, numerador, denominador (None = valor absoluto)
+# Indicadores: etiqueta -> (numerador, denominador); denominador None = valor absoluto
 INDICADORES = {
-    "Población censada": ("pob_censada", None),
+    "% población rural": ("pob_rural", "pob_censada"),
     "% población de 0 a 14 años": ("pob_0_14", "pob_censada"),
     "% población de 15 a 64 años": ("pob_15_64", "pob_censada"),
     "% población de 65 años y más": ("pob_65_mas", "pob_censada"),
-    "% población rural": ("pob_rural", "pob_censada"),
     "% lengua materna indígena (3+ años)": ("pob_lengua_indigena", "pob_3_mas"),
     "% analfabetismo (15+ años)": ("pob_15_mas_analfabeta", "pob_15_mas"),
     "% con educación superior (25+ años)": ("pob_25_mas_superior", "pob_25_mas"),
@@ -45,10 +49,9 @@ INDICADORES = {
     "% viviendas sin electricidad por red pública": ("viv_sin_electricidad_red", "viv_particulares"),
     "% hogares con teléfono celular": ("hog_celular", "hogares"),
     "% hogares con internet": ("hog_internet", "hogares"),
+    "Población censada": ("pob_censada", None),
 }
-
-CONTEOS = sorted({c for num, den in INDICADORES.values() for c in (num, den) if c}
-                 | {"pob_total_con_omision"})
+CONTEOS = sorted({c for n, d in INDICADORES.values() for c in (n, d) if c} | {"pob_total_con_omision"})
 
 NOTAS_ANIO = {
     "2007": [
@@ -57,31 +60,38 @@ NOTAS_ANIO = {
         "suspendió por falta de garantías. El distrito no está en los datos de este año.",
         "Censo **de hecho**: se registró a cada persona donde durmió la noche anterior al censo.",
         "La población total con omisión de 2007 solo se publicó a nivel nacional (28.220.764) y "
-        "departamental, no por distrito ni provincia.",
-        "Putumayo (Loreto) se creó en 2014: aquí se reconstruye con sus distritos de 2007, que entonces "
-        "pertenecían a Maynas.",
+        "departamental.",
+        "Putumayo (Loreto) se creó en 2014: aquí se reconstruye con sus distritos de 2007.",
     ],
-    "2017": [
-        "Censo **de hecho**: se registró a cada persona donde durmió la noche anterior al censo.",
-    ],
+    "2017": ["Censo **de hecho**: se registró a cada persona donde durmió la noche anterior al censo."],
     "2025": [
         "Censo **de derecho**: se registró a cada persona donde vive habitualmente.",
         "Datos de los tabulados distritales del INEI (aún no hay microdatos).",
-        "Lengua materna: en 2025 se podía marcar más de una lengua; el dato es una aproximación.",
-        "Internet: se usa solo internet fijo, para que sea comparable con 2007 y 2017.",
+        "Lengua materna: se podía marcar más de una lengua; el dato es una aproximación.",
+        "Internet: solo internet fijo, para que sea comparable con 2007 y 2017.",
         "El % rural sube respecto a 2017; falta confirmar si cambió la clasificación urbano/rural.",
     ],
 }
 
 
-def fmt_num(x: float) -> str:
-    return f"{x:,.0f}".replace(",", ".")
+# ---------- Formato ----------
+def es_pct(ind: str) -> bool:
+    return INDICADORES[ind][1] is not None
 
 
-def fmt_pct(x: float) -> str:
-    return f"{x:.1f}".replace(".", ",") + " %"
+def fmt_num(x) -> str:
+    return "—" if pd.isna(x) else f"{x:,.0f}".replace(",", ".")
 
 
+def fmt_pct(x) -> str:
+    return "—" if pd.isna(x) else f"{x:.1f}".replace(".", ",") + " %"
+
+
+def fmt(ind: str, x) -> str:
+    return fmt_pct(x) if es_pct(ind) else fmt_num(x)
+
+
+# ---------- Datos ----------
 @st.cache_data
 def cargar(anio: str) -> pd.DataFrame:
     d = pd.read_csv(DIR_TABLAS / f"censo_{anio}_distrital.csv", dtype={"ubigeo": str},
@@ -98,129 +108,174 @@ def cargar(anio: str) -> pd.DataFrame:
 
 
 @st.cache_data
+def geo() -> dict:
+    return json.loads(GEOJSON.read_text(encoding="utf-8"))
+
+
+@st.cache_data
 def nombres_provincia() -> dict:
-    """Nombres de provincia de 2025 (los más recientes) para usarlos igual en los tres años."""
-    d = cargar("2025")
-    return d.groupby("cod_prov")["provincia"].first().to_dict()
+    """Nombres de provincia de 2025 para usarlos igual en los tres años."""
+    return cargar("2025").groupby("cod_prov")["provincia"].first().to_dict()
 
 
-def agregar(d: pd.DataFrame, claves: list) -> pd.DataFrame:
-    g = d.groupby(claves, as_index=False)[CONTEOS].sum(min_count=1)
-    for etiqueta, (num, den) in INDICADORES.items():
-        g[etiqueta] = g[num] if den is None else 100 * g[num] / g[den]
+def calcular(g: pd.DataFrame) -> pd.DataFrame:
+    for ind, (num, den) in INDICADORES.items():
+        g[ind] = g[num] if den is None else 100 * g[num] / g[den]
     return g
 
 
-def valor_nacional(d: pd.DataFrame, indicador: str) -> float:
-    num, den = INDICADORES[indicador]
-    return d[num].sum() if den is None else 100 * d[num].sum() / d[den].sum()
+def agregar(d: pd.DataFrame, claves: list) -> pd.DataFrame:
+    return calcular(d.groupby(claves, as_index=False)[CONTEOS].sum(min_count=1))
 
 
-def grafico_barras(tabla: pd.DataFrame, etiqueta: str, indicador: str, referencia: float,
-                   nombre_ref: str):
-    t = tabla.sort_values(indicador)
-    es_pct = INDICADORES[indicador][1] is not None
-    texto = t[indicador].map(fmt_pct if es_pct else fmt_num)
-    fig = px.bar(t, x=indicador, y=etiqueta, orientation="h", text=texto,
-                 color_discrete_sequence=["#1F4E79"])
-    fig.update_traces(textposition="outside", cliponaxis=False,
-                      hovertemplate="%{y}: %{text}<extra></extra>")
-    if es_pct:
-        fig.add_vline(x=referencia, line_dash="dash", line_color="#B23A2E",
-                      annotation_text=f"{nombre_ref}: {fmt_pct(referencia)}",
-                      annotation_position="top")
-    fig.update_layout(height=max(320, 26 * len(t) + 80), margin=dict(l=10, r=40, t=40, b=10),
-                      xaxis_title=None, yaxis_title=None, separators=",.")
+def total(d: pd.DataFrame) -> pd.Series:
+    return calcular(d[CONTEOS].sum(min_count=1).to_frame().T).iloc[0]
+
+
+# ---------- Componentes ----------
+def mapa(prov: pd.DataFrame, ind: str, seleccion: str | None) -> go.Figure:
+    # Mapa vectorial sin teselas externas: fondo blanco, solo los límites provinciales
+    fig = px.choropleth_map(
+        prov, geojson=geo(), locations="cod_prov", featureidkey="properties.cod_prov",
+        color=ind, color_continuous_scale="Blues", hover_name="Provincia",
+        custom_data=["texto", "region"], map_style="white-bg",
+        center={"lat": -9.3, "lon": -74.9}, zoom=4.55, opacity=0.95,
+    )
+    fig.update_traces(marker_line_color="white", marker_line_width=0.5,
+                      hovertemplate="<b>%{hovertext}</b> · %{customdata[1]}<br>%{customdata[0]}<extra></extra>")
+    if seleccion:
+        fila = prov[prov["cod_prov"] == seleccion]
+        fig.add_trace(go.Choroplethmap(
+            geojson=geo(), locations=fila["cod_prov"], featureidkey="properties.cod_prov",
+            z=[1] * len(fila), colorscale=[[0, "rgba(0,0,0,0)"], [1, "rgba(0,0,0,0)"]],
+            showscale=False, marker_line_color="#B23A2E", marker_line_width=3, hoverinfo="skip",
+        ))
+    fig.update_layout(
+        height=680, margin=dict(l=0, r=0, t=0, b=0), separators=",.",
+        coloraxis_colorbar=dict(title=None, orientation="h", y=-0.02, x=0.5, xanchor="center",
+                                len=0.6, thickness=10, ticksuffix=" %" if es_pct(ind) else ""),
+    )
     return fig
-
-
-def tabla_mostrar(tabla: pd.DataFrame, etiqueta: str) -> pd.DataFrame:
-    cols = [etiqueta, "pob_censada", "pob_total_con_omision"] + \
-           [k for k, (_, den) in INDICADORES.items() if den is not None]
-    t = tabla[cols].rename(columns={"pob_censada": "Población censada",
-                                    "pob_total_con_omision": "Población total (con omisión)"})
-    return t.sort_values(etiqueta)
 
 
 def nota_carmen_alto(anio: str, d: pd.DataFrame):
     if anio == "2007":
         st.warning(
-            "**Huamanga sin Carmen Alto.** En 2007 no se censó el distrito de Carmen Alto, que en "
-            "2017 tenía el 10 % de la población de Huamanga. Por eso la provincia aparece más pequeña "
-            "este año: al comparar su crecimiento con 2017 o 2025, réstale Carmen Alto a esos años "
-            "(con los datos tal cual Huamanga crece 27,5 % entre 2007 y 2017; sin Carmen Alto, 14,7 %)."
+            "**Huamanga sin Carmen Alto.** En 2007 no se censó Carmen Alto, que en 2017 tenía el 10 % "
+            "de la población de Huamanga. Al comparar con 2017 o 2025, réstale Carmen Alto a esos años "
+            "(tal cual, Huamanga crece 27,5 % entre 2007 y 2017; sin Carmen Alto, 14,7 %)."
         )
     else:
         ca = d.loc[d["ubigeo"] == "050104", "pob_censada"].sum()
         hua = d.loc[d["cod_prov"] == "0501", "pob_censada"].sum()
         st.info(
-            f"**Huamanga incluye Carmen Alto** ({fmt_num(ca)} habitantes, {fmt_pct(100 * ca / hua)} "
-            "de la provincia), que no se censó en 2007. Para comparar el crecimiento de Huamanga con "
-            "2007, réstale Carmen Alto."
+            f"**Huamanga incluye Carmen Alto** ({fmt_num(ca)} hab., {fmt_pct(100 * ca / hua)} de la "
+            "provincia), que no se censó en 2007. Para comparar con 2007, réstalo."
         )
 
 
-def pestania(anio: str, indicador: str):
-    d = cargar(anio)
+def panel(anio: str, d: pd.DataFrame, prov: pd.DataFrame, ind: str, seleccion: str | None):
+    peru = total(d)
+    if seleccion:
+        fila = prov[prov["cod_prov"] == seleccion].iloc[0]
+        st.markdown(f"### {fila['Provincia']}")
+        st.caption(f"Provincia · {fila['region']}")
+        datos = fila
+    else:
+        st.markdown("### Perú")
+        st.caption("Haz clic en una provincia del mapa o búscala abajo.")
+        datos = peru
 
-    with st.expander("Notas de este censo", expanded=(anio == "2007")):
+    c1, c2 = st.columns(2)
+    delta = None
+    if seleccion and es_pct(ind):
+        delta = f"{datos[ind] - peru[ind]:+.1f} pp vs. Perú".replace(".", ",")
+    c1.metric(ind, fmt(ind, datos[ind]), delta, delta_color="off")
+    c2.metric("Población censada", fmt_num(datos["pob_censada"]))
+    if seleccion == "0501":
+        nota_carmen_alto(anio, d)
+
+    comp = pd.DataFrame({
+        "Indicador": [i for i in INDICADORES if es_pct(i)],
+        "Selección" if seleccion else "Perú": [fmt_pct(datos[i]) for i in INDICADORES if es_pct(i)],
+    })
+    if seleccion:
+        comp["Perú"] = [fmt_pct(peru[i]) for i in INDICADORES if es_pct(i)]
+    st.dataframe(comp, hide_index=True, use_container_width=True, height=35 * (len(comp) + 1) + 2)
+
+    if seleccion:
+        dist = calcular(d[d["cod_prov"] == seleccion].copy())
+        tabla = pd.DataFrame({"Distrito": dist["distrito"],
+                              "Población": dist["pob_censada"].map(fmt_num),
+                              ind: dist[ind].map(lambda x: fmt(ind, x))})
+        st.markdown(f"**Distritos ({len(tabla)})**")
+        st.dataframe(tabla.sort_values("Distrito"), hide_index=True, use_container_width=True)
+
+
+def pestania(anio: str, ind: str):
+    d = cargar(anio)
+    prov = agregar(d, ["cod_prov", "region"])
+    prov["Provincia"] = prov["cod_prov"].map(nombres_provincia())
+    prov["texto"] = prov[ind].map(lambda x: fmt(ind, x))
+
+    titulo_notas = "Notas de este censo" + (" · Carmen Alto no se censó" if anio == "2007" else "")
+    with st.expander(titulo_notas):
         for n in NOTAS_ANIO[anio]:
             st.markdown(f"- {n}")
 
-    c1, c2, c3 = st.columns(3)
-    c1.metric("Población censada", fmt_num(d["pob_censada"].sum()))
-    total = d["pob_total_con_omision"].sum(min_count=1)
-    if anio == "2007":
-        c2.metric("Población total con omisión (solo dato nacional)", "28.220.764")
-    else:
-        c2.metric("Población total con omisión", fmt_num(total))
-    c3.metric("Provincias", d["cod_prov"].nunique())
+    clave_sel = f"sel_{anio}"
+    clave_mapa_previa = f"mapa_previo_{anio}"
+    opciones = ["Perú (todas)"] + sorted(
+        prov["cod_prov"], key=lambda c: nombres_provincia().get(c, ""))
+    etiquetas = {c: f"{nombres_provincia().get(c, c)} ({prov.set_index('cod_prov').at[c, 'region']})"
+                 for c in opciones[1:]}
 
-    nacional = valor_nacional(d, indicador)
+    izq, der = st.columns([3, 2], gap="large")
+    with izq:
+        seleccion = st.session_state.get(clave_sel)
+        seleccion = None if seleccion in (None, "Perú (todas)") else seleccion
+        evento = st.plotly_chart(mapa(prov, ind, seleccion), use_container_width=True,
+                                 on_select="rerun", selection_mode="points", key=f"mapa_{anio}",
+                                 config={"displayModeBar": False, "scrollZoom": True})
+        puntos = evento.selection.points if evento and evento.selection else []
+        clic = puntos[0].get("location") if puntos else None
+        # Solo aplicar el clic si es nuevo (si no, el selector manda)
+        if clic and clic != st.session_state.get(clave_mapa_previa):
+            st.session_state[clave_mapa_previa] = clic
+            st.session_state[clave_sel] = clic
+            st.rerun()
+    with der:
+        st.selectbox("Buscar provincia", opciones, key=clave_sel,
+                     format_func=lambda c: etiquetas.get(c, c))
+        panel(anio, d, prov, ind, seleccion)
 
-    st.subheader(f"{indicador} por departamento")
-    st.caption("Lima Metropolitana (provincia de Lima) se muestra separada del resto del departamento de Lima.")
-    reg = agregar(d, ["region"])
-    st.plotly_chart(grafico_barras(reg, "region", indicador, nacional, "Perú"),
-                    use_container_width=True, key=f"reg_{anio}")
-    with st.expander("Ver tabla por departamento"):
-        st.dataframe(tabla_mostrar(reg, "region").rename(columns={"region": "Departamento"}),
-                     hide_index=True, use_container_width=True)
-
-    st.subheader(f"{indicador} por provincia")
-    regiones = sorted(reg["region"])
-    region = st.selectbox("Departamento", regiones, key=f"sel_{anio}",
-                          index=regiones.index("Ayacucho"))
-    sub = d[d["region"] == region]
-    prov = agregar(sub, ["cod_prov"])
-    prov["Provincia"] = prov["cod_prov"].map(nombres_provincia())
-    if region == "Ayacucho":
-        nota_carmen_alto(anio, d)
-    ref = valor_nacional(sub, indicador)
-    st.plotly_chart(grafico_barras(prov, "Provincia", indicador, ref, region),
-                    use_container_width=True, key=f"prov_{anio}")
-    with st.expander("Ver tabla por provincia"):
-        st.dataframe(tabla_mostrar(prov, "Provincia"), hide_index=True, use_container_width=True)
+    with st.expander("Ranking por departamento (Lima Metropolitana separada)"):
+        reg = agregar(d, ["region"]).sort_values(ind)
+        fig = px.bar(reg, x=ind, y="region", orientation="h",
+                     text=reg[ind].map(lambda x: fmt(ind, x)), color_discrete_sequence=[AZUL])
+        fig.update_traces(textposition="outside", cliponaxis=False, hoverinfo="skip")
+        fig.update_layout(height=26 * len(reg) + 60, margin=dict(l=0, r=40, t=10, b=0),
+                          xaxis_title=None, yaxis_title=None, separators=",.")
+        st.plotly_chart(fig, use_container_width=True, key=f"ranking_{anio}",
+                        config={"displayModeBar": False})
 
 
-st.set_page_config(page_title="Censos del Perú 2007, 2017 y 2025", layout="wide")
-st.title("Censos del Perú 2007, 2017 y 2025")
+# ---------- Página ----------
+st.set_page_config(page_title="Censos del Perú", layout="wide", initial_sidebar_state="collapsed")
 st.markdown(
-    "Indicadores comparables por **departamento** y **provincia**. Los porcentajes se calculan "
-    "sumando los conteos de los distritos. Elige el indicador en el panel lateral."
-)
+    "<style>.block-container{padding-top:1.5rem;padding-bottom:1rem;max-width:1400px}"
+    "h1{font-size:1.8rem !important}</style>", unsafe_allow_html=True)
 
-with st.sidebar:
-    indicador = st.selectbox("Indicador", list(INDICADORES), index=4)
-    st.markdown("---")
-    st.markdown(
-        "**Fuentes**\n\n"
-        "- 2007 y 2017: bases REDATAM completas (CELADE/CEPAL, validadas por el INEI).\n"
-        "- 2025: tabulados distritales del INEI.\n\n"
-        "Detalle de variables y advertencias en el repositorio "
-        "([docs](https://github.com/ulisesrodas/censosperu/tree/main/docs))."
-    )
+st.title("Censos del Perú 2007 · 2017 · 2025")
+indicador = st.selectbox("Indicador", list(INDICADORES), label_visibility="collapsed")
 
 for tab, anio in zip(st.tabs(ANIOS), ANIOS):
     with tab:
         pestania(anio, indicador)
+
+st.caption(
+    "Fuentes: 2007 y 2017, bases REDATAM completas (CELADE/CEPAL, validadas por el INEI); 2025, "
+    "tabulados distritales del INEI. Límites provinciales: Geoservidor MINAM (vía "
+    "github.com/juaneladio/peru-geojson). Porcentajes calculados sumando los conteos de los distritos. "
+    "[Documentación](https://github.com/ulisesrodas/censosperu/tree/main/docs)"
+)
