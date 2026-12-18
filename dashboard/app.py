@@ -86,20 +86,6 @@ NOTAS_ANIO = {
 }
 
 
-NOTAS_MAPA_DISTRITAL = {
-    "2007": [
-        "**Mapa distrital:** se usan los límites censales actuales del INEI. Los 54 distritos creados "
-        "después de 2007 se dibujan unidos al distrito del que se separaron, que es como existían ese año.",
-        "La zona de Satipo registrada como \"Temporal por límites\" (23.228 personas) no tiene polígono: "
-        "cuenta en los totales, pero no aparece en el mapa.",
-    ],
-    "2017": ["**Mapa distrital:** los 16 distritos creados después de 2017 se dibujan unidos al "
-             "distrito del que se separaron."],
-    "2025": ["**Mapa distrital:** Sangani, Alto Trujillo y Santa Rosa de Loreto, creados muy "
-             "recientemente, aún no tienen polígono: cuentan en los totales, pero no aparecen en el mapa."],
-}
-
-
 # ---------- Formato ----------
 def es_pct(ind: str) -> bool:
     return INDICADORES[ind][1] is not None
@@ -134,10 +120,9 @@ def cargar(anio: str) -> pd.DataFrame:
 
 
 @st.cache_data
-def geo(nivel: str, anio: str) -> dict:
-    """Límites: departamentos y provincias (iguales en los tres años) o distritos del censo elegido."""
-    archivo = {"Departamentos": GEOJSON.parent / "peru_departamentos.geojson", "Provincias": GEOJSON,
-               "Distritos": GEOJSON.parent / f"distritos_{anio}.geojson"}[nivel]
+def geo(nivel: str) -> dict:
+    """Límites de departamentos o provincias (iguales en los tres años)."""
+    archivo = GEOJSON.parent / "peru_departamentos.geojson" if nivel == "Departamentos" else GEOJSON
     return json.loads(archivo.read_text(encoding="utf-8"))
 
 
@@ -162,26 +147,21 @@ def total(d: pd.DataFrame) -> pd.Series:
 
 
 # Propiedad del GeoJSON que identifica cada unidad
-CLAVE = {"Departamentos": "region", "Provincias": "cod_prov", "Distritos": "ubigeo"}
+CLAVE = {"Departamentos": "region", "Provincias": "cod_prov"}
 
 
 def unidades(d: pd.DataFrame, nivel: str, ind: str) -> pd.DataFrame:
-    """Tabla de departamentos, provincias o distritos con columnas comunes: codigo, nombre, contexto."""
+    """Tabla de departamentos o provincias con columnas comunes: codigo, nombre, contexto."""
     if nivel == "Departamentos":
         u = agregar(d, ["region"])
         u["codigo"] = u["region"]
         u["nombre"] = u["region"]
         u["contexto"] = "Perú"
-    elif nivel == "Provincias":
+    else:
         u = agregar(d, ["cod_prov", "region"])
         u["codigo"] = u["cod_prov"]
         u["nombre"] = u["cod_prov"].map(nombres_provincia())
         u["contexto"] = u["region"]
-    else:
-        u = calcular(d.copy())
-        u["codigo"] = u["ubigeo"]
-        u["nombre"] = u["distrito"]
-        u["contexto"] = u["cod_prov"].map(nombres_provincia()) + ", " + u["region"]
     u["texto"] = u[ind].map(lambda x: fmt(ind, x))
     return u
 
@@ -210,8 +190,8 @@ def encuadre(g: dict, nivel: str, codigo: str | None) -> tuple[dict, float]:
 
 
 # ---------- Componentes ----------
-def mapa(u: pd.DataFrame, nivel: str, anio: str, ind: str, seleccion: str | None) -> go.Figure:
-    g = geo(nivel, anio)
+def mapa(u: pd.DataFrame, nivel: str, ind: str, seleccion: str | None) -> go.Figure:
+    g = geo(nivel)
     clave = f"properties.{CLAVE[nivel]}"
     centro, zoom = encuadre(g, nivel, seleccion)
     # Mapa vectorial sin teselas externas: fondo blanco, solo los límites
@@ -221,17 +201,8 @@ def mapa(u: pd.DataFrame, nivel: str, anio: str, ind: str, seleccion: str | None
         custom_data=["texto", "contexto"], map_style="white-bg",
         center=centro, zoom=zoom, opacity=0.95,
     )
-    fig.update_traces(marker_line_color="white", marker_line_width={"Departamentos": 1, "Provincias": 0.5}.get(nivel, 0.2),
+    fig.update_traces(marker_line_color="white", marker_line_width=1 if nivel == "Departamentos" else 0.5,
                       hovertemplate="<b>%{hovertext}</b> · %{customdata[1]}<br>%{customdata[0]}<extra></extra>")
-    # Polígonos sin dato ese año (p. ej. Carmen Alto en 2007), en gris
-    sin_dato = [f["properties"]["ubigeo"] for f in g["features"]
-                if nivel == "Distritos" and not f["properties"].get("con_dato", True)]
-    if sin_dato:
-        fig.add_trace(go.Choroplethmap(
-            geojson=g, locations=sin_dato, featureidkey=clave, z=[0] * len(sin_dato),
-            colorscale=[[0, "#D9D9D9"], [1, "#D9D9D9"]], showscale=False, marker_line_width=0.2,
-            hovertemplate="<b>Carmen Alto</b><br>No se censó en 2007<extra></extra>",
-        ))
     if seleccion:
         fig.add_trace(go.Choroplethmap(
             geojson=g, locations=[seleccion], featureidkey=clave, z=[1],
@@ -267,13 +238,11 @@ def panel(anio: str, d: pd.DataFrame, u: pd.DataFrame, nivel: str, ind: str, sel
     fila = u[u["codigo"] == seleccion].iloc[0] if seleccion else None
     if fila is not None:
         st.markdown(f"### {fila['nombre']}")
-        st.caption({"Departamentos": "Departamento", "Provincias": "Provincia · " + fila["contexto"],
-                    "Distritos": "Distrito · " + fila["contexto"]}[nivel])
+        st.caption("Departamento" if nivel == "Departamentos" else "Provincia · " + fila["contexto"])
         datos = fila
     else:
         st.markdown("### Perú")
-        unidad = {"Departamentos": "un departamento", "Provincias": "una provincia",
-                  "Distritos": "un distrito"}[nivel]
+        unidad = "un departamento" if nivel == "Departamentos" else "una provincia"
         st.caption(f"Haz clic en {unidad} del mapa o búscalo arriba.")
         datos = peru
 
@@ -284,9 +253,7 @@ def panel(anio: str, d: pd.DataFrame, u: pd.DataFrame, nivel: str, ind: str, sel
     c1.metric(ind, fmt(ind, datos[ind]), delta, delta_color="off")
     c2.metric("Población censada", fmt_num(datos["pob_censada"]))
 
-    cod_prov = None
-    if fila is not None and nivel != "Departamentos":
-        cod_prov = fila["codigo"] if nivel == "Provincias" else fila["cod_prov"]
+    cod_prov = fila["codigo"] if fila is not None and nivel == "Provincias" else None
     if cod_prov == "0501" or (fila is not None and fila["codigo"] == "Ayacucho"):
         nota_carmen_alto(anio, d)
 
@@ -294,9 +261,6 @@ def panel(anio: str, d: pd.DataFrame, u: pd.DataFrame, nivel: str, ind: str, sel
     comp = pd.DataFrame({"% de…": [CORTOS[i] for i in pcts]})
     if fila is not None:
         comp[fila["nombre"]] = [fmt_pct(datos[i]) for i in pcts]
-        if nivel == "Distritos":
-            provincia = total(d[d["cod_prov"] == cod_prov])
-            comp["Provincia"] = [fmt_pct(provincia[i]) for i in pcts]
     comp["Perú"] = [fmt_pct(peru[i]) for i in pcts]
     st.dataframe(comp, hide_index=True, width="stretch", height=35 * (len(comp) + 1) + 2)
 
@@ -325,13 +289,10 @@ def pestania(anio: str, ind: str, nivel: str):
     with st.expander(titulo_notas):
         for n in NOTAS_ANIO[anio]:
             st.markdown(f"- {n}")
-        if nivel == "Distritos":
-            for n in NOTAS_MAPA_DISTRITAL[anio]:
-                st.markdown(f"- {n}")
 
     clave_sel = f"sel_{nivel}_{anio}"
     clave_mapa_previa = f"mapa_previo_{nivel}_{anio}"
-    singular = {"Departamentos": "departamento", "Provincias": "provincia", "Distritos": "distrito"}[nivel]
+    singular = "departamento" if nivel == "Departamentos" else "provincia"
     u_orden = u.sort_values(["nombre", "contexto"])
     opciones = ["Perú (todo)"] + list(u_orden["codigo"])
     if nivel == "Departamentos":
@@ -343,7 +304,7 @@ def pestania(anio: str, ind: str, nivel: str):
     with izq:
         seleccion = st.session_state.get(clave_sel)
         seleccion = None if seleccion in (None, "Perú (todo)") else seleccion
-        evento = st.plotly_chart(mapa(u, nivel, anio, ind, seleccion), width="stretch",
+        evento = st.plotly_chart(mapa(u, nivel, ind, seleccion), width="stretch",
                                  on_select="rerun", selection_mode="points",
                                  key=f"mapa_{nivel}_{anio}",
                                  config={"displayModeBar": False, "scrollZoom": True})
@@ -379,7 +340,7 @@ st.markdown(
 st.title("Censos del Perú 2007 · 2017 · 2025")
 c_ind, c_niv = st.columns([3, 2])
 indicador = c_ind.selectbox("Indicador", list(INDICADORES), label_visibility="collapsed")
-nivel = c_niv.segmented_control("Nivel", ["Departamentos", "Provincias", "Distritos"],
+nivel = c_niv.segmented_control("Nivel", ["Departamentos", "Provincias"],
                                 default="Departamentos", label_visibility="collapsed") or "Departamentos"
 
 for tab, anio in zip(st.tabs(ANIOS), ANIOS):
@@ -389,8 +350,7 @@ for tab, anio in zip(st.tabs(ANIOS), ANIOS):
 st.caption(
     "Fuentes: 2007 y 2017, bases REDATAM completas (CELADE/CEPAL, validadas por el INEI); 2025, "
     "tabulados distritales del INEI. Departamentos: Lima Metropolitana (provincia de Lima) separada "
-    "del resto de Lima. Límites distritales: límites censales del INEI "
-    "(vía github.com/swamperu/peru-ugel-geojson); provinciales: Geoservidor MINAM "
+    "del resto de Lima. Límites provinciales: Geoservidor MINAM "
     "(vía github.com/juaneladio/peru-geojson). Porcentajes calculados sumando los conteos de los "
     "distritos. [Documentación](https://github.com/ulisesrodas/censosperu/tree/main/docs)"
 )
