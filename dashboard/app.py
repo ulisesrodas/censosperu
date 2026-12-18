@@ -258,11 +258,23 @@ def panel(anio: str, d: pd.DataFrame, u: pd.DataFrame, nivel: str, ind: str, sel
         nota_carmen_alto(anio, d)
 
     pcts = [i for i in INDICADORES if es_pct(i)]
-    comp = pd.DataFrame({"% de…": [CORTOS[i] for i in pcts]})
+    # La fila del indicador que muestra el mapa va marcada con ●
+    comp = pd.DataFrame({"% de…": [("● " if i == ind else "") + CORTOS[i] for i in pcts]})
     if fila is not None:
         comp[fila["nombre"]] = [fmt_pct(datos[i]) for i in pcts]
     comp["Perú"] = [fmt_pct(peru[i]) for i in pcts]
-    st.dataframe(comp, hide_index=True, width="stretch", height=35 * (len(comp) + 1) + 2)
+    st.caption("Haz clic en una fila para verla en el mapa.")
+    clave_tabla = f"tabla_{nivel}_{anio}"
+    evento = st.dataframe(comp, hide_index=True, width="stretch", height=35 * (len(comp) + 1) + 2,
+                          on_select="rerun", selection_mode="single-row", key=clave_tabla)
+    filas = evento.selection.rows if evento and evento.selection else []
+    elegido = pcts[filas[0]] if filas else None
+    # Solo aplicar si la fila elegida es nueva (si no, manda el menú de indicadores)
+    if elegido and elegido != st.session_state.get(f"{clave_tabla}_previa"):
+        st.session_state[f"{clave_tabla}_previa"] = elegido
+        if elegido != ind:
+            st.session_state["indicador_pendiente"] = elegido
+            st.rerun()
 
     if fila is not None and nivel == "Departamentos":
         pv = agregar(d[d["region"] == fila["codigo"]], ["cod_prov"])
@@ -302,6 +314,7 @@ def pestania(anio: str, ind: str, nivel: str):
 
     izq, der = st.columns([3, 2], gap="large")
     with izq:
+        st.markdown(f"**{ind}** · {anio}")
         seleccion = st.session_state.get(clave_sel)
         seleccion = None if seleccion in (None, "Perú (todo)") else seleccion
         evento = st.plotly_chart(mapa(u, nivel, ind, seleccion), width="stretch",
@@ -339,7 +352,10 @@ st.markdown(
 
 st.title("Censos del Perú 2007 · 2017 · 2025")
 c_ind, c_niv = st.columns([3, 2])
-indicador = c_ind.selectbox("Indicador", list(INDICADORES), label_visibility="collapsed")
+if "indicador_pendiente" in st.session_state:
+    st.session_state["indicador"] = st.session_state.pop("indicador_pendiente")
+indicador = c_ind.selectbox("Indicador", list(INDICADORES), key="indicador",
+                            label_visibility="collapsed")
 nivel = c_niv.segmented_control("Nivel", ["Departamentos", "Provincias"],
                                 default="Departamentos", label_visibility="collapsed") or "Departamentos"
 

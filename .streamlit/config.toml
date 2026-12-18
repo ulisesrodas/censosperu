@@ -1,0 +1,4 @@
+# Tema claro fijo: el mapa usa fondo blanco y se ve mejor sobre una página clara
+[theme]
+base = "light"
+primaryColor = "#1F4E79"
