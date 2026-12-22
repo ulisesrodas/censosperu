@@ -48,7 +48,8 @@ Mapa interactivo del Perú con dos páginas:
 - **Censos**: indicadores comparables de los censos 2007, 2017 y 2025.
 
 Ambas se ven por **departamento** (26 unidades: Lima Metropolitana separada del resto de Lima y el
-Callao aparte) o por **provincia**; al elegir una unidad el mapa se acerca y se muestra el detalle
+Callao aparte) o por **provincia**; la de Fuerza Popular también por **distrito**, con el resultado
+de cada uno; al elegir una unidad el mapa se acerca y se muestra el detalle
 de sus provincias o distritos. Los límites departamentales se generan con
 `dashboard/preparar_departamentos.py` (ver `data/raw/FUENTES.md`).
 

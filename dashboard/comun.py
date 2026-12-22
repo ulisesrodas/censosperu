@@ -22,7 +22,7 @@ DEPARTAMENTOS = {
 PUTUMAYO_ANTIGUO = {"160109", "160114"}
 
 # Propiedad del GeoJSON que identifica cada unidad
-CLAVE = {"Departamentos": "region", "Provincias": "cod_prov"}
+CLAVE = {"Departamentos": "region", "Provincias": "cod_prov", "Distritos": "ubigeo"}
 
 
 def agregar_territorio(d: pd.DataFrame) -> pd.DataFrame:
@@ -39,9 +39,10 @@ def agregar_territorio(d: pd.DataFrame) -> pd.DataFrame:
 
 @st.cache_data
 def geo(nivel: str) -> dict:
-    """Límites de departamentos o provincias."""
-    archivo = DIR / "data" / ("peru_departamentos.geojson" if nivel == "Departamentos"
-                              else "peru_provincias.geojson")
+    """Límites de departamentos, provincias o distritos (límites censales del INEI de 2017)."""
+    archivo = DIR / "data" / {"Departamentos": "peru_departamentos.geojson",
+                              "Provincias": "peru_provincias.geojson",
+                              "Distritos": "peru_distritos.geojson"}[nivel]
     return json.loads(archivo.read_text(encoding="utf-8"))
 
 
@@ -51,6 +52,12 @@ def nombres_provincia() -> dict:
     d = pd.read_csv(DIR_TABLAS / "censo_2025_distrital.csv", dtype={"ubigeo": str},
                     encoding="utf-8-sig")
     return d.groupby(d["ubigeo"].str[:4])["provincia"].first().to_dict()
+
+
+def solo(g: dict, nivel: str, codigo: str) -> dict:
+    """GeoJSON con una sola unidad (para resaltar la selección sin repetir todos los límites)."""
+    return {"type": "FeatureCollection",
+            "features": [f for f in g["features"] if f["properties"][CLAVE[nivel]] == codigo]}
 
 
 def encuadre(g: dict, nivel: str, codigo: str | None) -> tuple[dict, float]:
@@ -74,7 +81,7 @@ def encuadre(g: dict, nivel: str, codigo: str | None) -> tuple[dict, float]:
     ancho, alto = max(max(xs) - min(xs), 0.02), max(max(ys) - min(ys), 0.02)
     # MapLibre: el mundo mide 512 * 2^zoom píxeles; el mapa ~760 x 680 px
     zoom = min(math.log2(760 * 360 / (512 * ancho)), math.log2(680 * 170 / (512 * alto)))
-    zoom -= 0.7 if nivel == "Departamentos" else 1.5
+    zoom -= {"Departamentos": 0.7, "Provincias": 1.5, "Distritos": 2.6}[nivel]
     return {"lat": (min(ys) + max(ys)) / 2, "lon": (min(xs) + max(xs)) / 2}, max(4.55, min(zoom, 11))
 
 
