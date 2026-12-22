@@ -350,16 +350,6 @@ def pestania(d: pd.DataFrame, tab: str, nivel: str):
         else:
             panel(d, u, nivel, tab, seleccion)
 
-    with st.expander("Ranking por departamento (Lima Metropolitana separada)"):
-        reg = resumir(d, ["region"], tab).sort_values("pct")
-        fig = px.bar(reg, x="pct", y="region", orientation="h", text=reg["pct"].map(fmt_pct),
-                     color_discrete_sequence=[NARANJA], range_x=[0, 105])
-        fig.update_traces(textposition="outside", cliponaxis=False, hoverinfo="skip")
-        fig.update_layout(height=26 * len(reg) + 60, margin=dict(l=0, r=40, t=10, b=0),
-                          xaxis_title=None, yaxis_title=None, separators=",.")
-        st.plotly_chart(fig, width="stretch", key=f"fp_ranking_{nivel}_{tab}",
-                        config={"displayModeBar": False})
-
 
 # ---------- Página ----------
 st.title("Fuerza Popular · primera vuelta 2011 · 2016 · 2021")
