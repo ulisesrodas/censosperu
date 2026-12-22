@@ -60,6 +60,35 @@ streamlit run dashboard/app.py
 Para publicarlo gratis: en https://share.streamlit.io, conectar este repositorio y elegir
 `dashboard/app.py` como archivo principal.
 
+## Trabajar en R desde el navegador (Posit Cloud)
+
+Posit Cloud (https://posit.cloud) ofrece RStudio en el navegador, así que el proyecto se puede
+trabajar desde cualquier dispositivo sin instalar nada.
+
+1. Entrar a https://posit.cloud (se puede usar la cuenta de GitHub).
+2. **New Project → New Project from Git Repository** y pegar
+   `https://github.com/ulisesrodas/censosperu`.
+3. En la consola de R:
+   ```r
+   source("R/08_cargar_datos.R")
+   fp  <- cargar_fp()           # Fuerza Popular por distrito (2011, 2016, 2021)
+   c25 <- cargar_censo(2025)    # censo por distrito (2007, 2017 o 2025)
+   resumen_fp(fp, region)       # % de distritos donde ganó FP, por departamento
+   ```
+
+`R/08_cargar_datos.R` solo usa las tablas finales que ya están en el repositorio (pocos MB). No
+conviene ejecutar `R/01_descargar_datos.R` en el plan gratuito: las bases originales ocupan unos
+3,8 GB y el plan tiene poca memoria y unas 25 horas de uso al mes.
+
+**Para subir cambios a GitHub desde Posit Cloud** hace falta un token personal (una sola vez):
+```r
+install.packages(c("usethis", "gitcreds"))
+usethis::create_github_token()   # abre GitHub para crear el token; copiarlo
+gitcreds::gitcreds_set()         # pegar el token cuando lo pida
+```
+Después se usa la pestaña **Git** de RStudio (Commit y Push). Cada cambio que llega a la rama
+`main` actualiza también el dashboard publicado.
+
 ## Fuentes de datos
 
 - **2007 y 2017:** bases completas (todo el universo censado) en formato REDATAM,
