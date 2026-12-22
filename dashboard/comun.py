@@ -48,8 +48,8 @@ def geo(nivel: str) -> dict:
 
 @st.cache_data
 def nombres_provincia() -> dict:
-    """Nombres de provincia del censo 2025 (196 provincias)."""
-    d = pd.read_csv(DIR_TABLAS / "censo_2025_distrital.csv", dtype={"ubigeo": str},
+    """Nombres de provincia (196), tomados de la tabla de resultados por distrito."""
+    d = pd.read_csv(DIR_TABLAS / "fp_resultados_distrital.csv", dtype={"ubigeo": str},
                     encoding="utf-8-sig")
     return d.groupby(d["ubigeo"].str[:4])["provincia"].first().to_dict()
 

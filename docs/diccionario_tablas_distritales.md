@@ -1,5 +1,8 @@
 # Diccionario de las tablas distritales por censo
 
+> **Nota:** estas tablas ya no están en el repositorio. Se pueden regenerar con
+> `Rscript R/01_descargar_datos.R` y `Rscript R/07_tabla_distrital.R`.
+
 Archivos (uno por censo, mismas 40 columnas, una fila por distrito):
 
 | Archivo | Distritos | Fuente |

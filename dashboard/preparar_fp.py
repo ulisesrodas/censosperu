@@ -8,8 +8,8 @@ Entrada:
 
 Salida: outputs/tables/fp_resultados_distrital.csv
 
-Los nombres de departamento, provincia y distrito se toman de las tablas del censo (con tildes y
-eñes correctas), porque en el archivo original la Ñ aparece dañada.
+Los nombres de departamento, provincia y distrito se toman de data/reference/nombres_ubigeo_inei.csv
+(nombres del INEI con tildes y eñes correctas), porque en el archivo original la Ñ aparece dañada.
 
 Uso: python dashboard/preparar_fp.py
 """
@@ -45,11 +45,8 @@ if d["inei"].isna().any():
 iguales = (d["DISTRITO"].map(normalizar) == d["distrito_eq"].map(normalizar)).sum()
 print(f"{len(d)} distritos; nombre idéntico tras convertir el ubigeo: {iguales}")
 
-# Nombres oficiales del censo (2025; para los códigos anteriores a 2014, 2007)
-nombres = pd.concat([
-    pd.read_csv(TABLAS / f"censo_{a}_distrital.csv", dtype={"ubigeo": str}, encoding="utf-8-sig")
-    [["ubigeo", "departamento", "provincia", "distrito"]] for a in ("2025", "2017", "2007")
-]).drop_duplicates("ubigeo")
+# Nombres oficiales del INEI por ubigeo (con tildes y eñes), incluidos los códigos anteriores a 2014
+nombres = pd.read_csv(REF / "nombres_ubigeo_inei.csv", dtype={"ubigeo": str})
 d = d.merge(nombres, left_on="inei", right_on="ubigeo", how="left")
 
 salida = pd.DataFrame({
@@ -70,4 +67,4 @@ salida = pd.DataFrame({
 
 sin_nombre = salida["distrito"].isna().sum()
 salida.to_csv(TABLAS / "fp_resultados_distrital.csv", index=False, encoding="utf-8-sig")
-print(f"Guardado: {len(salida)} filas, sin nombre de censo: {sin_nombre}")
+print(f"Guardado: {len(salida)} filas, sin nombre oficial: {sin_nombre}")
