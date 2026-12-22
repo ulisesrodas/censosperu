@@ -19,9 +19,10 @@ presidencial de 2011, 2016 y 2021, y su cruce con los censos de población de 20
 Los empates cuentan como no ganados y los distritos sin resultados en un año (porque aún no
 existían) no se cuentan.
 
-La página **Perfil censal** cruza esos resultados con los censos: compara, en cada elección, los
-distritos donde ganó con el resto (2011 con el censo 2007, 2016 con el de 2017 y 2021 con el de
-2025) y sigue en los tres censos a los distritos según cuántas veces ganó. Se puede resumir por
+La página **Perfil censal** cruza esos resultados con los censos: un mapa de distritos muestra el
+indicador elegido según el censo de cada elección (2011 con el censo 2007, 2016 con el de 2017 y
+2021 con el de 2025), con un filtro para ver solo los distritos donde ganó o donde no ganó, y un
+gráfico sigue en los tres censos a los distritos según cuántas veces ganó. Se puede resumir por
 personas (porcentaje sobre toda la población del grupo) o por distrito típico (mediana), y filtrar
 por departamento.
 

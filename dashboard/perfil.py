@@ -4,16 +4,21 @@ Cruza los resultados de Fuerza Popular por distrito (fp_resultados_distrital.csv
 indicadores de los censos 2007, 2017 y 2025 (censo_<año>_distrital.csv), usando el ubigeo del INEI.
 """
 
+import plotly.colors as pc
 import pandas as pd
 import plotly.express as px
+import plotly.graph_objects as go
 import streamlit as st
 
-from comun import DIR_TABLAS, agregar_territorio, fmt_pct
+from comun import DIR_TABLAS, agregar_territorio, encuadre, fmt_pct, geo
 
 # Cada elección se compara con el censo más cercano
 PARES = [("2011", "2007"), ("2016", "2017"), ("2021", "2025")]
 CENSOS = ["2007", "2017", "2025"]
 NARANJA, GRIS = "#E8730C", "#94A3B8"
+# En 2011 Putumayo tenía códigos de Maynas: sus datos se dibujan sobre los distritos actuales
+PUTUMAYO_2007 = {"160109": ["160801", "160802", "160804"], "160114": ["160803"]}
+FILTROS = ["Todos", "Donde ganó FP", "Donde no ganó"]
 COLORES_GRUPO = {"Ganó las 3 veces": "#8C2D04", "Ganó 1 o 2 veces": "#F4A261", "Nunca ganó": GRIS}
 
 INDICADORES = {
@@ -38,10 +43,12 @@ NARRATIVA = """
 para ver **cómo son los distritos donde ganó y donde no ganó**. Cada elección se compara con el
 censo más cercano: 2011 con el censo de 2007, 2016 con el de 2017 y 2021 con el de 2025.
 
-**Cómo recorrerla.** Elige un indicador y, si quieres, un departamento. El primer gráfico compara,
-en cada elección, los distritos donde Fuerza Popular fue la lista más votada con el resto. El
-segundo sigue a los mismos distritos en los tres censos, separados según cuántas veces ganó
-(las tres, una o dos, o ninguna), para ver cómo evolucionaron.
+**Cómo recorrerla.** Elige un indicador y, si quieres, un departamento. El mapa muestra el
+indicador en cada distrito según el censo de la elección elegida; con el filtro puedes ver solo
+los distritos donde Fuerza Popular fue la lista más votada, o solo donde no lo fue, y debajo
+aparece el valor de cada grupo. El gráfico de la derecha sigue a los mismos distritos en los tres
+censos, separados según cuántas veces ganó (las tres, una o dos, o ninguna), para ver cómo
+evolucionaron.
 
 **Dos formas de resumir.** *Personas* calcula el porcentaje sobre toda la población del grupo, así
 que los distritos más poblados (por ejemplo, los de Lima) pesan más. *Distrito típico* usa la
@@ -120,21 +127,86 @@ for eleccion, censo in PARES:
                       "valor": resumir(sub, indicador, modo), "distritos": len(sub)})
 t1 = pd.DataFrame(filas)
 
+def mapa_indicador(m: pd.DataFrame, ind: str, ambito: str) -> go.Figure:
+    """Mapa distrital del indicador; los distritos sin dato o fuera del filtro van en gris."""
+    g = geo("Distritos")
+    validos = m["valor"].dropna()
+    lo, hi = (validos.quantile(0.02), validos.quantile(0.98)) if len(validos) else (0, 100)
+    hi = max(hi, lo + 1)
+    gris = lo - (hi - lo) * 0.06            # valor reservado para "sin dato / fuera del filtro"
+    z = m["valor"].clip(lo, hi).where(m["mostrar"]).fillna(gris)
+    corte = (lo - gris) / (hi - gris)
+    azules = pc.sample_colorscale(pc.get_colorscale("Blues"), [min(1.0, 0.08 + 0.92 * k / 10) for k in range(11)])
+    escala = [[0, "#E5E7EB"], [corte * 0.999, "#E5E7EB"]] + \
+             [[corte + (1 - corte) * k / 10, c] for k, c in enumerate(azules)]
+    if ambito == "Perú":
+        centro, zoom = encuadre(g, "Distritos", None)
+    else:
+        centro, zoom = encuadre(geo("Departamentos"), "Departamentos", ambito)
+    marcas = [round(lo + (hi - lo) * k / 4, 1) for k in range(5)]
+    fig = go.Figure(go.Choroplethmap(
+        geojson=g, locations=m["codigo"], featureidkey="properties.ubigeo", z=z,
+        zmin=gris, zmax=hi, colorscale=escala, marker_line_color="white", marker_line_width=0.2,
+        marker_opacity=0.95, customdata=m[["distrito", "contexto", "texto"]],
+        hovertemplate="<b>%{customdata[0]}</b> · %{customdata[1]}<br>%{customdata[2]}<extra></extra>",
+        colorbar=dict(orientation="h", y=-0.06, x=0.5, xanchor="center", len=0.6, thickness=10,
+                      tickvals=marcas, ticktext=[fmt_pct(v) for v in marcas]),
+    ))
+    fig.update_layout(height=560, margin=dict(l=0, r=0, t=0, b=40), separators=",.",
+                      map=dict(style="white-bg", center=centro, zoom=zoom))
+    return fig
+
+
 izq, der = st.columns(2, gap="large")
 with izq:
-    st.markdown(f"**{indicador}: distritos donde ganó y donde no ganó{sufijo}**")
-    fig = px.bar(t1, x="Elección", y="valor", color="Resultado", barmode="group",
-                 text=t1["valor"].map(fmt_pct), color_discrete_map={"Ganó": NARANJA, "No ganó": GRIS},
-                 custom_data=["distritos"])
-    fig.update_traces(textposition="outside", cliponaxis=False,
-                      hovertemplate="%{x}<br>%{y:.1f} %<br>%{customdata[0]} distritos<extra></extra>")
-    fig.update_layout(height=420, margin=dict(l=0, r=0, t=10, b=0), separators=",.",
-                      yaxis=dict(title=None, ticksuffix=" %", rangemode="tozero"), xaxis_title=None,
-                      legend=dict(title=None, orientation="h", y=-0.15, x=0.5, xanchor="center"))
-    st.plotly_chart(fig, width="stretch", config={"displayModeBar": False}, key="perfil_barras")
-    st.caption("Distritos: " + " · ".join(
-        f"{e}: {int(t1[(t1['Elección'].str.startswith(e)) & (t1['Resultado'] == 'Ganó')]['distritos'].iloc[0])} "
-        f"ganados de {int(t1[t1['Elección'].str.startswith(e)]['distritos'].sum())}" for e, _ in PARES))
+    st.markdown(f"**{indicador} por distrito{sufijo}**")
+    k1, k2 = st.columns([2, 3])
+    eleccion_mapa = k1.segmented_control("Elección", [e for e, _ in PARES], default="2016",
+                                         key="perfil_mapa_eleccion") or "2016"
+    filtro = k2.segmented_control("Distritos", FILTROS, default="Todos",
+                                  key="perfil_mapa_filtro") or "Todos"
+    censo_mapa = dict(PARES)[eleccion_mapa]
+    num, den = INDICADORES[indicador]
+    c = censos[censo_mapa].copy()
+    c["codigo"] = c["ubigeo"]
+    if censo_mapa == "2007":
+        extra = [c[c["ubigeo"] == viejo].assign(codigo=n) for viejo, nuevos in PUTUMAYO_2007.items()
+                 for n in nuevos]
+        c = pd.concat([c[~c["ubigeo"].isin(PUTUMAYO_2007)]] + extra)
+    c["valor"] = 100 * c[num] / c[den].where(c[den] > 0)
+    m = c.merge(fp[["ubigeo", f"fp_{eleccion_mapa}", "region"]], on="ubigeo", how="left")
+    m["contexto"] = m["provincia"] + ", " + m["region"].fillna(m["departamento"])
+    resultado = m[f"fp_{eleccion_mapa}"].map({"GANA": "Ganó", "NO GANA": "No ganó", "EMPATE": "Empate"})
+    m["texto"] = (indicador + ": " + m["valor"].map(fmt_pct) + "<br>Fuerza Popular " + eleccion_mapa
+                  + ": " + resultado.fillna("sin resultados"))
+    m["mostrar"] = {"Todos": True, "Donde ganó FP": resultado.eq("Ganó"),
+                    "Donde no ganó": resultado.isin(["No ganó", "Empate"])}[filtro]
+    if ambito != "Perú":  # solo se colorean los distritos del departamento elegido
+        m["mostrar"] = m["mostrar"] & m["region"].eq(ambito)
+    # Polígonos sin datos en este censo (distritos creados después): en gris, sin huecos
+    ids = {f["properties"]["ubigeo"] for f in geo("Distritos")["features"]}
+    faltan = fp[fp["ubigeo"].isin(ids - set(m["codigo"]))]
+    if len(faltan):
+        m = pd.concat([m, pd.DataFrame({
+            "codigo": faltan["ubigeo"], "distrito": faltan["distrito"],
+            "contexto": faltan["provincia"] + ", " + faltan["region"],
+            "texto": f"Sin datos en el censo {censo_mapa}", "valor": float("nan"), "mostrar": False})])
+    st.plotly_chart(mapa_indicador(m, indicador, ambito), width="stretch",
+                    config={"displayModeBar": False, "scrollZoom": True}, key="perfil_mapa")
+    fila = t1[t1["Elección"].str.startswith(eleccion_mapa)].set_index("Resultado")
+
+    def grupo_txt(resultado: str, descripcion: str) -> str:
+        n = int(fila.at[resultado, "distritos"])
+        if n == 0:
+            return f"no hay distritos {descripcion}"
+        return f"{fmt_pct(fila.at[resultado, 'valor'])} en {'el' if n == 1 else 'los'} {n} " \
+               f"distrito{'' if n == 1 else 's'} {descripcion}"
+    st.caption(
+        f"Censo {censo_mapa}. {indicador}{sufijo}: "
+        f"{grupo_txt('Ganó', f'donde ganó Fuerza Popular en {eleccion_mapa}')} y "
+        f"{grupo_txt('No ganó', 'donde no ganó')} "
+        f"({'sobre toda la población' if modo == 'Personas' else 'distrito típico'}). "
+        "En gris: distritos fuera del filtro, de otros departamentos o sin datos.")
 
 # 2) Evolución en los tres censos según cuántas veces ganó
 filas = []
