@@ -38,20 +38,16 @@ O abre `censosperu.Rproj` en RStudio y ejecuta los mismos scripts.
 
 **En línea:** https://censosperu.streamlit.app/
 
-Mapa interactivo del Perú con dos páginas:
+Mapa interactivo del Perú con los resultados de **Fuerza Popular** en la primera vuelta de 2011,
+2016 y 2021: porcentaje de distritos donde fue la lista más votada, más una pestaña con los
+distritos donde ganó en las tres. Se ve por **departamento** (26 unidades: Lima Metropolitana
+separada del resto de Lima y el Callao aparte), por **provincia** o por **distrito**, con el
+resultado de cada uno. Al elegir una unidad el mapa se acerca y se muestra su detalle.
 
-- **Fuerza Popular** (principal): porcentaje de distritos donde Fuerza Popular fue la lista más
-  votada en la primera vuelta de 2011, 2016 y 2021, más una pestaña con los distritos donde ganó
-  en las tres. Datos: `outputs/tables/fp_resultados_distrital.csv`, generado con
-  `dashboard/preparar_fp.py` a partir de `data/reference/fp_resultados.xlsx` (ubigeo de RENIEC
-  convertido al del INEI).
-- **Censos**: indicadores comparables de los censos 2007, 2017 y 2025.
-
-Ambas se ven por **departamento** (26 unidades: Lima Metropolitana separada del resto de Lima y el
-Callao aparte) o por **provincia**; la de Fuerza Popular también por **distrito**, con el resultado
-de cada uno; al elegir una unidad el mapa se acerca y se muestra el detalle
-de sus provincias o distritos. Los límites departamentales se generan con
-`dashboard/preparar_departamentos.py` (ver `data/raw/FUENTES.md`).
+Datos: `outputs/tables/fp_resultados_distrital.csv`, generado con `dashboard/preparar_fp.py` a
+partir de `data/reference/fp_resultados.xlsx` (ubigeo de RENIEC convertido al del INEI). Los
+límites departamentales se generan con `dashboard/preparar_departamentos.py` (ver
+`data/raw/FUENTES.md`).
 
 ```bash
 pip install -r dashboard/requirements.txt
