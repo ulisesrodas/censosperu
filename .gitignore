@@ -1,25 +1,8 @@
-# Datos pesados del INEI / CELADE: no se suben al repositorio
-data/raw/**
-!data/raw/**/
-!data/raw/FUENTES.md
-!data/raw/**/.gitkeep
-data/processed/*.parquet
-data/processed/*.rds
-
-# R
-.Rproj.user/
-.Rhistory
-.RData
-.Ruserdata
-*_files/
-analisis/*.html
-renv/library/
-renv/staging/
+# Python
+__pycache__/
+*.pyc
+.venv/
 
 # Sistema
 .DS_Store
 Thumbs.db
-
-# Python
-__pycache__/
-*.pyc

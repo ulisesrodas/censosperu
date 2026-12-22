@@ -1,82 +1,62 @@
-# Censos de Perú: 2007, 2017 y 2025
+# Fuerza Popular en el Perú: primera vuelta 2011, 2016 y 2021
 
-Análisis comparativo de los censos nacionales de población y vivienda de Perú
-realizados por el INEI:
+Mapa interactivo de los resultados de **Fuerza Popular** por distrito en la primera vuelta
+presidencial de 2011, 2016 y 2021.
 
-| Censo | Nombre oficial | Fecha de empadronamiento |
-|-------|----------------|--------------------------|
-| 2007 | XI Censo de Población y VI de Vivienda | 21 de octubre de 2007 |
-| 2017 | XII Censo de Población, VII de Vivienda y III de Comunidades Indígenas | 22 de octubre de 2017 |
-| 2025 | XIII Censo de Población, VIII de Vivienda y IV de Comunidades Indígenas | 2025 (primeros resultados: 29 de mayo de 2026) |
+**En línea:** https://censosperu.streamlit.app/
+
+## Qué muestra
+
+- **Pestañas 2011, 2016, 2021 y "Los 3 años".** En cada año, el porcentaje de distritos donde
+  Fuerza Popular fue la lista más votada; en "Los 3 años", el porcentaje donde ganó en las tres
+  elecciones.
+- **Tres niveles:** **departamento** (26 unidades: Lima Metropolitana separada del resto de Lima y
+  el Callao aparte), **provincia** y **distrito**. En el nivel distrital cada distrito se colorea
+  por su resultado (o por cuántas veces ganó).
+- Al hacer clic en una unidad, o buscarla, el mapa se acerca y se muestra su detalle: resultados
+  de los tres años frente al Perú y la lista de sus provincias o distritos.
+
+Los empates cuentan como no ganados y los distritos sin resultados en un año (porque aún no
+existían) no se cuentan.
 
 ## Estructura
 
 ```
-R/                               Scripts de R (descarga, limpieza, funciones)
-analisis/                        Documentos de análisis (Quarto / R Markdown)
-data/
-  raw/2007, raw/2017, raw/2025   Bases originales (no se suben a git)
-  processed/                     Tablas limpias y armonizadas por distrito
-  reference/                     Tablas de apoyo: ubigeos, equivalencias de distritos
-docs/                            Documentación (comparabilidad de variables, etc.)
-outputs/figures, outputs/tables  Gráficos y tablas finales
-dashboard/                       Página web con los resultados
+dashboard/
+  app.py                     Punto de entrada de Streamlit
+  fp.py                      Página de resultados de Fuerza Popular
+  comun.py                   Funciones comunes (límites, encuadre del mapa, formato)
+  preparar_fp.py             Genera la tabla de resultados con ubigeo del INEI
+  preparar_departamentos.py  Genera los límites departamentales
+  data/                      Límites de departamentos, provincias y distritos (GeoJSON)
+data/reference/              Archivo de resultados, equivalencia de ubigeos y nombres (ver FUENTES.md)
+outputs/tables/              fp_resultados_distrital.csv: resultados por distrito con ubigeo INEI
 ```
 
-## Instalación
-
-Requiere R 4.3 o superior.
-
-```bash
-Rscript R/00_paquetes.R          # instala los paquetes
-Rscript R/01_descargar_datos.R   # descarga las bases 2007 y 2017 (~1,2 GB)
-```
-
-O abre `censosperu.Rproj` en RStudio y ejecuta los mismos scripts.
-
-## Dashboard (Streamlit)
-
-**En línea:** https://censosperu.streamlit.app/
-
-Mapa interactivo del Perú con los resultados de **Fuerza Popular** en la primera vuelta de 2011,
-2016 y 2021: porcentaje de distritos donde fue la lista más votada, más una pestaña con los
-distritos donde ganó en las tres. Se ve por **departamento** (26 unidades: Lima Metropolitana
-separada del resto de Lima y el Callao aparte), por **provincia** o por **distrito**, con el
-resultado de cada uno. Al elegir una unidad el mapa se acerca y se muestra su detalle.
-
-Datos: `outputs/tables/fp_resultados_distrital.csv`, generado con `dashboard/preparar_fp.py` a
-partir de `data/reference/fp_resultados.xlsx` (ubigeo de RENIEC convertido al del INEI). Los
-límites departamentales se generan con `dashboard/preparar_departamentos.py` (ver
-`data/raw/FUENTES.md`).
+## Cómo ejecutarlo
 
 ```bash
 pip install -r dashboard/requirements.txt
+```
+
+```bash
 streamlit run dashboard/app.py
 ```
 
-Para publicarlo gratis: en https://share.streamlit.io, conectar este repositorio y elegir
-`dashboard/app.py` como archivo principal.
+Para regenerar la tabla de resultados (por ejemplo, si cambia `data/reference/fp_resultados.xlsx`):
 
-## Fuentes de datos
+```bash
+python dashboard/preparar_fp.py
+```
 
-- **2007 y 2017:** bases completas (todo el universo censado) en formato REDATAM,
-  distribuidas por CELADE/CEPAL en [redatam.org](https://redatam.org/en/microdatos)
-  y validadas por el INEI. Se leen en R con el paquete `redatamx`.
-- **2025:** resultados por departamento, provincia y distrito publicados por el INEI.
-  Falta confirmar si ya hay microdatos disponibles.
+## Nota sobre el ubigeo
 
-Las bases pesadas están excluidas de git (ver `.gitignore`). Cada archivo se anota en
-`data/raw/FUENTES.md` con su origen y fecha de descarga.
+El archivo de resultados usa el ubigeo de RENIEC/ONPE, que no coincide con el del INEI (por
+ejemplo, Cusco es 07 en RENIEC y 08 en el INEI). `preparar_fp.py` lo convierte con una tabla de
+equivalencias y corrige los nombres, que en el archivo original tienen la Ñ dañada. Detalle de
+fuentes en [`data/reference/FUENTES.md`](data/reference/FUENTES.md).
 
-La comparabilidad de cada variable entre los tres censos está documentada en
-[`docs/comparabilidad_variables.md`](docs/comparabilidad_variables.md).
+## Publicación
 
-## Puntos de cuidado al comparar censos
-
-1. **Límites distritales:** se crearon distritos entre un censo y otro. Hay que
-   usar una tabla de equivalencias de ubigeo (`data/reference/`) para comparar
-   el mismo territorio.
-2. **Preguntas distintas:** algunas variables solo existen en ciertos censos
-   (p. ej. autoidentificación étnica desde 2017) o cambian de categorías.
-3. **Población censada vs. total:** 2025 publica población censada y población
-   total con omisión estimada. Hay que comparar siempre la misma medida.
+El dashboard está publicado en Streamlit Community Cloud (https://share.streamlit.io) con
+`dashboard/app.py` como archivo principal. Cada cambio en la rama `main` lo actualiza solo.
