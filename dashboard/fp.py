@@ -26,6 +26,36 @@ CATEGORIAS_TRES = {0: ("Sin resultados en las tres", "#EEEEEE"), 1: ("Nunca gan�
 # En 2011 Putumayo tenía códigos de Maynas: se dibujan sobre los distritos actuales
 PUTUMAYO_2011 = {"160109": ["160801", "160802", "160804"], "160114": ["160803"]}
 
+NARRATIVA = """
+**Qué muestra.** Este mapa recorre tres elecciones presidenciales, las de 2011, 2016 y 2021,
+desde la mirada de un solo partido: Fuerza Popular. Para cada elección indica en cuántos
+distritos del país fue la lista más votada en la primera vuelta, y lo resume por departamento y
+por provincia como el porcentaje de sus distritos donde ganó. Cuanto más intenso el naranja, en
+más distritos ganó.
+
+**Cómo recorrerlo.** Las pestañas de arriba cambian de elección; **Los 3 años** muestra dónde
+Fuerza Popular ganó en las tres. Los botones **Departamentos**, **Provincias** y **Distritos**
+cambian el nivel del mapa: en el nivel distrital cada distrito se colorea según su resultado.
+Al hacer clic en el mapa, o al buscar un lugar en el panel de la derecha, el mapa se acerca y el
+panel muestra sus resultados en las tres elecciones frente al promedio del Perú, junto con la
+lista de sus provincias o distritos.
+
+**Lo que se ve a primera vista.** En 2011 Fuerza Popular fue la más votada en el 26,7 % de los
+distritos (490 de 1.836). En 2016 alcanzó su mayor extensión: más de la mitad, el 55,7 % (1.033
+de 1.854). En 2021 retrocedió al 19,3 % (361 de 1.874). Solo en 266 distritos, el 14,5 % de los
+que votaron en las tres elecciones, ganó todas las veces. Ese voto más constante se concentra en
+el norte y el centro de la costa: en Lima Provincias ganó las tres veces en el 60,2 % de los
+distritos y en Tumbes en el 53,8 %, seguidos de Lambayeque y Piura (alrededor del 39 %). En el
+sur ocurre lo contrario: en Puno, Tacna, Moquegua, Cusco, Apurímac y Madre de Dios no hay ningún
+distrito donde haya ganado las tres veces, y en 2016, su mejor elección, Tacna fue el único
+departamento donde no ganó en ningún distrito.
+
+**Una precaución al leerlo.** El mapa cuenta distritos, no votos: un distrito de pocos cientos
+de electores pesa lo mismo que uno de cientos de miles. Por eso un departamento puede verse muy
+naranja aunque Fuerza Popular no haya obtenido ahí la mayoría de los votos. El porcentaje de votos
+de cada distrito aparece en el panel al seleccionarlo.
+"""
+
 NOTAS = [
     "**Ganó** = Fuerza Popular fue la lista más votada del distrito en la **primera vuelta** "
     "presidencial de ese año.",
@@ -341,6 +371,8 @@ nivel = c_niv.segmented_control("Nivel", ["Departamentos", "Provincias", "Distri
 
 datos = cargar()
 with st.expander("Cómo leer este mapa"):
+    st.markdown(NARRATIVA)
+    st.markdown("**Notas técnicas**")
     for n in NOTAS:
         st.markdown(f"- {n}")
 
