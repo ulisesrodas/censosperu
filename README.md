@@ -3,7 +3,7 @@
 Mapa interactivo de los resultados de **Fuerza Popular** por distrito en la primera vuelta
 presidencial de 2011, 2016 y 2021.
 
-**En línea:** https://fuerzapopular-2011-2021.streamlit.app//
+**En línea:** https://fuerzapopular-2011-2021.streamlit.app/
 
 ## Qué muestra
 

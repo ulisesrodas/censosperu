@@ -372,4 +372,4 @@ st.caption("Fuente: resultados de primera vuelta por distrito (archivo fp_result
            "ubigeo convertido de RENIEC a INEI. Límites distritales: límites censales del INEI (vía "
            "github.com/swamperu/peru-ugel-geojson); provinciales: Geoservidor MINAM (vía "
            "github.com/juaneladio/peru-geojson). "
-           "[Documentación](https://github.com/ulisesrodas/censosperu)")
+           "[Documentación](https://github.com/ulisesrodas/fuerzapopular-2011-2021)")
