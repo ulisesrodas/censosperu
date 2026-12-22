@@ -6,3 +6,12 @@ __pycache__/
 # Sistema
 .DS_Store
 Thumbs.db
+
+# Bases pesadas de los censos (las descargan los scripts de R): no se suben al repositorio
+data/raw/
+
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata

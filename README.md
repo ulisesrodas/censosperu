@@ -37,6 +37,7 @@ dashboard/
   preparar_fp.py             Genera la tabla de resultados con ubigeo del INEI
   preparar_departamentos.py  Genera los límites departamentales
   data/                      Límites de departamentos, provincias y distritos (GeoJSON)
+R/                           Scripts de R que generan las tablas de los censos
 data/reference/              Archivo de resultados, equivalencia de ubigeos y nombres (ver FUENTES.md)
 outputs/tables/              fp_resultados_distrital.csv: resultados por distrito con ubigeo INEI
                              censo_<año>_distrital.csv: indicadores de los censos 2007, 2017 y 2025
@@ -57,6 +58,31 @@ Para regenerar la tabla de resultados (por ejemplo, si cambia `data/reference/fp
 ```bash
 python dashboard/preparar_fp.py
 ```
+
+## Tablas de los censos (scripts de R)
+
+Las tablas `outputs/tables/censo_<año>_distrital.csv` que usa la página **Perfil censal** se generan
+con los scripts de `R/`. Requieren R 4.5 o superior y descargan unos 4 GB de bases (en `data/raw/`,
+que no se sube al repositorio):
+
+```r
+source("R/00_paquetes.R")           # instala los paquetes
+source("R/01_descargar_datos.R")    # descarga las bases 2007 y 2017 (REDATAM) y los tabulados 2025
+source("R/02_verificar_bases.R")    # compara los totales con las cifras oficiales del INEI
+source("R/07_tabla_distrital.R")    # genera las tablas por distrito
+```
+
+| Script | Qué hace |
+|--------|----------|
+| `00_paquetes.R` | Instala los paquetes de R del proyecto |
+| `01_descargar_datos.R` | Descarga las bases REDATAM 2007 y 2017 (CELADE/CEPAL) y los tabulados 2025 |
+| `02_verificar_bases.R` | Verifica la población censada total frente al INEI |
+| `03_descargar_2025.R` | Descarga los tabulados distritales del Censo 2025 (lo llama `01`) |
+| `04_ubigeos_2025.R` | Obtiene el ubigeo de los distritos de 2025 |
+| `05_indicadores_redatam.R` | Calcula los indicadores de 2007 y 2017 desde las bases REDATAM |
+| `06_indicadores_2025.R` | Extrae los indicadores de 2025 de los tabulados del INEI |
+| `07_tabla_distrital.R` | Une todo y escribe una tabla por censo |
+| `utils_redatam.R`, `utils_ubigeo.R` | Funciones de apoyo |
 
 ## Nota sobre el ubigeo
 
