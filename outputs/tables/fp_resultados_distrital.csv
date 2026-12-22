@@ -1,0 +1,1877 @@
+﻿ubigeo,ubigeo_reniec,departamento,provincia,distrito,fp_2011,fp_2016,fp_2021,pct_validos_fp_2011,pct_validos_fp_2016,pct_validos_fp_2021,n_victorias,gana_en_los_3
+010101,010101,Amazonas,Chachapoyas,Chachapoyas,NO GANA,GANA,NO GANA,23.78,37.23,11.16,1,False
+010102,010102,Amazonas,Chachapoyas,Asunción,NO GANA,GANA,NO GANA,25.0,40.14,6.67,1,False
+010103,010103,Amazonas,Chachapoyas,Balsas,GANA,GANA,NO GANA,56.24,48.18,13.76,2,False
+010104,010104,Amazonas,Chachapoyas,Cheto,NO GANA,GANA,NO GANA,30.36,37.75,9.8,1,False
+010105,010105,Amazonas,Chachapoyas,Chiliquín,GANA,GANA,GANA,60.13,67.9,40.0,3,True
+010106,010106,Amazonas,Chachapoyas,Chuquibamba,GANA,GANA,GANA,44.64,50.17,29.9,3,True
+010107,010107,Amazonas,Chachapoyas,Granada,GANA,GANA,NO GANA,40.49,52.05,17.26,2,False
+010108,010108,Amazonas,Chachapoyas,Huancas,GANA,GANA,NO GANA,43.8,49.23,15.15,2,False
+010109,010109,Amazonas,Chachapoyas,La Jalca,NO GANA,NO GANA,NO GANA,23.81,27.43,5.95,0,False
+010110,010110,Amazonas,Chachapoyas,Leimebamba,NO GANA,GANA,NO GANA,28.39,42.48,12.95,1,False
+010111,010111,Amazonas,Chachapoyas,Levanto,GANA,GANA,NO GANA,48.43,53.45,22.31,2,False
+010112,010112,Amazonas,Chachapoyas,Magdalena,NO GANA,GANA,NO GANA,31.48,38.32,11.9,1,False
+010113,010113,Amazonas,Chachapoyas,Mariscal Castilla,GANA,GANA,NO GANA,49.41,57.72,22.12,2,False
+010114,010114,Amazonas,Chachapoyas,Molinopampa,NO GANA,GANA,NO GANA,31.91,46.3,13.98,1,False
+010115,010115,Amazonas,Chachapoyas,Montevideo,GANA,GANA,NO GANA,35.01,39.64,10.66,2,False
+010116,010116,Amazonas,Chachapoyas,Olleros,NO GANA,GANA,NO GANA,34.3,35.33,11.98,1,False
+010117,010117,Amazonas,Chachapoyas,Quinjalca,NO GANA,NO GANA,NO GANA,12.22,24.4,4.0,0,False
+010118,010118,Amazonas,Chachapoyas,San Francisco de Daguas,NO GANA,GANA,NO GANA,24.61,39.34,13.66,1,False
+010119,010119,Amazonas,Chachapoyas,San Isidro de Maino,NO GANA,GANA,NO GANA,19.94,39.16,17.24,1,False
+010120,010120,Amazonas,Chachapoyas,Soloco,NO GANA,GANA,NO GANA,27.08,40.7,15.51,1,False
+010121,010121,Amazonas,Chachapoyas,Sonche,GANA,GANA,GANA,42.69,65.7,22.48,3,True
+010201,010205,Amazonas,Bagua,Bagua,NO GANA,GANA,NO GANA,32.21,47.12,16.31,1,False
+010202,010202,Amazonas,Bagua,Aramango,GANA,GANA,NO GANA,41.75,52.63,17.63,2,False
+010203,010203,Amazonas,Bagua,Copallín,GANA,GANA,NO GANA,35.93,41.2,11.3,2,False
+010204,010204,Amazonas,Bagua,El Parco,NO GANA,GANA,NO GANA,26.38,32.92,9.54,1,False
+010205,010206,Amazonas,Bagua,Imaza,NO GANA,NO GANA,NO GANA,9.25,16.68,4.52,0,False
+010206,010201,Amazonas,Bagua,La Peca,NO GANA,GANA,NO GANA,32.41,46.7,16.24,1,False
+010301,010301,Amazonas,Bongará,Jumbilla,NO GANA,GANA,NO GANA,33.65,38.76,12.77,1,False
+010302,010304,Amazonas,Bongará,Chisquilla,NO GANA,GANA,NO GANA,28.12,44.75,18.06,1,False
+010303,010305,Amazonas,Bongará,Churuja,GANA,GANA,GANA,47.51,56.37,20.81,3,True
+010304,010302,Amazonas,Bongará,Corosha,NO GANA,GANA,NO GANA,35.81,36.43,9.69,1,False
+010305,010303,Amazonas,Bongará,Cuispes,NO GANA,GANA,NO GANA,22.57,30.17,6.91,1,False
+010306,010306,Amazonas,Bongará,Florida,GANA,GANA,NO GANA,61.17,56.09,19.33,2,False
+010307,010312,Amazonas,Bongará,Jazán,GANA,GANA,NO GANA,44.03,55.4,21.69,2,False
+010308,010307,Amazonas,Bongará,Recta,NO GANA,GANA,NO GANA,21.63,37.78,13.33,1,False
+010309,010308,Amazonas,Bongará,San Carlos,NO GANA,GANA,NO GANA,34.75,54.66,11.49,1,False
+010310,010309,Amazonas,Bongará,Shipasbamba,GANA,GANA,NO GANA,39.41,42.71,12.8,2,False
+010311,010310,Amazonas,Bongará,Valera,GANA,GANA,GANA,45.4,65.5,26.62,3,True
+010312,010311,Amazonas,Bongará,Yambrasbamba,GANA,GANA,NO GANA,48.01,55.92,16.04,2,False
+010401,010601,Amazonas,Condorcanqui,Nieva,NO GANA,NO GANA,NO GANA,13.99,28.03,6.09,0,False
+010402,010603,Amazonas,Condorcanqui,El Cenepa,NO GANA,NO GANA,NO GANA,0.44,7.56,0.7,0,False
+010403,010602,Amazonas,Condorcanqui,Río Santiago,NO GANA,NO GANA,NO GANA,6.79,17.41,3.42,0,False
+010501,010401,Amazonas,Luya,Lámud,GANA,GANA,NO GANA,32.68,37.04,7.3,2,False
+010502,010402,Amazonas,Luya,Camporredondo,NO GANA,GANA,NO GANA,30.39,49.75,9.78,1,False
+010503,010403,Amazonas,Luya,Cocabamba,GANA,GANA,GANA,47.03,48.21,20.59,3,True
+010504,010404,Amazonas,Luya,Colcamar,GANA,GANA,NO GANA,34.55,50.79,15.22,2,False
+010505,010405,Amazonas,Luya,Conila,GANA,GANA,NO GANA,39.25,52.0,15.32,2,False
+010506,010406,Amazonas,Luya,Inguilpata,NO GANA,GANA,GANA,35.02,45.96,20.0,2,False
+010507,010407,Amazonas,Luya,Longuita,GANA,GANA,GANA,55.03,65.99,31.47,3,True
+010508,010408,Amazonas,Luya,Lonya Chico,NO GANA,GANA,GANA,32.08,48.48,20.9,2,False
+010509,010409,Amazonas,Luya,Luya,GANA,GANA,GANA,36.71,50.41,24.52,3,True
+010510,010410,Amazonas,Luya,Luya Viejo,NO GANA,NO GANA,NO GANA,15.38,42.52,13.59,0,False
+010511,010411,Amazonas,Luya,María,GANA,GANA,NO GANA,38.26,40.87,13.08,2,False
+010512,010412,Amazonas,Luya,Ocallí,GANA,GANA,NO GANA,42.23,57.02,16.1,2,False
+010513,010413,Amazonas,Luya,Ocumal,NO GANA,GANA,GANA,32.79,65.58,17.94,2,False
+010514,010414,Amazonas,Luya,Pisuquía,NO GANA,GANA,EMPATE,29.27,53.45,19.22,1,False
+010515,010423,Amazonas,Luya,Providencia,NO GANA,GANA,NO GANA,11.37,35.1,6.62,1,False
+010516,010415,Amazonas,Luya,San Cristóbal,GANA,GANA,NO GANA,42.67,49.83,25.49,2,False
+010517,010416,Amazonas,Luya,San Francisco del Yeso,NO GANA,GANA,GANA,36.36,43.79,18.4,2,False
+010518,010417,Amazonas,Luya,San Jerónimo,GANA,GANA,GANA,40.86,63.47,31.18,3,True
+010519,010418,Amazonas,Luya,San Juan de Lopecancha,GANA,GANA,GANA,52.03,65.78,24.59,3,True
+010520,010419,Amazonas,Luya,Santa Catalina,GANA,GANA,GANA,41.38,63.0,26.93,3,True
+010521,010420,Amazonas,Luya,Santo Tomás,GANA,GANA,NO GANA,52.78,61.6,18.64,2,False
+010522,010421,Amazonas,Luya,Tingo,GANA,GANA,GANA,47.42,65.03,20.37,3,True
+010523,010422,Amazonas,Luya,Trita,NO GANA,NO GANA,NO GANA,21.77,31.14,10.6,0,False
+010601,010501,Amazonas,Rodríguez de Mendoza,San Nicolás,NO GANA,GANA,NO GANA,21.48,35.12,8.12,1,False
+010602,010503,Amazonas,Rodríguez de Mendoza,Chirimoto,NO GANA,GANA,NO GANA,32.84,55.09,16.63,1,False
+010603,010502,Amazonas,Rodríguez de Mendoza,Cochamal,NO GANA,GANA,NO GANA,22.42,32.98,5.81,1,False
+010604,010504,Amazonas,Rodríguez de Mendoza,Huambo,NO GANA,GANA,NO GANA,34.79,43.0,13.46,1,False
+010605,010505,Amazonas,Rodríguez de Mendoza,Limabamba,NO GANA,NO GANA,NO GANA,13.58,28.75,5.7,0,False
+010606,010506,Amazonas,Rodríguez de Mendoza,Longar,NO GANA,GANA,NO GANA,20.9,34.84,7.48,1,False
+010607,010508,Amazonas,Rodríguez de Mendoza,Mariscal Benavides,NO GANA,GANA,NO GANA,22.21,44.92,10.31,1,False
+010608,010507,Amazonas,Rodríguez de Mendoza,Milpuc,NO GANA,GANA,NO GANA,20.47,32.68,5.65,1,False
+010609,010509,Amazonas,Rodríguez de Mendoza,Omia,GANA,GANA,NO GANA,38.65,43.92,10.5,2,False
+010610,010510,Amazonas,Rodríguez de Mendoza,Santa Rosa,NO GANA,GANA,NO GANA,13.93,39.45,5.08,1,False
+010611,010511,Amazonas,Rodríguez de Mendoza,Totora,NO GANA,EMPATE,NO GANA,16.67,26.27,8.48,0,False
+010612,010512,Amazonas,Rodríguez de Mendoza,Vista Alegre,NO GANA,GANA,NO GANA,37.22,44.8,16.11,1,False
+010701,010701,Amazonas,Utcubamba,Bagua Grande,NO GANA,GANA,NO GANA,39.11,49.16,16.25,1,False
+010702,010702,Amazonas,Utcubamba,Cajaruro,NO GANA,GANA,NO GANA,37.15,42.42,13.41,1,False
+010703,010703,Amazonas,Utcubamba,Cumba,GANA,GANA,NO GANA,46.16,52.01,19.83,2,False
+010704,010704,Amazonas,Utcubamba,El Milagro,NO GANA,GANA,GANA,40.8,54.01,25.52,2,False
+010705,010705,Amazonas,Utcubamba,Jamalca,GANA,GANA,NO GANA,44.05,50.37,13.84,2,False
+010706,010706,Amazonas,Utcubamba,Lonya Grande,GANA,GANA,NO GANA,41.32,52.57,11.09,2,False
+010707,010707,Amazonas,Utcubamba,Yamón,GANA,GANA,NO GANA,37.61,50.23,14.09,2,False
+020101,020101,Áncash,Huaraz,Huaraz,NO GANA,GANA,NO GANA,18.14,34.54,9.66,1,False
+020102,020103,Áncash,Huaraz,Cochabamba,GANA,GANA,NO GANA,43.23,62.32,24.21,2,False
+020103,020104,Áncash,Huaraz,Colcabamba,NO GANA,GANA,NO GANA,36.07,54.46,15.18,1,False
+020104,020105,Áncash,Huaraz,Huanchay,NO GANA,GANA,NO GANA,40.51,48.6,24.47,1,False
+020105,020102,Áncash,Huaraz,Independencia,NO GANA,GANA,NO GANA,22.28,38.62,11.19,1,False
+020106,020106,Áncash,Huaraz,Jangas,GANA,GANA,NO GANA,43.91,63.94,18.95,2,False
+020107,020107,Áncash,Huaraz,La Libertad,NO GANA,GANA,NO GANA,33.28,61.22,24.41,1,False
+020108,020108,Áncash,Huaraz,Olleros,NO GANA,GANA,NO GANA,22.94,43.42,12.9,1,False
+020109,020109,Áncash,Huaraz,Pampas Grande,NO GANA,GANA,NO GANA,22.47,48.01,15.7,1,False
+020110,020110,Áncash,Huaraz,Pariacoto,GANA,GANA,NO GANA,46.64,68.55,29.19,2,False
+020111,020111,Áncash,Huaraz,Pira,NO GANA,GANA,NO GANA,34.74,60.54,22.34,1,False
+020112,020112,Áncash,Huaraz,Tarica,GANA,GANA,NO GANA,37.29,55.16,18.69,2,False
+020201,020201,Áncash,Aija,Aija,NO GANA,NO GANA,NO GANA,24.96,36.74,13.03,0,False
+020202,020203,Áncash,Aija,Coris,NO GANA,GANA,NO GANA,34.69,50.87,22.0,1,False
+020203,020205,Áncash,Aija,Huacllán,NO GANA,GANA,NO GANA,25.37,43.97,13.21,1,False
+020204,020206,Áncash,Aija,La Merced,GANA,GANA,NO GANA,39.58,53.62,18.65,2,False
+020205,020208,Áncash,Aija,Succha,NO GANA,GANA,NO GANA,28.29,55.96,12.11,1,False
+020301,021601,Áncash,Antonio Raymondi,Llamellín,NO GANA,NO GANA,NO GANA,6.83,20.04,5.94,0,False
+020302,021602,Áncash,Antonio Raymondi,Aczo,NO GANA,NO GANA,NO GANA,10.97,28.41,7.43,0,False
+020303,021603,Áncash,Antonio Raymondi,Chaccho,NO GANA,NO GANA,NO GANA,3.87,10.65,2.18,0,False
+020304,021604,Áncash,Antonio Raymondi,Chingas,NO GANA,NO GANA,NO GANA,9.34,20.47,6.21,0,False
+020305,021605,Áncash,Antonio Raymondi,Mirgas,NO GANA,NO GANA,NO GANA,2.09,12.14,4.65,0,False
+020306,021606,Áncash,Antonio Raymondi,San Juan de Rontoy,NO GANA,NO GANA,NO GANA,6.87,30.02,7.28,0,False
+020401,021801,Áncash,Asunción,Chacas,NO GANA,NO GANA,NO GANA,15.15,36.7,9.93,0,False
+020402,021802,Áncash,Asunción,Acochaca,NO GANA,NO GANA,NO GANA,6.61,28.8,7.42,0,False
+020501,020301,Áncash,Bolognesi,Chiquián,NO GANA,GANA,NO GANA,18.36,38.35,8.7,1,False
+020502,020302,Áncash,Bolognesi,Abelardo Pardo Lezameta,NO GANA,GANA,NO GANA,14.4,42.06,6.32,1,False
+020503,020321,Áncash,Bolognesi,Antonio Raymondi,NO GANA,GANA,NO GANA,21.78,44.43,13.82,1,False
+020504,020304,Áncash,Bolognesi,Aquia,GANA,GANA,NO GANA,36.08,60.35,19.43,2,False
+020505,020305,Áncash,Bolognesi,Cajacay,GANA,GANA,NO GANA,37.07,63.07,25.96,2,False
+020506,020322,Áncash,Bolognesi,Canis,NO GANA,NO GANA,NO GANA,25.4,31.72,7.48,0,False
+020507,020323,Áncash,Bolognesi,Colquioc,NO GANA,GANA,GANA,32.78,57.08,22.72,2,False
+020508,020325,Áncash,Bolognesi,Huallanca,NO GANA,GANA,NO GANA,27.33,58.71,15.11,1,False
+020509,020311,Áncash,Bolognesi,Huasta,NO GANA,GANA,NO GANA,18.94,40.86,17.27,1,False
+020510,020310,Áncash,Bolognesi,Huayllacayán,NO GANA,NO GANA,NO GANA,14.54,35.5,8.46,0,False
+020511,020324,Áncash,Bolognesi,La Primavera,NO GANA,NO GANA,NO GANA,7.64,21.74,4.85,0,False
+020512,020313,Áncash,Bolognesi,Mangas,NO GANA,GANA,NO GANA,26.89,50.0,16.56,1,False
+020513,020315,Áncash,Bolognesi,Pacllón,NO GANA,NO GANA,NO GANA,6.74,18.07,7.3,0,False
+020514,020317,Áncash,Bolognesi,San Miguel de Corpanqui,GANA,GANA,GANA,36.91,57.06,16.98,3,True
+020515,020320,Áncash,Bolognesi,Ticllos,GANA,GANA,GANA,44.0,66.42,24.32,3,True
+020601,020401,Áncash,Carhuaz,Carhuaz,NO GANA,GANA,NO GANA,28.82,44.1,13.88,1,False
+020602,020402,Áncash,Carhuaz,Acopampa,GANA,GANA,NO GANA,37.83,52.66,15.6,2,False
+020603,020403,Áncash,Carhuaz,Amashca,NO GANA,GANA,NO GANA,30.46,45.61,10.16,1,False
+020604,020404,Áncash,Carhuaz,Anta,NO GANA,GANA,NO GANA,27.97,47.88,15.48,1,False
+020605,020405,Áncash,Carhuaz,Ataquero,GANA,GANA,NO GANA,44.28,57.36,18.98,2,False
+020606,020406,Áncash,Carhuaz,Marcará,GANA,GANA,NO GANA,35.97,54.91,17.7,2,False
+020607,020407,Áncash,Carhuaz,Pariahuanca,GANA,GANA,NO GANA,30.01,46.64,13.17,2,False
+020608,020408,Áncash,Carhuaz,San Miguel de Aco,GANA,GANA,NO GANA,38.36,53.68,15.16,2,False
+020609,020409,Áncash,Carhuaz,Shilla,NO GANA,NO GANA,NO GANA,14.72,31.27,3.68,0,False
+020610,020410,Áncash,Carhuaz,Tinco,NO GANA,GANA,NO GANA,29.47,53.63,21.07,1,False
+020611,020411,Áncash,Carhuaz,Yungar,GANA,GANA,NO GANA,38.55,62.52,19.93,2,False
+020701,021701,Áncash,Carlos Fermín Fitzcarrald,San Luis,NO GANA,GANA,NO GANA,11.15,35.6,6.72,1,False
+020702,021703,Áncash,Carlos Fermín Fitzcarrald,San Nicolás,NO GANA,NO GANA,NO GANA,4.39,15.33,5.43,0,False
+020703,021702,Áncash,Carlos Fermín Fitzcarrald,Yauya,NO GANA,NO GANA,NO GANA,3.65,21.05,5.59,0,False
+020801,020501,Áncash,Casma,Casma,GANA,GANA,GANA,33.85,59.1,24.79,3,True
+020802,020502,Áncash,Casma,Buena Vista Alta,GANA,GANA,GANA,40.28,71.01,26.14,3,True
+020803,020503,Áncash,Casma,Comandante Noel,GANA,GANA,GANA,35.94,63.43,31.01,3,True
+020804,020505,Áncash,Casma,Yaután,GANA,GANA,GANA,38.44,69.7,29.53,3,True
+020901,020601,Áncash,Corongo,Corongo,NO GANA,GANA,NO GANA,17.11,52.29,18.46,1,False
+020902,020602,Áncash,Corongo,Aco,NO GANA,GANA,GANA,23.35,56.97,29.17,2,False
+020903,020603,Áncash,Corongo,Bambas,NO GANA,GANA,NO GANA,9.57,58.24,9.14,1,False
+020904,020604,Áncash,Corongo,Cusca,NO GANA,GANA,NO GANA,33.96,46.63,15.02,1,False
+020905,020605,Áncash,Corongo,La Pampa,NO GANA,GANA,GANA,34.53,58.82,25.61,2,False
+020906,020606,Áncash,Corongo,Yánac,NO GANA,GANA,NO GANA,25.15,55.95,17.87,1,False
+020907,020607,Áncash,Corongo,Yupán,NO GANA,GANA,GANA,11.86,62.35,32.1,2,False
+021001,020801,Áncash,Huari,Huari,NO GANA,GANA,NO GANA,14.49,29.7,7.11,1,False
+021002,020816,Áncash,Huari,Anra,NO GANA,GANA,NO GANA,7.24,31.74,7.56,1,False
+021003,020802,Áncash,Huari,Cajay,NO GANA,NO GANA,NO GANA,5.82,22.53,5.42,0,False
+021004,020803,Áncash,Huari,Chavín de Huántar,NO GANA,GANA,NO GANA,9.28,33.25,6.91,1,False
+021005,020804,Áncash,Huari,Huacachi,NO GANA,NO GANA,NO GANA,3.7,10.71,2.0,0,False
+021006,020806,Áncash,Huari,Huacchis,NO GANA,NO GANA,NO GANA,5.89,27.09,8.68,0,False
+021007,020805,Áncash,Huari,Huachis,NO GANA,GANA,NO GANA,8.1,32.05,9.03,1,False
+021008,020807,Áncash,Huari,Huántar,NO GANA,NO GANA,NO GANA,4.96,18.47,5.89,0,False
+021009,020808,Áncash,Huari,Masin,NO GANA,GANA,NO GANA,13.43,31.89,9.69,1,False
+021010,020809,Áncash,Huari,Paucas,NO GANA,GANA,NO GANA,5.56,37.06,5.48,1,False
+021011,020810,Áncash,Huari,Pontó,NO GANA,NO GANA,NO GANA,4.32,16.74,3.44,0,False
+021012,020811,Áncash,Huari,Rahuapampa,NO GANA,GANA,NO GANA,16.16,37.2,10.53,1,False
+021013,020812,Áncash,Huari,Rapayán,NO GANA,NO GANA,NO GANA,2.43,23.18,4.48,0,False
+021014,020813,Áncash,Huari,San Marcos,NO GANA,GANA,NO GANA,10.79,33.51,6.46,1,False
+021015,020814,Áncash,Huari,San Pedro de Chana,NO GANA,NO GANA,NO GANA,8.0,29.04,3.3,0,False
+021016,020815,Áncash,Huari,Uco,NO GANA,GANA,NO GANA,8.57,33.28,9.57,1,False
+021101,021901,Áncash,Huarmey,Huarmey,GANA,GANA,GANA,37.92,58.39,33.92,3,True
+021102,021902,Áncash,Huarmey,Cochapeti,NO GANA,NO GANA,NO GANA,14.2,27.27,8.5,0,False
+021103,021905,Áncash,Huarmey,Culebras,GANA,GANA,GANA,55.0,67.97,48.12,3,True
+021104,021903,Áncash,Huarmey,Huayán,NO GANA,GANA,GANA,35.91,55.43,32.22,2,False
+021105,021904,Áncash,Huarmey,Malvas,NO GANA,GANA,NO GANA,24.68,43.99,19.13,1,False
+021201,020701,Áncash,Huaylas,Caraz,GANA,GANA,GANA,41.65,55.27,21.64,3,True
+021202,020702,Áncash,Huaylas,Huallanca,NO GANA,GANA,GANA,19.96,49.52,18.1,2,False
+021203,020703,Áncash,Huaylas,Huata,GANA,GANA,GANA,41.88,68.9,28.23,3,True
+021204,020704,Áncash,Huaylas,Huaylas,GANA,GANA,GANA,44.05,58.01,32.38,3,True
+021205,020705,Áncash,Huaylas,Mato,GANA,GANA,GANA,47.85,64.31,30.91,3,True
+021206,020706,Áncash,Huaylas,Pamparomas,GANA,GANA,GANA,38.87,64.22,34.78,3,True
+021207,020707,Áncash,Huaylas,Pueblo Libre,GANA,GANA,NO GANA,56.77,65.66,27.83,2,False
+021208,020708,Áncash,Huaylas,Santa Cruz,GANA,GANA,GANA,41.4,72.84,33.24,3,True
+021209,020710,Áncash,Huaylas,Santo Toribio,GANA,GANA,GANA,42.98,58.12,25.54,3,True
+021210,020709,Áncash,Huaylas,Yuracmarca,NO GANA,GANA,NO GANA,19.2,43.26,15.26,1,False
+021301,020901,Áncash,Mariscal Luzuriaga,Piscobamba,NO GANA,NO GANA,NO GANA,6.33,15.91,2.32,0,False
+021302,020902,Áncash,Mariscal Luzuriaga,Casca,NO GANA,NO GANA,NO GANA,5.38,11.12,6.22,0,False
+021303,020908,Áncash,Mariscal Luzuriaga,Eleazar Guzmán Barrón,NO GANA,NO GANA,NO GANA,2.2,24.08,5.21,0,False
+021304,020904,Áncash,Mariscal Luzuriaga,Fidel Olivas Escudero,NO GANA,NO GANA,NO GANA,1.0,11.19,4.54,0,False
+021305,020905,Áncash,Mariscal Luzuriaga,Llama,NO GANA,GANA,NO GANA,12.01,33.99,6.02,1,False
+021306,020906,Áncash,Mariscal Luzuriaga,Llumpa,NO GANA,NO GANA,NO GANA,3.4,13.26,4.1,0,False
+021307,020903,Áncash,Mariscal Luzuriaga,Lucma,NO GANA,NO GANA,NO GANA,10.94,21.45,5.8,0,False
+021308,020907,Áncash,Mariscal Luzuriaga,Musga,NO GANA,NO GANA,NO GANA,5.18,17.79,2.0,0,False
+021401,022007,Áncash,Ocros,Ocros,GANA,GANA,GANA,50.87,65.86,24.87,3,True
+021402,022001,Áncash,Ocros,Acas,GANA,GANA,GANA,54.59,76.74,24.24,3,True
+021403,022002,Áncash,Ocros,Cajamarquilla,GANA,GANA,GANA,49.51,62.65,47.89,3,True
+021404,022003,Áncash,Ocros,Carhuapampa,GANA,GANA,GANA,51.84,67.58,31.22,3,True
+021405,022004,Áncash,Ocros,Cochas,GANA,GANA,GANA,56.94,71.41,40.07,3,True
+021406,022005,Áncash,Ocros,Congas,GANA,GANA,GANA,41.59,57.05,36.72,3,True
+021407,022006,Áncash,Ocros,Llipa,GANA,GANA,GANA,57.26,82.31,29.27,3,True
+021408,022008,Áncash,Ocros,San Cristóbal de Raján,GANA,GANA,GANA,50.49,63.59,20.14,3,True
+021409,022009,Áncash,Ocros,San Pedro,GANA,GANA,GANA,31.28,52.04,22.92,3,True
+021410,022010,Áncash,Ocros,Santiago de Chilcas,GANA,GANA,GANA,61.68,77.78,61.59,3,True
+021501,021001,Áncash,Pallasca,Cabana,NO GANA,NO GANA,NO GANA,2.81,21.92,10.96,0,False
+021502,021002,Áncash,Pallasca,Bolognesi,NO GANA,NO GANA,NO GANA,1.5,21.45,6.82,0,False
+021503,021003,Áncash,Pallasca,Conchucos,NO GANA,GANA,NO GANA,2.45,33.23,10.07,1,False
+021504,021004,Áncash,Pallasca,Huacaschuque,NO GANA,NO GANA,NO GANA,0.36,12.97,6.22,0,False
+021505,021005,Áncash,Pallasca,Huandoval,NO GANA,NO GANA,NO GANA,2.67,13.94,4.35,0,False
+021506,021006,Áncash,Pallasca,Lacabamba,NO GANA,GANA,NO GANA,8.87,38.3,8.28,1,False
+021507,021007,Áncash,Pallasca,Llapo,NO GANA,GANA,NO GANA,16.2,45.72,13.08,1,False
+021508,021008,Áncash,Pallasca,Pallasca,NO GANA,GANA,NO GANA,4.06,39.28,12.08,1,False
+021509,021009,Áncash,Pallasca,Pampas,NO GANA,NO GANA,NO GANA,3.57,24.17,5.64,0,False
+021510,021010,Áncash,Pallasca,Santa Rosa,NO GANA,GANA,NO GANA,8.91,42.77,19.8,1,False
+021511,021011,Áncash,Pallasca,Tauca,NO GANA,NO GANA,NO GANA,5.22,22.2,13.43,0,False
+021601,021101,Áncash,Pomabamba,Pomabamba,NO GANA,NO GANA,NO GANA,8.0,21.46,4.95,0,False
+021602,021102,Áncash,Pomabamba,Huayllán,NO GANA,NO GANA,NO GANA,4.33,14.38,3.99,0,False
+021603,021103,Áncash,Pomabamba,Parobamba,NO GANA,GANA,NO GANA,14.39,38.39,13.38,1,False
+021604,021104,Áncash,Pomabamba,Quinuabamba,NO GANA,NO GANA,NO GANA,6.19,27.55,13.25,0,False
+021701,021201,Áncash,Recuay,Recuay,NO GANA,GANA,NO GANA,20.46,38.2,10.8,1,False
+021702,021210,Áncash,Recuay,Cátac,NO GANA,NO GANA,NO GANA,14.44,30.51,6.66,0,False
+021703,021202,Áncash,Recuay,Cotaparaco,NO GANA,GANA,GANA,20.73,37.99,27.63,2,False
+021704,021203,Áncash,Recuay,Huayllapampa,NO GANA,GANA,NO GANA,19.87,43.88,16.14,1,False
+021705,021209,Áncash,Recuay,Llacllín,NO GANA,NO GANA,NO GANA,15.05,25.26,8.17,0,False
+021706,021204,Áncash,Recuay,Marca,NO GANA,GANA,NO GANA,19.16,41.4,12.69,1,False
+021707,021205,Áncash,Recuay,Pampas Chico,NO GANA,GANA,NO GANA,30.8,52.86,19.45,1,False
+021708,021206,Áncash,Recuay,Pararín,NO GANA,NO GANA,NO GANA,23.4,38.75,17.86,0,False
+021709,021207,Áncash,Recuay,Tapacocha,NO GANA,EMPATE,NO GANA,22.31,39.58,15.12,0,False
+021710,021208,Áncash,Recuay,Ticapampa,NO GANA,GANA,NO GANA,18.87,42.22,8.89,1,False
+021801,021301,Áncash,Santa,Chimbote,NO GANA,GANA,NO GANA,15.48,39.8,13.57,1,False
+021802,021302,Áncash,Santa,Cáceres del Perú,NO GANA,GANA,NO GANA,17.53,52.25,17.55,1,False
+021803,021308,Áncash,Santa,Coishco,NO GANA,GANA,NO GANA,19.6,48.8,15.46,1,False
+021804,021303,Áncash,Santa,Macate,NO GANA,GANA,GANA,33.11,60.95,28.84,2,False
+021805,021304,Áncash,Santa,Moro,GANA,GANA,GANA,43.2,68.97,34.03,3,True
+021806,021305,Áncash,Santa,Nepeña,NO GANA,GANA,NO GANA,14.2,35.23,9.97,1,False
+021807,021306,Áncash,Santa,Samanco,GANA,GANA,GANA,33.1,55.6,22.32,3,True
+021808,021307,Áncash,Santa,Santa,NO GANA,GANA,GANA,22.74,53.7,19.16,2,False
+021809,021309,Áncash,Santa,Nuevo Chimbote,NO GANA,GANA,NO GANA,16.17,37.86,11.11,1,False
+021901,021401,Áncash,Sihuas,Sihuas,NO GANA,GANA,NO GANA,15.43,33.3,9.58,1,False
+021902,021407,Áncash,Sihuas,Acobamba,NO GANA,NO GANA,NO GANA,5.28,19.6,4.11,0,False
+021903,021402,Áncash,Sihuas,Alfonso Ugarte,NO GANA,NO GANA,NO GANA,1.64,16.67,4.73,0,False
+021904,021408,Áncash,Sihuas,Cashapampa,NO GANA,GANA,NO GANA,24.77,47.08,17.92,1,False
+021905,021403,Áncash,Sihuas,Chingalpo,NO GANA,NO GANA,NO GANA,5.19,29.81,11.04,0,False
+021906,021404,Áncash,Sihuas,Huayllabamba,NO GANA,NO GANA,NO GANA,9.05,21.34,6.89,0,False
+021907,021405,Áncash,Sihuas,Quiches,NO GANA,NO GANA,NO GANA,14.15,22.88,9.35,0,False
+021908,021409,Áncash,Sihuas,Ragash,NO GANA,GANA,NO GANA,10.57,31.07,11.19,1,False
+021909,021410,Áncash,Sihuas,San Juan,NO GANA,NO GANA,NO GANA,5.47,23.67,5.61,0,False
+021910,021406,Áncash,Sihuas,Sicsibamba,NO GANA,NO GANA,NO GANA,17.18,41.61,11.85,0,False
+022001,021501,Áncash,Yungay,Yungay,NO GANA,GANA,NO GANA,32.01,47.53,14.82,1,False
+022002,021502,Áncash,Yungay,Cascapara,GANA,GANA,NO GANA,64.79,75.31,32.05,2,False
+022003,021503,Áncash,Yungay,Mancos,NO GANA,GANA,NO GANA,28.69,47.4,14.47,1,False
+022004,021504,Áncash,Yungay,Matacoto,GANA,GANA,NO GANA,53.02,67.3,21.24,2,False
+022005,021505,Áncash,Yungay,Quillo,NO GANA,GANA,NO GANA,29.87,66.44,13.31,1,False
+022006,021506,Áncash,Yungay,Ranrahirca,NO GANA,GANA,NO GANA,34.09,49.57,15.47,1,False
+022007,021507,Áncash,Yungay,Shupluy,GANA,GANA,NO GANA,38.46,57.54,19.17,2,False
+022008,021508,Áncash,Yungay,Yanama,NO GANA,NO GANA,NO GANA,11.06,31.78,8.45,0,False
+030101,030101,Apurímac,Abancay,Abancay,NO GANA,NO GANA,NO GANA,22.98,31.37,5.91,0,False
+030102,030104,Apurímac,Abancay,Chacoche,NO GANA,GANA,NO GANA,33.91,48.58,8.6,1,False
+030103,030102,Apurímac,Abancay,Circa,NO GANA,NO GANA,NO GANA,24.34,33.55,5.97,0,False
+030104,030103,Apurímac,Abancay,Curahuasi,GANA,GANA,NO GANA,45.24,46.85,16.24,2,False
+030105,030105,Apurímac,Abancay,Huanipaca,NO GANA,NO GANA,NO GANA,38.74,34.01,9.34,0,False
+030106,030106,Apurímac,Abancay,Lambrama,NO GANA,NO GANA,NO GANA,25.8,32.22,6.82,0,False
+030107,030107,Apurímac,Abancay,Pichirhua,NO GANA,NO GANA,NO GANA,37.84,41.37,14.1,0,False
+030108,030108,Apurímac,Abancay,San Pedro de Cachora,GANA,GANA,NO GANA,38.66,49.02,13.91,2,False
+030109,030109,Apurímac,Abancay,Tamburco,GANA,GANA,NO GANA,37.04,40.89,8.68,2,False
+030201,030301,Apurímac,Andahuaylas,Andahuaylas,NO GANA,NO GANA,NO GANA,23.62,27.84,5.25,0,False
+030202,030302,Apurímac,Andahuaylas,Andarapa,NO GANA,NO GANA,NO GANA,25.77,29.18,5.17,0,False
+030203,030303,Apurímac,Andahuaylas,Chiara,NO GANA,NO GANA,NO GANA,25.22,31.98,6.3,0,False
+030204,030304,Apurímac,Andahuaylas,Huancarama,NO GANA,NO GANA,NO GANA,33.76,39.39,8.0,0,False
+030205,030305,Apurímac,Andahuaylas,Huancaray,GANA,NO GANA,NO GANA,42.71,37.47,7.28,1,False
+030206,030317,Apurímac,Andahuaylas,Huayana,NO GANA,NO GANA,NO GANA,24.18,28.84,10.19,0,False
+030207,030306,Apurímac,Andahuaylas,Kishuara,NO GANA,NO GANA,NO GANA,30.82,27.01,5.57,0,False
+030208,030307,Apurímac,Andahuaylas,Pacobamba,NO GANA,NO GANA,NO GANA,28.31,28.56,5.89,0,False
+030209,030313,Apurímac,Andahuaylas,Pacucha,NO GANA,NO GANA,NO GANA,26.53,27.51,4.68,0,False
+030210,030308,Apurímac,Andahuaylas,Pampachiri,NO GANA,NO GANA,NO GANA,31.38,33.91,8.99,0,False
+030211,030314,Apurímac,Andahuaylas,Pomacocha,NO GANA,NO GANA,NO GANA,34.46,31.92,11.26,0,False
+030212,030309,Apurímac,Andahuaylas,San Antonio de Cachi,NO GANA,NO GANA,NO GANA,28.75,36.93,10.1,0,False
+030213,030310,Apurímac,Andahuaylas,San Jerónimo,NO GANA,NO GANA,NO GANA,28.79,24.48,4.68,0,False
+030214,030318,Apurímac,Andahuaylas,San Miguel de Chaccrampa,GANA,NO GANA,NO GANA,40.99,30.85,4.05,1,False
+030215,030315,Apurímac,Andahuaylas,Santa María de Chicmo,GANA,GANA,NO GANA,51.88,54.91,13.12,2,False
+030216,030311,Apurímac,Andahuaylas,Talavera,NO GANA,GANA,NO GANA,37.52,41.0,6.95,1,False
+030217,030316,Apurímac,Andahuaylas,Tumay Huaraca,NO GANA,NO GANA,NO GANA,36.23,36.54,6.43,0,False
+030218,030312,Apurímac,Andahuaylas,Turpo,NO GANA,NO GANA,NO GANA,32.26,28.02,4.01,0,False
+030219,030319,Apurímac,Andahuaylas,Kaquiabamba,NO GANA,NO GANA,NO GANA,18.43,18.37,4.1,0,False
+030220,030320,Apurímac,Andahuaylas,José María Arguedas,,NO GANA,NO GANA,,13.8,2.99,0,False
+030301,030401,Apurímac,Antabamba,Antabamba,NO GANA,NO GANA,NO GANA,15.95,21.44,3.08,0,False
+030302,030402,Apurímac,Antabamba,El Oro,NO GANA,NO GANA,NO GANA,17.04,25.63,5.51,0,False
+030303,030403,Apurímac,Antabamba,Huaquirca,NO GANA,GANA,NO GANA,29.69,44.74,6.43,1,False
+030304,030404,Apurímac,Antabamba,Juan Espinoza Medrano,NO GANA,NO GANA,NO GANA,16.67,27.68,7.88,0,False
+030305,030405,Apurímac,Antabamba,Oropesa,NO GANA,NO GANA,NO GANA,27.53,28.61,4.95,0,False
+030306,030406,Apurímac,Antabamba,Pachaconas,NO GANA,NO GANA,NO GANA,17.68,33.26,6.95,0,False
+030307,030407,Apurímac,Antabamba,Sabaino,NO GANA,NO GANA,NO GANA,13.35,22.68,4.7,0,False
+030401,030201,Apurímac,Aymaraes,Chalhuanca,NO GANA,NO GANA,NO GANA,30.34,37.73,7.51,0,False
+030402,030202,Apurímac,Aymaraes,Capaya,NO GANA,NO GANA,NO GANA,27.63,42.31,12.67,0,False
+030403,030203,Apurímac,Aymaraes,Caraybamba,NO GANA,NO GANA,NO GANA,15.31,19.11,2.74,0,False
+030404,030206,Apurímac,Aymaraes,Chapimarca,NO GANA,NO GANA,NO GANA,17.23,36.63,7.39,0,False
+030405,030204,Apurímac,Aymaraes,Colcabamba,NO GANA,GANA,NO GANA,35.26,50.0,12.24,1,False
+030406,030205,Apurímac,Aymaraes,Cotaruse,NO GANA,NO GANA,NO GANA,23.94,36.06,6.63,0,False
+030407,030207,Apurímac,Aymaraes,Ihuayllo,NO GANA,NO GANA,NO GANA,26.9,26.56,8.01,0,False
+030408,030217,Apurímac,Aymaraes,Justo Apu Sahuaraura,NO GANA,NO GANA,NO GANA,18.39,35.93,8.55,0,False
+030409,030208,Apurímac,Aymaraes,Lucre,NO GANA,NO GANA,NO GANA,38.18,45.33,10.76,0,False
+030410,030209,Apurímac,Aymaraes,Pocohuanca,NO GANA,NO GANA,NO GANA,11.18,19.14,3.96,0,False
+030411,030216,Apurímac,Aymaraes,San Juan de Chacña,NO GANA,NO GANA,NO GANA,24.44,29.32,8.67,0,False
+030412,030210,Apurímac,Aymaraes,Sañayca,NO GANA,NO GANA,NO GANA,32.67,34.85,6.91,0,False
+030413,030211,Apurímac,Aymaraes,Soraya,GANA,NO GANA,NO GANA,43.75,42.6,12.62,1,False
+030414,030212,Apurímac,Aymaraes,Tapairihua,NO GANA,NO GANA,NO GANA,18.88,38.49,7.69,0,False
+030415,030213,Apurímac,Aymaraes,Tintay,NO GANA,GANA,NO GANA,30.19,48.92,12.24,1,False
+030416,030214,Apurímac,Aymaraes,Toraya,NO GANA,NO GANA,NO GANA,28.26,33.04,10.06,0,False
+030417,030215,Apurímac,Aymaraes,Yanaca,NO GANA,NO GANA,NO GANA,25.98,28.2,5.32,0,False
+030501,030501,Apurímac,Cotabambas,Tambobamba,NO GANA,NO GANA,NO GANA,6.39,14.61,3.51,0,False
+030502,030503,Apurímac,Cotabambas,Cotabambas,NO GANA,NO GANA,NO GANA,6.14,21.82,4.06,0,False
+030503,030502,Apurímac,Cotabambas,Coyllurqui,NO GANA,NO GANA,NO GANA,7.93,21.91,5.17,0,False
+030504,030504,Apurímac,Cotabambas,Haquira,NO GANA,NO GANA,NO GANA,4.12,12.84,2.42,0,False
+030505,030505,Apurímac,Cotabambas,Mara,NO GANA,NO GANA,NO GANA,5.75,21.31,5.43,0,False
+030506,030506,Apurímac,Cotabambas,Challhuahuacho,NO GANA,NO GANA,NO GANA,6.57,17.27,3.17,0,False
+030601,030701,Apurímac,Chincheros,Chincheros,NO GANA,NO GANA,NO GANA,18.85,22.96,3.85,0,False
+030602,030705,Apurímac,Chincheros,Anco-Huallo,NO GANA,NO GANA,NO GANA,24.32,27.84,4.98,0,False
+030603,030704,Apurímac,Chincheros,Cocharcas,NO GANA,NO GANA,NO GANA,33.0,32.08,7.57,0,False
+030604,030706,Apurímac,Chincheros,Huaccana,NO GANA,NO GANA,NO GANA,19.42,20.01,5.41,0,False
+030605,030703,Apurímac,Chincheros,Ocobamba,GANA,GANA,NO GANA,49.26,52.43,12.67,2,False
+030606,030702,Apurímac,Chincheros,Ongoy,NO GANA,NO GANA,NO GANA,32.52,31.67,8.16,0,False
+030607,030707,Apurímac,Chincheros,Uranmarca,NO GANA,NO GANA,NO GANA,38.01,39.68,9.66,0,False
+030608,030708,Apurímac,Chincheros,Ranracancha,NO GANA,NO GANA,NO GANA,15.96,16.12,3.68,0,False
+030609,030709,Apurímac,Chincheros,Rocchacc,,,NO GANA,,,2.74,0,False
+030610,030710,Apurímac,Chincheros,El Porvenir,,,NO GANA,,,9.58,0,False
+030611,030711,Apurímac,Chincheros,Los Chankas,,,NO GANA,,,3.19,0,False
+030701,030601,Apurímac,Grau,Chuquibambilla,NO GANA,NO GANA,NO GANA,12.09,15.26,1.84,0,False
+030702,030602,Apurímac,Grau,Curpahuasi,NO GANA,NO GANA,NO GANA,17.26,24.7,4.14,0,False
+030703,030605,Apurímac,Grau,Gamarra,NO GANA,NO GANA,NO GANA,24.64,34.81,9.83,0,False
+030704,030603,Apurímac,Grau,Huayllati,NO GANA,NO GANA,NO GANA,10.5,26.47,5.45,0,False
+030705,030604,Apurímac,Grau,Mamara,NO GANA,NO GANA,NO GANA,18.41,23.03,8.21,0,False
+030706,030606,Apurímac,Grau,Micaela Bastidas,NO GANA,NO GANA,NO GANA,5.59,11.32,1.26,0,False
+030707,030608,Apurímac,Grau,Pataypampa,NO GANA,NO GANA,NO GANA,6.74,21.29,2.29,0,False
+030708,030607,Apurímac,Grau,Progreso,NO GANA,NO GANA,NO GANA,22.46,27.14,5.55,0,False
+030709,030609,Apurímac,Grau,San Antonio,NO GANA,NO GANA,NO GANA,13.22,14.19,3.91,0,False
+030710,030613,Apurímac,Grau,Santa Rosa,NO GANA,NO GANA,NO GANA,10.34,16.49,2.72,0,False
+030711,030610,Apurímac,Grau,Turpay,NO GANA,NO GANA,NO GANA,13.54,16.93,4.36,0,False
+030712,030611,Apurímac,Grau,Vilcabamba,NO GANA,NO GANA,NO GANA,22.28,32.28,4.28,0,False
+030713,030612,Apurímac,Grau,Virundo,NO GANA,NO GANA,NO GANA,18.87,24.05,5.25,0,False
+030714,030614,Apurímac,Grau,Curasco,NO GANA,NO GANA,NO GANA,13.61,20.59,1.99,0,False
+040101,040101,Arequipa,Arequipa,Arequipa,NO GANA,NO GANA,NO GANA,7.28,16.6,4.17,0,False
+040102,040128,Arequipa,Arequipa,Alto Selva Alegre,NO GANA,NO GANA,NO GANA,9.82,21.67,4.61,0,False
+040103,040102,Arequipa,Arequipa,Cayma,NO GANA,NO GANA,NO GANA,9.79,21.3,4.14,0,False
+040104,040103,Arequipa,Arequipa,Cerro Colorado,NO GANA,NO GANA,NO GANA,10.13,23.03,3.91,0,False
+040105,040104,Arequipa,Arequipa,Characato,NO GANA,GANA,NO GANA,14.21,30.34,5.74,1,False
+040106,040105,Arequipa,Arequipa,Chiguata,NO GANA,NO GANA,NO GANA,13.48,29.08,4.38,0,False
+040107,040127,Arequipa,Arequipa,Jacobo Hunter,NO GANA,NO GANA,NO GANA,9.03,21.36,4.0,0,False
+040108,040106,Arequipa,Arequipa,La Joya,NO GANA,NO GANA,NO GANA,12.28,23.45,3.27,0,False
+040109,040126,Arequipa,Arequipa,Mariano Melgar,NO GANA,NO GANA,NO GANA,9.97,23.12,4.77,0,False
+040110,040107,Arequipa,Arequipa,Miraflores,NO GANA,NO GANA,NO GANA,9.57,22.56,4.96,0,False
+040111,040108,Arequipa,Arequipa,Mollebaya,NO GANA,NO GANA,NO GANA,10.75,23.4,5.28,0,False
+040112,040109,Arequipa,Arequipa,Paucarpata,NO GANA,NO GANA,NO GANA,9.68,22.9,4.99,0,False
+040113,040110,Arequipa,Arequipa,Pocsi,NO GANA,NO GANA,NO GANA,9.84,29.52,5.77,0,False
+040114,040111,Arequipa,Arequipa,Polobaya,NO GANA,NO GANA,NO GANA,7.08,23.79,6.12,0,False
+040115,040112,Arequipa,Arequipa,Quequeña,NO GANA,NO GANA,NO GANA,10.59,26.57,6.05,0,False
+040116,040113,Arequipa,Arequipa,Sabandía,NO GANA,NO GANA,NO GANA,12.42,25.51,5.69,0,False
+040117,040114,Arequipa,Arequipa,Sachaca,NO GANA,NO GANA,NO GANA,7.16,18.75,3.52,0,False
+040118,040115,Arequipa,Arequipa,San Juan de Siguas,NO GANA,GANA,NO GANA,24.31,40.47,5.42,1,False
+040119,040116,Arequipa,Arequipa,San Juan de Tarucani,NO GANA,NO GANA,NO GANA,9.54,27.73,2.48,0,False
+040120,040117,Arequipa,Arequipa,Santa Isabel de Siguas,NO GANA,GANA,NO GANA,14.01,36.63,7.56,1,False
+040121,040118,Arequipa,Arequipa,Santa Rita de Siguas,NO GANA,NO GANA,NO GANA,16.21,26.51,2.4,0,False
+040122,040119,Arequipa,Arequipa,Socabaya,NO GANA,NO GANA,NO GANA,9.9,21.89,4.58,0,False
+040123,040120,Arequipa,Arequipa,Tiabaya,NO GANA,NO GANA,NO GANA,8.72,22.4,3.6,0,False
+040124,040121,Arequipa,Arequipa,Uchumayo,NO GANA,NO GANA,NO GANA,10.79,23.41,3.86,0,False
+040125,040122,Arequipa,Arequipa,Vítor,NO GANA,GANA,NO GANA,16.58,31.96,5.39,1,False
+040126,040123,Arequipa,Arequipa,Yanahuara,NO GANA,NO GANA,NO GANA,6.25,13.84,3.32,0,False
+040127,040124,Arequipa,Arequipa,Yarabamba,NO GANA,GANA,NO GANA,17.03,34.07,6.24,1,False
+040128,040125,Arequipa,Arequipa,Yura,NO GANA,NO GANA,NO GANA,12.86,29.28,4.07,0,False
+040129,040129,Arequipa,Arequipa,José Luis Bustamante y Rivero,NO GANA,NO GANA,NO GANA,7.62,17.89,3.86,0,False
+040201,040301,Arequipa,Camaná,Camaná,NO GANA,GANA,NO GANA,21.21,37.81,11.57,1,False
+040202,040302,Arequipa,Camaná,José María Quimper,NO GANA,GANA,NO GANA,27.02,45.99,13.0,1,False
+040203,040303,Arequipa,Camaná,Mariano Nicolás Valcárcel,NO GANA,GANA,NO GANA,30.04,43.64,8.97,1,False
+040204,040304,Arequipa,Camaná,Mariscal Cáceres,NO GANA,GANA,NO GANA,23.65,37.03,10.39,1,False
+040205,040305,Arequipa,Camaná,Nicolás de Piérola,NO GANA,GANA,NO GANA,23.45,40.71,10.88,1,False
+040206,040306,Arequipa,Camaná,Ocoña,NO GANA,GANA,NO GANA,28.33,50.33,18.38,1,False
+040207,040307,Arequipa,Camaná,Quilca,GANA,GANA,NO GANA,37.28,45.27,12.75,2,False
+040208,040308,Arequipa,Camaná,Samuel Pastor,NO GANA,GANA,NO GANA,25.96,39.82,10.23,1,False
+040301,040401,Arequipa,Caravelí,Caravelí,GANA,GANA,GANA,43.55,62.96,26.57,3,True
+040302,040402,Arequipa,Caravelí,Acarí,GANA,GANA,GANA,45.98,70.19,28.83,3,True
+040303,040403,Arequipa,Caravelí,Atico,GANA,GANA,NO GANA,38.3,61.37,22.71,2,False
+040304,040404,Arequipa,Caravelí,Atiquipa,GANA,GANA,GANA,55.22,80.77,35.25,3,True
+040305,040405,Arequipa,Caravelí,Bella Unión,GANA,GANA,GANA,48.26,62.98,25.39,3,True
+040306,040406,Arequipa,Caravelí,Cahuacho,GANA,GANA,GANA,61.52,75.64,41.96,3,True
+040307,040407,Arequipa,Caravelí,Chala,GANA,GANA,NO GANA,53.84,77.74,26.57,2,False
+040308,040408,Arequipa,Caravelí,Chaparra,GANA,GANA,NO GANA,44.76,66.88,21.64,2,False
+040309,040409,Arequipa,Caravelí,Huanuhuanu,NO GANA,GANA,NO GANA,26.41,41.88,10.81,1,False
+040310,040410,Arequipa,Caravelí,Jaqui,GANA,GANA,GANA,62.15,80.17,40.5,3,True
+040311,040411,Arequipa,Caravelí,Lomas,GANA,GANA,GANA,58.26,73.74,37.71,3,True
+040312,040412,Arequipa,Caravelí,Quicacha,GANA,GANA,NO GANA,54.6,83.48,30.66,2,False
+040313,040413,Arequipa,Caravelí,Yauca,GANA,GANA,GANA,71.35,82.25,51.42,3,True
+040401,040501,Arequipa,Castilla,Aplao,NO GANA,GANA,NO GANA,17.57,35.76,9.24,1,False
+040402,040502,Arequipa,Castilla,Andagua,NO GANA,NO GANA,NO GANA,22.2,39.73,4.03,0,False
+040403,040503,Arequipa,Castilla,Ayo,NO GANA,GANA,NO GANA,24.53,51.16,13.74,1,False
+040404,040504,Arequipa,Castilla,Chachas,NO GANA,NO GANA,NO GANA,11.44,24.95,3.11,0,False
+040405,040505,Arequipa,Castilla,Chilcaymarca,NO GANA,NO GANA,NO GANA,12.32,22.26,2.22,0,False
+040406,040506,Arequipa,Castilla,Choco,NO GANA,GANA,NO GANA,9.78,42.4,5.62,1,False
+040407,040507,Arequipa,Castilla,Huancarqui,NO GANA,GANA,NO GANA,20.26,39.14,7.68,1,False
+040408,040508,Arequipa,Castilla,Machaguay,NO GANA,NO GANA,NO GANA,15.13,23.34,3.44,0,False
+040409,040509,Arequipa,Castilla,Orcopampa,NO GANA,NO GANA,NO GANA,13.92,25.75,2.34,0,False
+040410,040510,Arequipa,Castilla,Pampacolca,NO GANA,NO GANA,NO GANA,11.99,34.25,6.15,0,False
+040411,040511,Arequipa,Castilla,Tipán,NO GANA,NO GANA,NO GANA,9.96,24.38,4.72,0,False
+040412,040513,Arequipa,Castilla,Uñón,NO GANA,NO GANA,NO GANA,10.66,23.85,1.14,0,False
+040413,040512,Arequipa,Castilla,Uraca,NO GANA,GANA,NO GANA,17.03,37.03,9.16,1,False
+040414,040514,Arequipa,Castilla,Viraco,NO GANA,GANA,NO GANA,22.11,42.92,12.45,1,False
+040501,040201,Arequipa,Caylloma,Chivay,NO GANA,NO GANA,NO GANA,23.66,34.05,3.14,0,False
+040502,040202,Arequipa,Caylloma,Achoma,NO GANA,NO GANA,NO GANA,17.19,29.93,3.0,0,False
+040503,040203,Arequipa,Caylloma,Cabanaconde,NO GANA,NO GANA,NO GANA,15.63,37.31,9.86,0,False
+040504,040205,Arequipa,Caylloma,Callalli,NO GANA,NO GANA,NO GANA,19.62,29.01,2.07,0,False
+040505,040204,Arequipa,Caylloma,Caylloma,NO GANA,NO GANA,NO GANA,17.98,22.21,2.91,0,False
+040506,040206,Arequipa,Caylloma,Coporaque,NO GANA,NO GANA,NO GANA,12.31,29.21,3.5,0,False
+040507,040207,Arequipa,Caylloma,Huambo,NO GANA,NO GANA,NO GANA,9.92,30.1,4.55,0,False
+040508,040208,Arequipa,Caylloma,Huanca,NO GANA,NO GANA,NO GANA,5.59,22.38,4.66,0,False
+040509,040209,Arequipa,Caylloma,Ichupampa,NO GANA,NO GANA,NO GANA,12.12,19.74,1.76,0,False
+040510,040210,Arequipa,Caylloma,Lari,NO GANA,GANA,NO GANA,40.36,44.53,4.22,1,False
+040511,040211,Arequipa,Caylloma,Lluta,NO GANA,NO GANA,NO GANA,4.99,17.92,4.42,0,False
+040512,040212,Arequipa,Caylloma,Maca,NO GANA,GANA,NO GANA,24.71,51.66,5.63,1,False
+040513,040213,Arequipa,Caylloma,Madrigal,NO GANA,NO GANA,NO GANA,15.2,29.51,2.27,0,False
+040514,040214,Arequipa,Caylloma,San Antonio de Chuca,NO GANA,NO GANA,NO GANA,23.14,33.1,4.35,0,False
+040515,040215,Arequipa,Caylloma,Sibayo,NO GANA,NO GANA,NO GANA,17.0,26.58,4.15,0,False
+040516,040216,Arequipa,Caylloma,Tapay,NO GANA,GANA,NO GANA,19.85,43.89,8.12,1,False
+040517,040217,Arequipa,Caylloma,Tisco,NO GANA,NO GANA,NO GANA,15.71,22.69,2.5,0,False
+040518,040218,Arequipa,Caylloma,Tuti,NO GANA,NO GANA,NO GANA,15.89,26.17,2.2,0,False
+040519,040219,Arequipa,Caylloma,Yanque,NO GANA,NO GANA,NO GANA,23.12,35.59,3.08,0,False
+040520,040220,Arequipa,Caylloma,Majes,NO GANA,NO GANA,NO GANA,14.11,25.71,3.54,0,False
+040601,040601,Arequipa,Condesuyos,Chuquibamba,NO GANA,GANA,NO GANA,28.81,47.96,9.52,1,False
+040602,040602,Arequipa,Condesuyos,Andaray,NO GANA,NO GANA,NO GANA,7.91,24.04,3.91,0,False
+040603,040603,Arequipa,Condesuyos,Cayarani,NO GANA,NO GANA,NO GANA,8.23,12.89,1.46,0,False
+040604,040604,Arequipa,Condesuyos,Chichas,NO GANA,NO GANA,NO GANA,17.81,34.55,12.57,0,False
+040605,040605,Arequipa,Condesuyos,Iray,GANA,GANA,NO GANA,38.46,52.97,9.27,2,False
+040606,040608,Arequipa,Condesuyos,Río Grande,NO GANA,GANA,NO GANA,25.05,40.33,10.24,1,False
+040607,040606,Arequipa,Condesuyos,Salamanca,NO GANA,NO GANA,NO GANA,9.52,30.1,8.21,0,False
+040608,040607,Arequipa,Condesuyos,Yanaquihua,NO GANA,GANA,NO GANA,12.71,37.56,7.34,1,False
+040701,040701,Arequipa,Islay,Mollendo,NO GANA,NO GANA,NO GANA,9.27,18.7,4.61,0,False
+040702,040702,Arequipa,Islay,Cocachacra,NO GANA,NO GANA,NO GANA,7.43,15.58,3.95,0,False
+040703,040703,Arequipa,Islay,Dean Valdivia,NO GANA,NO GANA,NO GANA,6.69,13.48,2.77,0,False
+040704,040704,Arequipa,Islay,Islay,NO GANA,GANA,NO GANA,18.12,38.3,9.27,1,False
+040705,040705,Arequipa,Islay,Mejía,NO GANA,NO GANA,NO GANA,8.82,18.15,3.8,0,False
+040706,040706,Arequipa,Islay,Punta de Bombón,NO GANA,NO GANA,NO GANA,6.76,14.27,2.68,0,False
+040801,040801,Arequipa,La Unión,Cotahuasi,NO GANA,NO GANA,NO GANA,18.99,30.93,4.74,0,False
+040802,040802,Arequipa,La Unión,Alca,NO GANA,NO GANA,NO GANA,20.95,35.81,7.0,0,False
+040803,040803,Arequipa,La Unión,Charcana,NO GANA,NO GANA,NO GANA,11.81,29.87,3.26,0,False
+040804,040804,Arequipa,La Unión,Huaynacotas,NO GANA,NO GANA,NO GANA,21.67,37.86,7.07,0,False
+040805,040805,Arequipa,La Unión,Pampamarca,NO GANA,NO GANA,NO GANA,12.28,26.65,5.21,0,False
+040806,040806,Arequipa,La Unión,Puyca,NO GANA,NO GANA,NO GANA,6.9,22.79,5.07,0,False
+040807,040807,Arequipa,La Unión,Quechualla,NO GANA,NO GANA,NO GANA,7.17,21.74,4.0,0,False
+040808,040808,Arequipa,La Unión,Sayla,NO GANA,NO GANA,NO GANA,29.32,40.68,17.33,0,False
+040809,040809,Arequipa,La Unión,Tauría,NO GANA,GANA,NO GANA,26.89,52.89,17.8,1,False
+040810,040810,Arequipa,La Unión,Tomepampa,NO GANA,GANA,NO GANA,26.9,48.62,10.04,1,False
+040811,040811,Arequipa,La Unión,Toro,NO GANA,NO GANA,NO GANA,8.88,19.37,3.85,0,False
+050101,050101,Ayacucho,Huamanga,Ayacucho,NO GANA,NO GANA,NO GANA,20.36,29.29,5.94,0,False
+050102,050111,Ayacucho,Huamanga,Acocro,NO GANA,NO GANA,NO GANA,21.4,22.14,4.92,0,False
+050103,050102,Ayacucho,Huamanga,Acos Vinchos,NO GANA,NO GANA,NO GANA,28.26,33.98,8.45,0,False
+050104,050103,Ayacucho,Huamanga,Carmen Alto,NO GANA,NO GANA,NO GANA,20.79,29.49,5.73,0,False
+050105,050104,Ayacucho,Huamanga,Chiara,NO GANA,NO GANA,NO GANA,18.68,28.49,6.54,0,False
+050106,050113,Ayacucho,Huamanga,Ocros,NO GANA,NO GANA,NO GANA,22.45,33.65,7.51,0,False
+050107,050114,Ayacucho,Huamanga,Pacaycasa,GANA,GANA,NO GANA,48.72,60.12,18.59,2,False
+050108,050105,Ayacucho,Huamanga,Quinua,NO GANA,NO GANA,NO GANA,28.42,44.22,11.57,0,False
+050109,050106,Ayacucho,Huamanga,San José de Ticllas,NO GANA,NO GANA,NO GANA,36.19,44.49,12.78,0,False
+050110,050107,Ayacucho,Huamanga,San Juan Bautista,NO GANA,NO GANA,NO GANA,19.22,28.36,5.33,0,False
+050111,050108,Ayacucho,Huamanga,Santiago de Pischa,NO GANA,GANA,NO GANA,23.55,46.68,10.28,1,False
+050112,050112,Ayacucho,Huamanga,Socos,NO GANA,NO GANA,NO GANA,33.54,32.85,6.01,0,False
+050113,050110,Ayacucho,Huamanga,Tambillo,NO GANA,NO GANA,NO GANA,34.26,45.61,11.74,0,False
+050114,050109,Ayacucho,Huamanga,Vinchos,NO GANA,NO GANA,NO GANA,16.36,24.32,3.91,0,False
+050115,050115,Ayacucho,Huamanga,Jesús Nazareno,NO GANA,NO GANA,NO GANA,25.21,33.75,6.17,0,False
+050116,050116,Ayacucho,Huamanga,Andrés Avelino Cáceres Dorregaray,,NO GANA,NO GANA,,33.24,7.33,0,False
+050201,050201,Ayacucho,Cangallo,Cangallo,NO GANA,NO GANA,NO GANA,13.58,19.76,3.14,0,False
+050202,050204,Ayacucho,Cangallo,Chuschi,NO GANA,NO GANA,NO GANA,13.96,16.79,4.91,0,False
+050203,050206,Ayacucho,Cangallo,Los Morochucos,NO GANA,NO GANA,NO GANA,15.95,17.49,3.97,0,False
+050204,050211,Ayacucho,Cangallo,María Parado de Bellido,NO GANA,NO GANA,NO GANA,23.77,24.94,7.69,0,False
+050205,050207,Ayacucho,Cangallo,Paras,NO GANA,NO GANA,NO GANA,21.21,25.53,4.82,0,False
+050206,050208,Ayacucho,Cangallo,Totos,NO GANA,NO GANA,NO GANA,13.76,17.15,4.85,0,False
+050301,050801,Ayacucho,Huanca Sancos,Sancos,NO GANA,NO GANA,NO GANA,24.48,29.68,5.36,0,False
+050302,050804,Ayacucho,Huanca Sancos,Carapo,NO GANA,NO GANA,NO GANA,9.18,14.24,4.63,0,False
+050303,050802,Ayacucho,Huanca Sancos,Sacsamarca,NO GANA,NO GANA,NO GANA,24.26,31.98,6.55,0,False
+050304,050803,Ayacucho,Huanca Sancos,Santiago de Lucanamarca,NO GANA,NO GANA,NO GANA,14.85,17.51,3.59,0,False
+050401,050301,Ayacucho,Huanta,Huanta,NO GANA,NO GANA,NO GANA,27.78,33.67,7.11,0,False
+050402,050302,Ayacucho,Huanta,Ayahuanco,NO GANA,NO GANA,NO GANA,26.28,40.3,4.07,0,False
+050403,050303,Ayacucho,Huanta,Huamanguilla,NO GANA,NO GANA,NO GANA,23.48,31.36,7.17,0,False
+050404,050304,Ayacucho,Huanta,Iguaín,NO GANA,GANA,NO GANA,36.5,44.76,11.0,1,False
+050405,050305,Ayacucho,Huanta,Luricocha,NO GANA,GANA,NO GANA,43.22,49.77,11.88,1,False
+050406,050307,Ayacucho,Huanta,Santillana,NO GANA,NO GANA,NO GANA,29.06,29.79,6.98,0,False
+050407,050308,Ayacucho,Huanta,Sivia,NO GANA,NO GANA,NO GANA,30.41,33.01,8.87,0,False
+050408,050309,Ayacucho,Huanta,Llochegua,NO GANA,NO GANA,NO GANA,22.02,25.53,5.38,0,False
+050409,050310,Ayacucho,Huanta,Canayre,,NO GANA,NO GANA,,17.9,6.01,0,False
+050410,050311,Ayacucho,Huanta,Uchuraccay,,NO GANA,NO GANA,,29.92,9.27,0,False
+050411,050312,Ayacucho,Huanta,Pucacolpa,,NO GANA,NO GANA,,32.31,2.88,0,False
+050412,050313,Ayacucho,Huanta,Chaca,,,NO GANA,,,4.18,0,False
+050501,050401,Ayacucho,La Mar,San Miguel,NO GANA,NO GANA,NO GANA,25.21,35.12,6.18,0,False
+050502,050402,Ayacucho,La Mar,Anco,NO GANA,NO GANA,NO GANA,26.57,28.5,7.5,0,False
+050503,050403,Ayacucho,La Mar,Ayna,GANA,GANA,NO GANA,48.4,55.88,13.9,2,False
+050504,050404,Ayacucho,La Mar,Chilcas,NO GANA,NO GANA,NO GANA,14.44,24.62,7.34,0,False
+050505,050405,Ayacucho,La Mar,Chungui,NO GANA,NO GANA,NO GANA,22.98,21.11,5.22,0,False
+050506,050407,Ayacucho,La Mar,Luis Carranza,NO GANA,NO GANA,NO GANA,31.16,44.27,14.06,0,False
+050507,050408,Ayacucho,La Mar,Santa Rosa,NO GANA,NO GANA,NO GANA,35.59,31.45,8.31,0,False
+050508,050406,Ayacucho,La Mar,Tambo,NO GANA,NO GANA,NO GANA,39.87,45.48,6.3,0,False
+050509,050409,Ayacucho,La Mar,Samugari,,NO GANA,NO GANA,,36.52,7.37,0,False
+050510,050410,Ayacucho,La Mar,Anchihuay,,NO GANA,NO GANA,,29.35,4.59,0,False
+050511,050411,Ayacucho,La Mar,Oronccoy,,,NO GANA,,,3.36,0,False
+050601,050501,Ayacucho,Lucanas,Puquio,NO GANA,NO GANA,NO GANA,23.54,33.49,7.58,0,False
+050602,050502,Ayacucho,Lucanas,Aucará,NO GANA,GANA,NO GANA,36.35,46.95,12.01,1,False
+050603,050503,Ayacucho,Lucanas,Cabana,NO GANA,NO GANA,NO GANA,29.59,40.9,15.28,0,False
+050604,050504,Ayacucho,Lucanas,Carmen Salcedo,NO GANA,NO GANA,NO GANA,21.7,26.97,5.6,0,False
+050605,050506,Ayacucho,Lucanas,Chaviña,NO GANA,NO GANA,NO GANA,25.71,45.07,10.63,0,False
+050606,050508,Ayacucho,Lucanas,Chipao,NO GANA,NO GANA,NO GANA,26.8,35.02,6.51,0,False
+050607,050510,Ayacucho,Lucanas,Huac-Huas,NO GANA,GANA,NO GANA,40.07,54.07,23.08,1,False
+050608,050511,Ayacucho,Lucanas,Laramate,GANA,GANA,GANA,44.63,57.95,28.84,3,True
+050609,050512,Ayacucho,Lucanas,Leoncio Prado,NO GANA,GANA,NO GANA,34.53,64.44,18.48,1,False
+050610,050514,Ayacucho,Lucanas,Llauta,GANA,GANA,GANA,51.98,62.62,31.78,3,True
+050611,050513,Ayacucho,Lucanas,Lucanas,NO GANA,GANA,NO GANA,31.4,47.47,14.92,1,False
+050612,050516,Ayacucho,Lucanas,Ocaña,GANA,GANA,GANA,44.1,64.2,25.7,3,True
+050613,050517,Ayacucho,Lucanas,Otoca,GANA,GANA,NO GANA,52.32,71.86,27.72,2,False
+050614,050529,Ayacucho,Lucanas,Saisa,NO GANA,GANA,NO GANA,32.47,47.89,6.49,1,False
+050615,050532,Ayacucho,Lucanas,San Cristóbal,NO GANA,NO GANA,NO GANA,16.07,30.54,3.32,0,False
+050616,050521,Ayacucho,Lucanas,San Juan,NO GANA,GANA,NO GANA,31.11,47.51,16.42,1,False
+050617,050522,Ayacucho,Lucanas,San Pedro,GANA,GANA,NO GANA,46.57,60.4,14.48,2,False
+050618,050531,Ayacucho,Lucanas,San Pedro de Palco,NO GANA,GANA,NO GANA,28.77,48.6,14.88,1,False
+050619,050520,Ayacucho,Lucanas,Sancos,NO GANA,GANA,NO GANA,38.24,58.96,17.64,1,False
+050620,050524,Ayacucho,Lucanas,Santa Ana de Huaycahuacho,GANA,NO GANA,NO GANA,51.07,44.74,14.41,1,False
+050621,050525,Ayacucho,Lucanas,Santa Lucía,NO GANA,GANA,NO GANA,41.83,72.54,30.82,1,False
+050701,050601,Ayacucho,Parinacochas,Coracora,NO GANA,NO GANA,NO GANA,17.31,23.62,3.9,0,False
+050702,050605,Ayacucho,Parinacochas,Chumpi,NO GANA,NO GANA,NO GANA,33.82,44.2,9.47,0,False
+050703,050604,Ayacucho,Parinacochas,Coronel Castañeda,NO GANA,GANA,NO GANA,27.3,59.93,4.95,1,False
+050704,050608,Ayacucho,Parinacochas,Pacapausa,NO GANA,NO GANA,NO GANA,17.98,27.14,8.02,0,False
+050705,050611,Ayacucho,Parinacochas,Pullo,NO GANA,GANA,NO GANA,38.6,57.61,21.0,1,False
+050706,050612,Ayacucho,Parinacochas,Puyusca,NO GANA,NO GANA,NO GANA,25.81,43.89,14.92,0,False
+050707,050615,Ayacucho,Parinacochas,San Francisco de Rivacayco,NO GANA,GANA,NO GANA,27.84,48.66,14.89,1,False
+050708,050616,Ayacucho,Parinacochas,Upahuacho,NO GANA,NO GANA,NO GANA,25.42,39.8,6.9,0,False
+050801,051001,Ayacucho,Páucar del Sara Sara,Pausa,NO GANA,NO GANA,NO GANA,28.73,35.74,10.02,0,False
+050802,051002,Ayacucho,Páucar del Sara Sara,Colta,NO GANA,NO GANA,NO GANA,15.98,22.04,4.22,0,False
+050803,051003,Ayacucho,Páucar del Sara Sara,Corculla,NO GANA,NO GANA,NO GANA,26.14,42.58,7.14,0,False
+050804,051004,Ayacucho,Páucar del Sara Sara,Lampa,NO GANA,NO GANA,NO GANA,15.98,30.14,5.69,0,False
+050805,051005,Ayacucho,Páucar del Sara Sara,Marcabamba,NO GANA,GANA,NO GANA,26.89,46.79,10.68,1,False
+050806,051006,Ayacucho,Páucar del Sara Sara,Oyolo,NO GANA,NO GANA,NO GANA,12.62,22.98,3.86,0,False
+050807,051007,Ayacucho,Páucar del Sara Sara,Pararca,NO GANA,NO GANA,NO GANA,25.59,32.37,8.67,0,False
+050808,051008,Ayacucho,Páucar del Sara Sara,San Javier de Alpabamba,NO GANA,GANA,NO GANA,28.07,49.75,9.24,1,False
+050809,051009,Ayacucho,Páucar del Sara Sara,San José de Ushua,NO GANA,NO GANA,NO GANA,17.48,40.65,7.59,0,False
+050810,051010,Ayacucho,Páucar del Sara Sara,Sara Sara,NO GANA,NO GANA,NO GANA,22.51,31.08,14.09,0,False
+050901,051101,Ayacucho,Sucre,Querobamba,NO GANA,NO GANA,NO GANA,29.91,36.04,9.24,0,False
+050902,051102,Ayacucho,Sucre,Belén,NO GANA,NO GANA,NO GANA,29.73,33.33,7.22,0,False
+050903,051103,Ayacucho,Sucre,Chalcos,NO GANA,GANA,NO GANA,38.02,51.38,11.76,1,False
+050904,051110,Ayacucho,Sucre,Chilcayoc,NO GANA,GANA,NO GANA,31.22,61.9,21.05,1,False
+050905,051109,Ayacucho,Sucre,Huacaña,GANA,GANA,NO GANA,38.22,43.98,11.18,2,False
+050906,051111,Ayacucho,Sucre,Morcolla,NO GANA,NO GANA,NO GANA,27.74,40.5,13.99,0,False
+050907,051105,Ayacucho,Sucre,Paico,NO GANA,NO GANA,NO GANA,28.3,32.23,4.5,0,False
+050908,051107,Ayacucho,Sucre,San Pedro de Larcay,NO GANA,NO GANA,NO GANA,23.83,19.27,5.57,0,False
+050909,051104,Ayacucho,Sucre,San Salvador de Quije,NO GANA,NO GANA,NO GANA,15.74,30.18,3.85,0,False
+050910,051106,Ayacucho,Sucre,Santiago de Paucaray,NO GANA,NO GANA,NO GANA,25.35,34.33,11.37,0,False
+050911,051108,Ayacucho,Sucre,Soras,NO GANA,NO GANA,NO GANA,26.06,26.85,13.71,0,False
+051001,050701,Ayacucho,Víctor Fajardo,Huancapi,NO GANA,NO GANA,NO GANA,18.84,20.94,2.66,0,False
+051002,050702,Ayacucho,Víctor Fajardo,Alcamenca,NO GANA,NO GANA,NO GANA,7.28,14.89,1.89,0,False
+051003,050703,Ayacucho,Víctor Fajardo,Apongo,NO GANA,NO GANA,NO GANA,22.54,38.59,11.67,0,False
+051004,050715,Ayacucho,Víctor Fajardo,Asquipata,NO GANA,NO GANA,NO GANA,29.37,42.31,8.66,0,False
+051005,050704,Ayacucho,Víctor Fajardo,Canaria,NO GANA,NO GANA,NO GANA,25.03,37.47,6.02,0,False
+051006,050706,Ayacucho,Víctor Fajardo,Cayara,NO GANA,NO GANA,NO GANA,8.11,21.56,3.85,0,False
+051007,050707,Ayacucho,Víctor Fajardo,Colca,NO GANA,NO GANA,NO GANA,25.41,25.97,7.32,0,False
+051008,050709,Ayacucho,Víctor Fajardo,Huamanquiquia,NO GANA,NO GANA,NO GANA,17.21,20.22,1.89,0,False
+051009,050710,Ayacucho,Víctor Fajardo,Huancaraylla,NO GANA,NO GANA,NO GANA,23.36,40.66,8.25,0,False
+051010,050708,Ayacucho,Víctor Fajardo,Hualla,NO GANA,NO GANA,NO GANA,18.64,19.69,2.05,0,False
+051011,050713,Ayacucho,Víctor Fajardo,Sarhua,NO GANA,NO GANA,NO GANA,4.74,6.56,1.1,0,False
+051012,050714,Ayacucho,Víctor Fajardo,Vilcanchos,NO GANA,NO GANA,NO GANA,21.45,21.98,6.07,0,False
+051101,050901,Ayacucho,Vilcas Huamán,Vilcas Huamán,NO GANA,NO GANA,NO GANA,20.95,30.52,6.99,0,False
+051102,050903,Ayacucho,Vilcas Huamán,Accomarca,NO GANA,NO GANA,NO GANA,10.52,16.35,3.43,0,False
+051103,050904,Ayacucho,Vilcas Huamán,Carhuanca,NO GANA,NO GANA,NO GANA,29.1,41.18,10.07,0,False
+051104,050905,Ayacucho,Vilcas Huamán,Concepción,NO GANA,NO GANA,NO GANA,11.42,22.09,6.26,0,False
+051105,050906,Ayacucho,Vilcas Huamán,Huambalpa,NO GANA,NO GANA,NO GANA,18.79,38.33,7.41,0,False
+051106,050908,Ayacucho,Vilcas Huamán,Independencia,NO GANA,NO GANA,NO GANA,17.93,29.98,5.62,0,False
+051107,050907,Ayacucho,Vilcas Huamán,Saurama,NO GANA,NO GANA,NO GANA,16.83,28.29,5.0,0,False
+051108,050902,Ayacucho,Vilcas Huamán,Vischongo,NO GANA,NO GANA,NO GANA,21.21,31.76,6.97,0,False
+060101,060101,Cajamarca,Cajamarca,Cajamarca,GANA,GANA,NO GANA,35.97,42.22,11.81,2,False
+060102,060102,Cajamarca,Cajamarca,Asunción,GANA,NO GANA,NO GANA,34.74,22.69,7.41,1,False
+060103,060104,Cajamarca,Cajamarca,Chetilla,GANA,NO GANA,NO GANA,49.11,24.24,7.75,1,False
+060104,060103,Cajamarca,Cajamarca,Cospán,GANA,NO GANA,NO GANA,43.01,35.96,16.51,1,False
+060105,060105,Cajamarca,Cajamarca,Encañada,GANA,NO GANA,NO GANA,59.16,40.05,12.77,1,False
+060106,060106,Cajamarca,Cajamarca,Jesús,GANA,GANA,NO GANA,50.84,44.86,20.52,2,False
+060107,060108,Cajamarca,Cajamarca,Llacanora,GANA,GANA,NO GANA,64.36,58.79,20.72,2,False
+060108,060107,Cajamarca,Cajamarca,Los Baños del Inca,GANA,GANA,NO GANA,62.78,57.57,17.31,2,False
+060109,060109,Cajamarca,Cajamarca,Magdalena,GANA,NO GANA,NO GANA,39.93,26.14,9.38,1,False
+060110,060110,Cajamarca,Cajamarca,Matara,GANA,NO GANA,NO GANA,55.93,42.77,18.77,1,False
+060111,060111,Cajamarca,Cajamarca,Namora,GANA,NO GANA,NO GANA,61.9,37.59,12.62,1,False
+060112,060112,Cajamarca,Cajamarca,San Juan,GANA,GANA,NO GANA,53.19,46.44,18.85,2,False
+060201,060201,Cajamarca,Cajabamba,Cajabamba,GANA,GANA,NO GANA,48.96,53.29,21.09,2,False
+060202,060202,Cajamarca,Cajabamba,Cachachi,GANA,NO GANA,NO GANA,57.34,40.79,18.67,1,False
+060203,060203,Cajamarca,Cajabamba,Condebamba,GANA,GANA,NO GANA,58.45,46.72,22.13,2,False
+060204,060205,Cajamarca,Cajabamba,Sitacocha,GANA,GANA,GANA,69.94,68.2,36.17,3,True
+060301,060301,Cajamarca,Celendín,Celendín,NO GANA,NO GANA,NO GANA,21.3,22.14,6.73,0,False
+060302,060303,Cajamarca,Celendín,Chumuch,NO GANA,NO GANA,NO GANA,8.2,14.02,5.2,0,False
+060303,060302,Cajamarca,Celendín,Cortegana,NO GANA,NO GANA,NO GANA,17.6,9.01,3.75,0,False
+060304,060304,Cajamarca,Celendín,Huasmin,NO GANA,NO GANA,NO GANA,12.58,11.25,3.11,0,False
+060305,060305,Cajamarca,Celendín,Jorge Chávez,NO GANA,GANA,NO GANA,28.15,34.43,13.0,1,False
+060306,060306,Cajamarca,Celendín,José Gálvez,NO GANA,NO GANA,NO GANA,33.28,25.92,10.66,0,False
+060307,060307,Cajamarca,Celendín,Miguel Iglesias,NO GANA,NO GANA,NO GANA,10.47,9.66,4.95,0,False
+060308,060308,Cajamarca,Celendín,Oxamarca,NO GANA,NO GANA,NO GANA,40.76,12.56,7.2,0,False
+060309,060309,Cajamarca,Celendín,Sorochuco,GANA,NO GANA,NO GANA,45.59,39.74,13.54,1,False
+060310,060310,Cajamarca,Celendín,Sucre,GANA,NO GANA,NO GANA,38.97,20.56,9.91,1,False
+060311,060311,Cajamarca,Celendín,Utco,NO GANA,GANA,NO GANA,17.03,32.43,10.31,1,False
+060312,060312,Cajamarca,Celendín,La Libertad de Pallán,NO GANA,NO GANA,NO GANA,18.16,10.39,3.62,0,False
+060401,060601,Cajamarca,Chota,Chota,NO GANA,NO GANA,NO GANA,29.43,21.22,4.08,0,False
+060402,060602,Cajamarca,Chota,Anguía,GANA,NO GANA,NO GANA,44.37,28.21,1.23,1,False
+060403,060605,Cajamarca,Chota,Chadín,NO GANA,NO GANA,NO GANA,15.47,11.43,2.81,0,False
+060404,060606,Cajamarca,Chota,Chiguirip,GANA,NO GANA,NO GANA,43.44,26.85,3.68,1,False
+060405,060607,Cajamarca,Chota,Chimban,NO GANA,EMPATE,NO GANA,27.96,29.37,2.7,0,False
+060406,060618,Cajamarca,Chota,Choropampa,NO GANA,NO GANA,NO GANA,13.11,24.21,2.81,0,False
+060407,060603,Cajamarca,Chota,Cochabamba,GANA,GANA,NO GANA,45.01,46.17,14.34,2,False
+060408,060604,Cajamarca,Chota,Conchán,GANA,NO GANA,NO GANA,56.15,28.32,4.23,1,False
+060409,060608,Cajamarca,Chota,Huambos,GANA,GANA,NO GANA,57.0,54.12,15.12,2,False
+060410,060609,Cajamarca,Chota,Lajas,GANA,NO GANA,NO GANA,38.13,26.17,5.85,1,False
+060411,060610,Cajamarca,Chota,Llama,GANA,GANA,NO GANA,38.28,45.65,16.53,2,False
+060412,060611,Cajamarca,Chota,Miracosta,NO GANA,NO GANA,NO GANA,35.22,25.75,12.79,0,False
+060413,060612,Cajamarca,Chota,Paccha,NO GANA,NO GANA,NO GANA,23.15,14.89,4.03,0,False
+060414,060613,Cajamarca,Chota,Pión,NO GANA,NO GANA,NO GANA,16.83,22.12,2.01,0,False
+060415,060614,Cajamarca,Chota,Querocoto,NO GANA,GANA,NO GANA,23.25,42.93,7.1,1,False
+060416,060617,Cajamarca,Chota,San Juan de Licupis,NO GANA,NO GANA,NO GANA,32.57,27.97,11.78,0,False
+060417,060615,Cajamarca,Chota,Tacabamba,GANA,NO GANA,NO GANA,35.0,20.85,2.33,1,False
+060418,060616,Cajamarca,Chota,Tocmoche,NO GANA,GANA,NO GANA,32.68,37.67,9.95,1,False
+060419,060619,Cajamarca,Chota,Chalamarca,NO GANA,NO GANA,NO GANA,21.41,10.37,2.04,0,False
+060501,060401,Cajamarca,Contumazá,Contumazá,NO GANA,NO GANA,NO GANA,30.51,28.03,9.7,0,False
+060502,060403,Cajamarca,Contumazá,Chilete,GANA,GANA,NO GANA,34.07,41.09,12.99,2,False
+060503,060406,Cajamarca,Contumazá,Cupisnique,GANA,GANA,NO GANA,61.82,63.03,24.6,2,False
+060504,060404,Cajamarca,Contumazá,Guzmango,GANA,NO GANA,NO GANA,46.02,26.69,17.99,1,False
+060505,060405,Cajamarca,Contumazá,San Benito,GANA,GANA,GANA,49.5,55.0,23.1,3,True
+060506,060409,Cajamarca,Contumazá,Santa Cruz de Toled,GANA,NO GANA,NO GANA,49.21,23.96,17.18,1,False
+060507,060407,Cajamarca,Contumazá,Tantarica,GANA,NO GANA,NO GANA,45.24,35.71,16.46,1,False
+060508,060408,Cajamarca,Contumazá,Yonán,GANA,GANA,NO GANA,42.76,51.83,20.81,2,False
+060601,060501,Cajamarca,Cutervo,Cutervo,GANA,GANA,NO GANA,35.41,42.86,13.95,2,False
+060602,060502,Cajamarca,Cutervo,Callayuc,NO GANA,NO GANA,NO GANA,18.52,19.6,8.62,0,False
+060603,060504,Cajamarca,Cutervo,Choros,NO GANA,GANA,NO GANA,26.9,35.66,9.31,1,False
+060604,060503,Cajamarca,Cutervo,Cujillo,NO GANA,NO GANA,NO GANA,10.22,25.2,5.76,0,False
+060605,060505,Cajamarca,Cutervo,La Ramada,NO GANA,NO GANA,NO GANA,16.5,7.99,2.33,0,False
+060606,060506,Cajamarca,Cutervo,Pimpingos,NO GANA,NO GANA,NO GANA,11.95,26.85,11.14,0,False
+060607,060507,Cajamarca,Cutervo,Querocotillo,NO GANA,NO GANA,NO GANA,15.79,25.34,7.17,0,False
+060608,060508,Cajamarca,Cutervo,San Andrés de Cutervo,NO GANA,NO GANA,NO GANA,16.55,17.36,4.38,0,False
+060609,060509,Cajamarca,Cutervo,San Juan de Cutervo,NO GANA,NO GANA,NO GANA,21.35,26.67,7.08,0,False
+060610,060510,Cajamarca,Cutervo,San Luis de Lucma,NO GANA,NO GANA,NO GANA,11.4,12.58,3.27,0,False
+060611,060511,Cajamarca,Cutervo,Santa Cruz,NO GANA,NO GANA,NO GANA,15.13,21.76,8.43,0,False
+060612,060512,Cajamarca,Cutervo,Santo Domingo de La Capilla,NO GANA,NO GANA,NO GANA,31.38,32.77,11.78,0,False
+060613,060513,Cajamarca,Cutervo,Santo Tomás,NO GANA,GANA,NO GANA,30.02,38.15,12.07,1,False
+060614,060514,Cajamarca,Cutervo,Socota,GANA,NO GANA,NO GANA,37.24,31.28,8.57,1,False
+060615,060515,Cajamarca,Cutervo,Toribio Casanova,NO GANA,GANA,NO GANA,24.92,39.8,8.15,1,False
+060701,060701,Cajamarca,Hualgayoc,Bambamarca,NO GANA,NO GANA,NO GANA,27.5,9.48,2.64,0,False
+060702,060702,Cajamarca,Hualgayoc,Chugur,NO GANA,NO GANA,NO GANA,7.46,13.28,3.19,0,False
+060703,060703,Cajamarca,Hualgayoc,Hualgayoc,NO GANA,NO GANA,NO GANA,19.22,19.44,3.08,0,False
+060801,060801,Cajamarca,Jaén,Jaén,NO GANA,NO GANA,NO GANA,22.59,31.01,10.98,0,False
+060802,060802,Cajamarca,Jaén,Bellavista,NO GANA,NO GANA,NO GANA,26.14,31.53,10.5,0,False
+060803,060804,Cajamarca,Jaén,Chontalí,NO GANA,NO GANA,NO GANA,31.92,31.16,16.04,0,False
+060804,060803,Cajamarca,Jaén,Colasay,NO GANA,NO GANA,NO GANA,35.27,34.4,16.65,0,False
+060805,060812,Cajamarca,Jaén,Huabal,NO GANA,NO GANA,NO GANA,11.21,21.27,7.5,0,False
+060806,060811,Cajamarca,Jaén,Las Pirias,NO GANA,NO GANA,NO GANA,28.42,28.9,14.1,0,False
+060807,060805,Cajamarca,Jaén,Pomahuaca,NO GANA,NO GANA,NO GANA,17.87,20.75,7.7,0,False
+060808,060806,Cajamarca,Jaén,Pucará,NO GANA,NO GANA,NO GANA,16.32,23.03,8.39,0,False
+060809,060807,Cajamarca,Jaén,Sallique,NO GANA,NO GANA,NO GANA,8.94,8.1,3.11,0,False
+060810,060808,Cajamarca,Jaén,San Felipe,NO GANA,NO GANA,NO GANA,30.75,35.04,7.31,0,False
+060811,060809,Cajamarca,Jaén,San José del Alto,NO GANA,NO GANA,NO GANA,35.85,33.58,15.01,0,False
+060812,060810,Cajamarca,Jaén,Santa Rosa,NO GANA,GANA,NO GANA,33.58,38.66,15.08,1,False
+060901,061101,Cajamarca,San Ignacio,San Ignacio,NO GANA,NO GANA,NO GANA,14.26,24.12,7.65,0,False
+060902,061102,Cajamarca,San Ignacio,Chirinos,NO GANA,NO GANA,NO GANA,25.28,14.79,7.68,0,False
+060903,061103,Cajamarca,San Ignacio,Huarango,NO GANA,NO GANA,NO GANA,26.77,24.38,9.52,0,False
+060904,061105,Cajamarca,San Ignacio,La Coipa,NO GANA,NO GANA,NO GANA,34.13,29.5,11.61,0,False
+060905,061104,Cajamarca,San Ignacio,Namballe,NO GANA,NO GANA,NO GANA,7.24,11.77,4.89,0,False
+060906,061106,Cajamarca,San Ignacio,San José de Lourdes,NO GANA,GANA,NO GANA,29.75,34.62,12.72,1,False
+060907,061107,Cajamarca,San Ignacio,Tabaconas,NO GANA,NO GANA,NO GANA,22.46,19.82,6.22,0,False
+061001,061201,Cajamarca,San Marcos,Pedro Gálvez,GANA,NO GANA,NO GANA,47.81,29.56,9.6,1,False
+061002,061207,Cajamarca,San Marcos,Chancay,GANA,NO GANA,NO GANA,52.0,37.18,20.52,1,False
+061003,061205,Cajamarca,San Marcos,Eduardo Villanueva,GANA,NO GANA,NO GANA,45.4,36.63,13.53,1,False
+061004,061203,Cajamarca,San Marcos,Gregorio Pita,GANA,NO GANA,NO GANA,42.44,16.38,8.56,1,False
+061005,061202,Cajamarca,San Marcos,Ichocán,GANA,GANA,NO GANA,49.78,45.03,15.53,2,False
+061006,061204,Cajamarca,San Marcos,José Manuel Quiroz,GANA,NO GANA,NO GANA,68.73,28.46,16.0,1,False
+061007,061206,Cajamarca,San Marcos,José Sabogal,GANA,NO GANA,NO GANA,49.88,13.15,7.86,1,False
+061101,061001,Cajamarca,San Miguel,San Miguel,GANA,NO GANA,NO GANA,39.28,25.82,11.79,1,False
+061102,061013,Cajamarca,San Miguel,Bolívar,GANA,GANA,NO GANA,43.96,50.63,16.88,2,False
+061103,061002,Cajamarca,San Miguel,Calquis,NO GANA,NO GANA,NO GANA,29.33,16.39,6.04,0,False
+061104,061012,Cajamarca,San Miguel,Catilluc,NO GANA,NO GANA,NO GANA,32.34,18.21,7.54,0,False
+061105,061009,Cajamarca,San Miguel,El Prado,GANA,NO GANA,NO GANA,59.63,28.6,19.53,1,False
+061106,061003,Cajamarca,San Miguel,La Florida,NO GANA,NO GANA,NO GANA,24.84,34.26,7.97,0,False
+061107,061004,Cajamarca,San Miguel,Llapa,NO GANA,NO GANA,NO GANA,33.31,23.25,13.35,0,False
+061108,061005,Cajamarca,San Miguel,Nanchoc,GANA,GANA,NO GANA,41.15,50.15,23.51,2,False
+061109,061006,Cajamarca,San Miguel,Niepos,GANA,NO GANA,NO GANA,35.79,27.11,14.5,1,False
+061110,061007,Cajamarca,San Miguel,San Gregorio,GANA,GANA,NO GANA,51.36,58.5,31.81,2,False
+061111,061008,Cajamarca,San Miguel,San Silvestre de Cochán,GANA,NO GANA,NO GANA,38.95,21.37,6.12,1,False
+061112,061011,Cajamarca,San Miguel,Tongod,NO GANA,NO GANA,NO GANA,25.94,22.57,7.15,0,False
+061113,061010,Cajamarca,San Miguel,Unión Agua Blanca,GANA,NO GANA,NO GANA,68.7,43.28,29.91,1,False
+061201,061301,Cajamarca,San Pablo,San Pablo,GANA,NO GANA,NO GANA,34.87,22.43,7.39,1,False
+061202,061302,Cajamarca,San Pablo,San Bernardino,GANA,NO GANA,NO GANA,36.51,21.8,7.08,1,False
+061203,061303,Cajamarca,San Pablo,San Luis,GANA,NO GANA,NO GANA,42.21,40.15,11.79,1,False
+061204,061304,Cajamarca,San Pablo,Tumbadén,GANA,NO GANA,NO GANA,41.46,22.31,4.77,1,False
+061301,060901,Cajamarca,Santa Cruz,Santa Cruz,NO GANA,GANA,NO GANA,22.34,38.18,9.98,1,False
+061302,060910,Cajamarca,Santa Cruz,Andabamba,GANA,GANA,NO GANA,40.33,43.06,12.56,2,False
+061303,060902,Cajamarca,Santa Cruz,Catache,NO GANA,NO GANA,NO GANA,24.0,28.2,7.68,0,False
+061304,060903,Cajamarca,Santa Cruz,Chancaybaños,NO GANA,NO GANA,NO GANA,30.64,32.06,9.55,0,False
+061305,060904,Cajamarca,Santa Cruz,La Esperanza,GANA,GANA,NO GANA,35.2,51.83,10.74,2,False
+061306,060905,Cajamarca,Santa Cruz,Ninabamba,NO GANA,NO GANA,NO GANA,17.38,25.18,7.94,0,False
+061307,060906,Cajamarca,Santa Cruz,Pulán,NO GANA,NO GANA,NO GANA,17.32,25.93,9.18,0,False
+061308,060911,Cajamarca,Santa Cruz,Saucepampa,NO GANA,GANA,NO GANA,28.85,37.64,16.45,1,False
+061309,060907,Cajamarca,Santa Cruz,Sexi,GANA,GANA,NO GANA,44.39,50.24,8.67,2,False
+061310,060908,Cajamarca,Santa Cruz,Uticyacu,NO GANA,NO GANA,NO GANA,25.49,24.69,6.8,0,False
+061311,060909,Cajamarca,Santa Cruz,Yauyucán,NO GANA,NO GANA,NO GANA,24.34,22.16,8.87,0,False
+070101,240101,Prov. Const. del Callao,Prov. Const. del Callao,Callao,NO GANA,GANA,NO GANA,20.09,38.49,14.55,1,False
+070102,240102,Prov. Const. del Callao,Prov. Const. del Callao,Bellavista,NO GANA,NO GANA,NO GANA,15.2,29.98,11.39,0,False
+070103,240104,Prov. Const. del Callao,Prov. Const. del Callao,Carmen de La Legua Reynoso,NO GANA,GANA,NO GANA,22.82,42.22,14.96,1,False
+070104,240105,Prov. Const. del Callao,Prov. Const. del Callao,La Perla,NO GANA,NO GANA,NO GANA,12.62,27.05,10.6,0,False
+070105,240103,Prov. Const. del Callao,Prov. Const. del Callao,La Punta,NO GANA,NO GANA,NO GANA,10.56,20.63,7.95,0,False
+070106,240106,Prov. Const. del Callao,Prov. Const. del Callao,Ventanilla,GANA,GANA,GANA,31.11,50.88,18.43,3,True
+070107,240107,Prov. Const. del Callao,Prov. Const. del Callao,Mi Perú,,GANA,GANA,,50.08,17.85,2,False
+080101,070101,Cusco,Cusco,Cusco,NO GANA,NO GANA,NO GANA,9.5,21.12,5.13,0,False
+080102,070102,Cusco,Cusco,Ccorca,NO GANA,NO GANA,NO GANA,6.63,11.22,3.99,0,False
+080103,070103,Cusco,Cusco,Poroy,NO GANA,NO GANA,NO GANA,11.98,26.2,5.14,0,False
+080104,070104,Cusco,Cusco,San Jerónimo,NO GANA,NO GANA,NO GANA,9.95,22.55,5.26,0,False
+080105,070105,Cusco,Cusco,San Sebastián,NO GANA,NO GANA,NO GANA,10.22,23.48,4.84,0,False
+080106,070106,Cusco,Cusco,Santiago,NO GANA,NO GANA,NO GANA,9.82,24.69,5.74,0,False
+080107,070107,Cusco,Cusco,Saylla,NO GANA,NO GANA,NO GANA,9.77,24.26,4.28,0,False
+080108,070108,Cusco,Cusco,Wanchaq,NO GANA,NO GANA,NO GANA,8.8,19.7,4.75,0,False
+080201,070201,Cusco,Acomayo,Acomayo,NO GANA,NO GANA,NO GANA,9.51,16.73,3.48,0,False
+080202,070202,Cusco,Acomayo,Acopía,NO GANA,NO GANA,NO GANA,8.35,13.26,2.87,0,False
+080203,070203,Cusco,Acomayo,Acos,NO GANA,NO GANA,NO GANA,8.0,21.06,3.97,0,False
+080204,070207,Cusco,Acomayo,Mosoc Llacta,NO GANA,NO GANA,NO GANA,2.44,7.43,0.85,0,False
+080205,070204,Cusco,Acomayo,Pomacanchi,NO GANA,NO GANA,NO GANA,5.47,11.23,2.07,0,False
+080206,070205,Cusco,Acomayo,Rondocan,NO GANA,NO GANA,NO GANA,5.06,18.54,5.27,0,False
+080207,070206,Cusco,Acomayo,Sangarará,NO GANA,NO GANA,NO GANA,7.26,16.76,3.94,0,False
+080301,070301,Cusco,Anta,Anta,NO GANA,NO GANA,NO GANA,7.62,16.18,3.77,0,False
+080302,070309,Cusco,Anta,Ancahuasi,NO GANA,NO GANA,NO GANA,7.41,20.8,4.5,0,False
+080303,070308,Cusco,Anta,Cachimayo,NO GANA,NO GANA,NO GANA,10.47,24.39,6.75,0,False
+080304,070302,Cusco,Anta,Chinchaypujio,NO GANA,NO GANA,NO GANA,3.9,14.22,4.34,0,False
+080305,070303,Cusco,Anta,Huarocondo,NO GANA,NO GANA,NO GANA,8.78,16.33,4.13,0,False
+080306,070304,Cusco,Anta,Limatambo,NO GANA,NO GANA,NO GANA,13.15,28.88,6.21,0,False
+080307,070305,Cusco,Anta,Mollepata,NO GANA,NO GANA,NO GANA,29.42,36.63,14.33,0,False
+080308,070306,Cusco,Anta,Pucyura,NO GANA,NO GANA,NO GANA,11.22,27.74,5.44,0,False
+080309,070307,Cusco,Anta,Zurite,NO GANA,NO GANA,NO GANA,9.53,21.25,4.94,0,False
+080401,070401,Cusco,Calca,Calca,NO GANA,NO GANA,NO GANA,12.97,24.51,3.93,0,False
+080402,070402,Cusco,Calca,Coya,NO GANA,NO GANA,NO GANA,14.3,28.56,4.81,0,False
+080403,070403,Cusco,Calca,Lamay,NO GANA,NO GANA,NO GANA,6.94,16.56,2.01,0,False
+080404,070404,Cusco,Calca,Lares,NO GANA,NO GANA,NO GANA,16.66,18.67,4.58,0,False
+080405,070405,Cusco,Calca,Písac,NO GANA,NO GANA,NO GANA,11.94,27.65,4.76,0,False
+080406,070406,Cusco,Calca,San Salvador,NO GANA,NO GANA,NO GANA,16.88,28.89,7.26,0,False
+080407,070407,Cusco,Calca,Taray,NO GANA,NO GANA,NO GANA,18.6,32.53,7.56,0,False
+080408,070408,Cusco,Calca,Yanatile,NO GANA,NO GANA,NO GANA,18.35,32.17,7.16,0,False
+080501,070501,Cusco,Canas,Yanaoca,NO GANA,NO GANA,NO GANA,5.32,8.54,1.99,0,False
+080502,070502,Cusco,Canas,Checca,NO GANA,NO GANA,NO GANA,2.12,6.08,1.51,0,False
+080503,070503,Cusco,Canas,Kunturkanki,NO GANA,NO GANA,NO GANA,8.55,9.3,1.67,0,False
+080504,070504,Cusco,Canas,Langui,NO GANA,NO GANA,NO GANA,4.72,9.49,1.06,0,False
+080505,070505,Cusco,Canas,Layo,NO GANA,NO GANA,NO GANA,8.08,9.97,2.53,0,False
+080506,070506,Cusco,Canas,Pampamarca,NO GANA,NO GANA,NO GANA,5.18,7.97,2.18,0,False
+080507,070507,Cusco,Canas,Quehue,NO GANA,NO GANA,NO GANA,4.35,9.37,1.82,0,False
+080508,070508,Cusco,Canas,Túpac Amaru,NO GANA,NO GANA,NO GANA,2.9,5.92,1.66,0,False
+080601,070601,Cusco,Canchis,Sicuani,NO GANA,NO GANA,NO GANA,8.98,16.3,2.6,0,False
+080602,070603,Cusco,Canchis,Checacupe,NO GANA,NO GANA,NO GANA,6.97,10.32,2.56,0,False
+080603,070602,Cusco,Canchis,Combapata,NO GANA,NO GANA,NO GANA,6.54,11.79,1.99,0,False
+080604,070604,Cusco,Canchis,Marangani,NO GANA,NO GANA,NO GANA,7.43,11.87,1.94,0,False
+080605,070605,Cusco,Canchis,Pitumarca,NO GANA,NO GANA,NO GANA,13.25,15.18,2.8,0,False
+080606,070606,Cusco,Canchis,San Pablo,NO GANA,NO GANA,NO GANA,8.48,15.18,4.29,0,False
+080607,070607,Cusco,Canchis,San Pedro,NO GANA,NO GANA,NO GANA,6.63,10.43,2.01,0,False
+080608,070608,Cusco,Canchis,Tinta,NO GANA,NO GANA,NO GANA,4.59,10.24,1.85,0,False
+080701,070701,Cusco,Chumbivilcas,Santo Tomás,NO GANA,NO GANA,NO GANA,3.7,6.75,1.44,0,False
+080702,070702,Cusco,Chumbivilcas,Capacmarca,NO GANA,NO GANA,NO GANA,3.99,14.99,3.04,0,False
+080703,070704,Cusco,Chumbivilcas,Chamaca,NO GANA,NO GANA,NO GANA,1.76,3.74,0.69,0,False
+080704,070703,Cusco,Chumbivilcas,Colquemarca,NO GANA,NO GANA,NO GANA,2.99,6.2,1.42,0,False
+080705,070705,Cusco,Chumbivilcas,Livitaca,NO GANA,NO GANA,NO GANA,2.96,7.11,1.47,0,False
+080706,070706,Cusco,Chumbivilcas,Llusco,NO GANA,NO GANA,NO GANA,2.42,5.01,1.76,0,False
+080707,070707,Cusco,Chumbivilcas,Quiñota,NO GANA,NO GANA,NO GANA,2.86,7.89,1.17,0,False
+080708,070708,Cusco,Chumbivilcas,Velille,NO GANA,NO GANA,NO GANA,2.92,4.78,1.07,0,False
+080801,070801,Cusco,Espinar,Espinar,NO GANA,NO GANA,NO GANA,18.91,21.56,2.81,0,False
+080802,070802,Cusco,Espinar,Condoroma,NO GANA,NO GANA,NO GANA,19.79,25.64,3.17,0,False
+080803,070803,Cusco,Espinar,Coporaque,NO GANA,NO GANA,NO GANA,8.09,13.47,1.66,0,False
+080804,070804,Cusco,Espinar,Ocoruro,NO GANA,NO GANA,NO GANA,14.23,16.47,2.08,0,False
+080805,070805,Cusco,Espinar,Pallpata,NO GANA,NO GANA,NO GANA,17.4,16.17,1.68,0,False
+080806,070806,Cusco,Espinar,Pichigua,NO GANA,NO GANA,NO GANA,10.94,16.91,1.38,0,False
+080807,070807,Cusco,Espinar,Suyckutambo,NO GANA,NO GANA,NO GANA,8.76,14.43,3.01,0,False
+080808,070808,Cusco,Espinar,Alto Pichigua,NO GANA,NO GANA,NO GANA,14.97,19.09,1.23,0,False
+080901,070901,Cusco,La Convención,Santa Ana,NO GANA,NO GANA,NO GANA,14.06,30.24,6.49,0,False
+080902,070902,Cusco,La Convención,Echarate,NO GANA,NO GANA,NO GANA,15.26,36.34,7.56,0,False
+080903,070903,Cusco,La Convención,Huayopata,NO GANA,NO GANA,NO GANA,22.51,37.19,6.0,0,False
+080904,070904,Cusco,La Convención,Maranura,NO GANA,NO GANA,NO GANA,12.82,27.66,5.16,0,False
+080905,070905,Cusco,La Convención,Ocobamba,NO GANA,NO GANA,NO GANA,10.4,22.39,2.59,0,False
+080906,070908,Cusco,La Convención,Quellouno ,NO GANA,NO GANA,NO GANA,18.03,36.12,7.44,0,False
+080907,070909,Cusco,La Convención,Kimbiri,NO GANA,NO GANA,NO GANA,32.78,36.3,6.75,0,False
+080908,070906,Cusco,La Convención,Santa Teresa,NO GANA,NO GANA,NO GANA,22.37,33.15,5.1,0,False
+080909,070907,Cusco,La Convención,Vilcabamba,NO GANA,NO GANA,NO GANA,20.28,25.4,3.4,0,False
+080910,070910,Cusco,La Convención,Pichari,NO GANA,NO GANA,NO GANA,31.67,34.44,6.1,0,False
+080911,070911,Cusco,La Convención,Inkawasi,,NO GANA,NO GANA,,14.97,4.34,0,False
+080912,070912,Cusco,La Convención,Villa Virgen,,NO GANA,NO GANA,,37.15,6.17,0,False
+080913,070913,Cusco,La Convención,Villa Kintiarina,,,NO GANA,,,4.55,0,False
+080914,070915,Cusco,La Convención,Megantoni,,,NO GANA,,,16.65,0,False
+081001,071001,Cusco,Paruro,Paruro,NO GANA,NO GANA,NO GANA,6.84,18.15,3.43,0,False
+081002,071002,Cusco,Paruro,Accha,NO GANA,NO GANA,NO GANA,9.16,29.56,2.69,0,False
+081003,071003,Cusco,Paruro,Ccapi,NO GANA,NO GANA,NO GANA,5.45,18.5,2.6,0,False
+081004,071004,Cusco,Paruro,Colcha,NO GANA,NO GANA,NO GANA,6.44,20.42,5.23,0,False
+081005,071005,Cusco,Paruro,Huanoquite,NO GANA,NO GANA,NO GANA,4.59,14.44,3.41,0,False
+081006,071006,Cusco,Paruro,Omacha,NO GANA,NO GANA,NO GANA,4.28,12.6,4.45,0,False
+081007,071008,Cusco,Paruro,Paccaritambo,NO GANA,NO GANA,NO GANA,7.65,23.01,5.41,0,False
+081008,071009,Cusco,Paruro,Pillpinto,NO GANA,NO GANA,NO GANA,11.66,31.38,7.66,0,False
+081009,071007,Cusco,Paruro,Yaurisque,NO GANA,NO GANA,NO GANA,8.24,23.33,3.81,0,False
+081101,071101,Cusco,Paucartambo,Paucartambo,NO GANA,NO GANA,NO GANA,9.02,19.34,3.95,0,False
+081102,071102,Cusco,Paucartambo,Caicay,NO GANA,NO GANA,NO GANA,11.85,22.71,4.66,0,False
+081103,071104,Cusco,Paucartambo,Challabamba,NO GANA,NO GANA,NO GANA,8.63,15.88,2.98,0,False
+081104,071103,Cusco,Paucartambo,Colquepata,NO GANA,NO GANA,NO GANA,9.18,17.65,3.3,0,False
+081105,071106,Cusco,Paucartambo,Huancarani,NO GANA,NO GANA,NO GANA,10.04,20.07,2.84,0,False
+081106,071105,Cusco,Paucartambo,Kosñipata,NO GANA,NO GANA,NO GANA,23.95,33.67,6.88,0,False
+081201,071201,Cusco,Quispicanchi,Urcos,NO GANA,NO GANA,NO GANA,10.03,22.06,4.82,0,False
+081202,071202,Cusco,Quispicanchi,Andahuaylillas,NO GANA,NO GANA,NO GANA,13.61,21.25,3.94,0,False
+081203,071203,Cusco,Quispicanchi,Camanti,NO GANA,GANA,NO GANA,26.29,53.27,15.74,1,False
+081204,071204,Cusco,Quispicanchi,Ccarhuayo,NO GANA,NO GANA,NO GANA,5.67,21.29,1.7,0,False
+081205,071205,Cusco,Quispicanchi,Ccatca,NO GANA,NO GANA,NO GANA,16.39,29.83,5.07,0,False
+081206,071206,Cusco,Quispicanchi,Cusipata,NO GANA,NO GANA,NO GANA,5.17,12.12,2.8,0,False
+081207,071207,Cusco,Quispicanchi,Huaro,NO GANA,NO GANA,NO GANA,7.98,20.62,4.41,0,False
+081208,071208,Cusco,Quispicanchi,Lucre,NO GANA,NO GANA,NO GANA,11.74,27.3,6.44,0,False
+081209,071209,Cusco,Quispicanchi,Marcapata,NO GANA,NO GANA,NO GANA,21.0,32.38,5.78,0,False
+081210,071210,Cusco,Quispicanchi,Ocongate,NO GANA,NO GANA,NO GANA,14.07,15.86,1.3,0,False
+081211,071211,Cusco,Quispicanchi,Oropesa,NO GANA,NO GANA,NO GANA,14.18,31.1,5.25,0,False
+081212,071212,Cusco,Quispicanchi,Quiquijana,NO GANA,NO GANA,NO GANA,5.74,13.57,3.37,0,False
+081301,071301,Cusco,Urubamba,Urubamba,NO GANA,NO GANA,NO GANA,11.65,22.6,4.26,0,False
+081302,071302,Cusco,Urubamba,Chinchero,NO GANA,NO GANA,NO GANA,13.35,26.39,4.15,0,False
+081303,071303,Cusco,Urubamba,Huayllabamba,NO GANA,NO GANA,NO GANA,8.44,23.82,5.81,0,False
+081304,071304,Cusco,Urubamba,Machupicchu,NO GANA,NO GANA,NO GANA,12.08,26.11,3.2,0,False
+081305,071305,Cusco,Urubamba,Maras,NO GANA,NO GANA,NO GANA,10.07,25.55,5.52,0,False
+081306,071306,Cusco,Urubamba,Ollantaytambo,NO GANA,NO GANA,NO GANA,10.33,24.18,4.16,0,False
+081307,071307,Cusco,Urubamba,Yucay,NO GANA,NO GANA,NO GANA,10.48,19.8,4.28,0,False
+090101,080101,Huancavelica,Huancavelica,Huancavelica,NO GANA,NO GANA,NO GANA,9.04,17.51,2.97,0,False
+090102,080102,Huancavelica,Huancavelica,Acobambilla,NO GANA,GANA,NO GANA,31.77,47.19,12.69,1,False
+090103,080103,Huancavelica,Huancavelica,Acoria,NO GANA,NO GANA,NO GANA,14.98,24.51,4.76,0,False
+090104,080104,Huancavelica,Huancavelica,Conayca,NO GANA,NO GANA,NO GANA,22.44,27.08,3.31,0,False
+090105,080105,Huancavelica,Huancavelica,Cuenca,NO GANA,NO GANA,NO GANA,18.89,37.91,9.27,0,False
+090106,080106,Huancavelica,Huancavelica,Huachocolpa,GANA,GANA,NO GANA,39.76,50.57,6.67,2,False
+090107,080108,Huancavelica,Huancavelica,Huayllahuara,NO GANA,NO GANA,NO GANA,15.4,27.67,6.09,0,False
+090108,080109,Huancavelica,Huancavelica,Izcuchaca,NO GANA,GANA,NO GANA,31.28,47.54,13.86,1,False
+090109,080110,Huancavelica,Huancavelica,Laria,NO GANA,NO GANA,NO GANA,12.38,28.71,2.69,0,False
+090110,080111,Huancavelica,Huancavelica,Manta,NO GANA,NO GANA,NO GANA,13.25,33.52,5.2,0,False
+090111,080112,Huancavelica,Huancavelica,Mariscal Cáceres,GANA,NO GANA,NO GANA,41.9,42.76,13.8,1,False
+090112,080113,Huancavelica,Huancavelica,Moya,NO GANA,GANA,NO GANA,20.45,41.5,8.76,1,False
+090113,080114,Huancavelica,Huancavelica,Nuevo Occoro,NO GANA,NO GANA,NO GANA,10.2,17.42,1.64,0,False
+090114,080115,Huancavelica,Huancavelica,Palca,NO GANA,NO GANA,NO GANA,8.48,16.89,3.26,0,False
+090115,080116,Huancavelica,Huancavelica,Pilchaca,NO GANA,NO GANA,NO GANA,19.8,34.82,5.76,0,False
+090116,080117,Huancavelica,Huancavelica,Vilca,NO GANA,NO GANA,NO GANA,15.78,36.08,6.3,0,False
+090117,080118,Huancavelica,Huancavelica,Yauli,NO GANA,NO GANA,NO GANA,7.7,17.43,1.92,0,False
+090118,080119,Huancavelica,Huancavelica,Ascensión,NO GANA,NO GANA,NO GANA,9.09,19.56,2.55,0,False
+090119,080120,Huancavelica,Huancavelica,Huando,NO GANA,NO GANA,NO GANA,13.92,21.89,3.9,0,False
+090201,080201,Huancavelica,Acobamba,Acobamba,NO GANA,NO GANA,NO GANA,18.23,26.95,5.07,0,False
+090202,080203,Huancavelica,Acobamba,Andabamba,NO GANA,NO GANA,NO GANA,16.6,25.04,2.73,0,False
+090203,080202,Huancavelica,Acobamba,Anta,NO GANA,NO GANA,NO GANA,17.19,40.45,4.09,0,False
+090204,080204,Huancavelica,Acobamba,Caja,NO GANA,NO GANA,NO GANA,32.94,35.88,9.81,0,False
+090205,080205,Huancavelica,Acobamba,Marcas,GANA,GANA,NO GANA,45.13,50.59,12.82,2,False
+090206,080206,Huancavelica,Acobamba,Paucara,NO GANA,NO GANA,NO GANA,16.0,24.67,3.12,0,False
+090207,080207,Huancavelica,Acobamba,Pomacocha,NO GANA,NO GANA,NO GANA,24.16,37.93,7.63,0,False
+090208,080208,Huancavelica,Acobamba,Rosario,NO GANA,NO GANA,NO GANA,16.35,25.21,2.68,0,False
+090301,080301,Huancavelica,Angaraes,Lircay,NO GANA,NO GANA,NO GANA,22.67,28.86,4.5,0,False
+090302,080302,Huancavelica,Angaraes,Anchonga,NO GANA,NO GANA,NO GANA,9.06,19.72,1.96,0,False
+090303,080303,Huancavelica,Angaraes,Callanmarca,NO GANA,NO GANA,NO GANA,8.22,23.72,1.64,0,False
+090304,080312,Huancavelica,Angaraes,Ccochaccasa,NO GANA,GANA,NO GANA,21.6,42.72,3.45,1,False
+090305,080305,Huancavelica,Angaraes,Chincho,NO GANA,GANA,NO GANA,41.88,58.84,20.67,1,False
+090306,080304,Huancavelica,Angaraes,Congalla,NO GANA,NO GANA,NO GANA,12.82,22.52,2.83,0,False
+090307,080307,Huancavelica,Angaraes,Huanca-Huanca,NO GANA,NO GANA,NO GANA,17.35,21.19,3.17,0,False
+090308,080306,Huancavelica,Angaraes,Huayllay Grande,NO GANA,NO GANA,NO GANA,5.66,12.55,3.44,0,False
+090309,080308,Huancavelica,Angaraes,Julcamarca,NO GANA,NO GANA,NO GANA,24.12,34.46,4.96,0,False
+090310,080309,Huancavelica,Angaraes,San Antonio de Antaparco,NO GANA,NO GANA,NO GANA,19.08,26.45,4.03,0,False
+090311,080310,Huancavelica,Angaraes,Santo Tomás de Pata,NO GANA,NO GANA,NO GANA,25.87,40.0,8.91,0,False
+090312,080311,Huancavelica,Angaraes,Secclla,NO GANA,NO GANA,NO GANA,13.88,19.0,4.17,0,False
+090401,080401,Huancavelica,Castrovirreyna,Castrovirreyna,GANA,GANA,NO GANA,37.9,52.12,15.22,2,False
+090402,080402,Huancavelica,Castrovirreyna,Arma,GANA,GANA,NO GANA,34.74,63.61,26.43,2,False
+090403,080403,Huancavelica,Castrovirreyna,Aurahuá,GANA,GANA,NO GANA,47.48,50.67,13.57,2,False
+090404,080405,Huancavelica,Castrovirreyna,Capillas,NO GANA,NO GANA,NO GANA,24.37,42.69,21.51,0,False
+090405,080408,Huancavelica,Castrovirreyna,Chupamarca,NO GANA,NO GANA,NO GANA,20.66,37.98,6.0,0,False
+090406,080406,Huancavelica,Castrovirreyna,Cocas,NO GANA,GANA,NO GANA,36.42,62.33,22.07,1,False
+090407,080409,Huancavelica,Castrovirreyna,Huachos,NO GANA,GANA,NO GANA,17.62,41.8,12.86,1,False
+090408,080410,Huancavelica,Castrovirreyna,Huamatambo,GANA,GANA,NO GANA,40.32,63.6,25.23,2,False
+090409,080414,Huancavelica,Castrovirreyna,Mollepampa,NO GANA,GANA,NO GANA,22.14,52.13,22.8,1,False
+090410,080422,Huancavelica,Castrovirreyna,San Juan,NO GANA,GANA,NO GANA,29.49,48.61,23.53,1,False
+090411,080429,Huancavelica,Castrovirreyna,Santa Ana,NO GANA,NO GANA,NO GANA,22.28,34.82,6.21,0,False
+090412,080427,Huancavelica,Castrovirreyna,Tantara,GANA,GANA,GANA,37.11,67.78,37.31,3,True
+090413,080428,Huancavelica,Castrovirreyna,Ticrapo,NO GANA,GANA,NO GANA,32.43,53.15,19.54,1,False
+090501,080701,Huancavelica,Churcampa,Churcampa,NO GANA,NO GANA,NO GANA,17.86,32.12,4.82,0,False
+090502,080702,Huancavelica,Churcampa,Anco,NO GANA,NO GANA,NO GANA,26.8,24.97,3.87,0,False
+090503,080703,Huancavelica,Churcampa,Chinchihuasi,NO GANA,NO GANA,NO GANA,28.48,31.74,8.62,0,False
+090504,080704,Huancavelica,Churcampa,El Carmen,NO GANA,NO GANA,NO GANA,10.89,21.19,5.3,0,False
+090505,080705,Huancavelica,Churcampa,La Merced,NO GANA,GANA,NO GANA,32.63,49.09,9.86,1,False
+090506,080706,Huancavelica,Churcampa,Locroja,NO GANA,NO GANA,NO GANA,20.84,20.57,3.85,0,False
+090507,080707,Huancavelica,Churcampa,Paucarbamba,NO GANA,NO GANA,NO GANA,29.45,41.46,5.09,0,False
+090508,080708,Huancavelica,Churcampa,San Miguel de Mayocc,NO GANA,GANA,NO GANA,37.28,52.0,19.53,1,False
+090509,080709,Huancavelica,Churcampa,San Pedro de Coris,NO GANA,GANA,NO GANA,30.98,46.05,8.25,1,False
+090510,080710,Huancavelica,Churcampa,Pachamarca,NO GANA,NO GANA,NO GANA,18.05,31.54,4.17,0,False
+090511,080711,Huancavelica,Churcampa,Cosme,NO GANA,NO GANA,NO GANA,13.8,28.19,4.46,0,False
+090601,080604,Huancavelica,Huaytará,Huaytará,GANA,GANA,NO GANA,42.28,49.2,13.31,2,False
+090602,080601,Huancavelica,Huaytará,Ayaví,GANA,GANA,NO GANA,50.0,66.3,17.67,2,False
+090603,080602,Huancavelica,Huaytará,Córdova,NO GANA,GANA,GANA,34.87,53.43,23.43,2,False
+090604,080603,Huancavelica,Huaytará,Huayacundo Arma,NO GANA,GANA,NO GANA,27.68,36.76,13.22,1,False
+090605,080605,Huancavelica,Huaytará,Laramarca,GANA,GANA,NO GANA,41.43,64.79,25.91,2,False
+090606,080606,Huancavelica,Huaytará,Ocoyo,NO GANA,GANA,NO GANA,33.11,57.44,17.73,1,False
+090607,080607,Huancavelica,Huaytará,Pilpichaca,NO GANA,NO GANA,NO GANA,35.14,36.74,6.93,0,False
+090608,080608,Huancavelica,Huaytará,Querco,NO GANA,GANA,NO GANA,27.76,58.38,20.82,1,False
+090609,080609,Huancavelica,Huaytará,Quito-Arma,NO GANA,GANA,NO GANA,38.19,46.59,9.93,1,False
+090610,080610,Huancavelica,Huaytará,San Antonio de Cusicancha,GANA,GANA,NO GANA,58.27,60.13,15.76,2,False
+090611,080611,Huancavelica,Huaytará,San Francisco de Sangayaico,GANA,GANA,NO GANA,41.64,53.19,18.43,2,False
+090612,080612,Huancavelica,Huaytará,San Isidro,GANA,GANA,NO GANA,57.44,66.92,23.51,2,False
+090613,080613,Huancavelica,Huaytará,Santiago de Chocorvos,GANA,GANA,NO GANA,49.68,65.57,19.98,2,False
+090614,080614,Huancavelica,Huaytará,Santiago de Quirahuara,NO GANA,GANA,NO GANA,25.86,43.23,2.42,1,False
+090615,080615,Huancavelica,Huaytará,Santo Domingo de Capillas,GANA,GANA,NO GANA,45.25,69.78,24.84,2,False
+090616,080616,Huancavelica,Huaytará,Tambo,GANA,GANA,NO GANA,51.05,77.63,24.86,2,False
+090701,080501,Huancavelica,Tayacaja,Pampas,NO GANA,NO GANA,NO GANA,17.91,24.17,3.98,0,False
+090702,080502,Huancavelica,Tayacaja,Acostambo,NO GANA,NO GANA,NO GANA,13.08,31.14,6.74,0,False
+090703,080503,Huancavelica,Tayacaja,Acraquia,NO GANA,NO GANA,NO GANA,13.8,19.47,3.8,0,False
+090704,080504,Huancavelica,Tayacaja,Ahuaycha,NO GANA,NO GANA,NO GANA,24.66,25.83,5.79,0,False
+090705,080506,Huancavelica,Tayacaja,Colcabamba,NO GANA,NO GANA,NO GANA,11.84,16.68,3.75,0,False
+090706,080509,Huancavelica,Tayacaja,Daniel Hernández,NO GANA,NO GANA,NO GANA,15.45,20.57,3.75,0,False
+090707,080511,Huancavelica,Tayacaja,Huachocolpa,NO GANA,GANA,NO GANA,23.61,62.02,12.44,1,False
+090709,080512,Huancavelica,Tayacaja,Huaribamba,NO GANA,NO GANA,NO GANA,15.13,22.43,5.74,0,False
+090710,080515,Huancavelica,Tayacaja,Ñahuimpuquio,NO GANA,NO GANA,NO GANA,15.57,37.18,7.9,0,False
+090711,080517,Huancavelica,Tayacaja,Pazos,NO GANA,NO GANA,NO GANA,10.64,20.34,4.29,0,False
+090713,080518,Huancavelica,Tayacaja,Quishuar,NO GANA,GANA,NO GANA,21.37,45.93,11.03,1,False
+090714,080519,Huancavelica,Tayacaja,Salcabamba,NO GANA,NO GANA,NO GANA,31.96,39.03,8.98,0,False
+090715,080526,Huancavelica,Tayacaja,Salcahuasi,NO GANA,NO GANA,NO GANA,29.3,40.81,13.81,0,False
+090716,080520,Huancavelica,Tayacaja,San Marcos de Rocchac,NO GANA,NO GANA,NO GANA,19.76,21.29,8.37,0,False
+090717,080523,Huancavelica,Tayacaja,Surcubamba,NO GANA,NO GANA,NO GANA,21.37,28.26,7.37,0,False
+090718,080525,Huancavelica,Tayacaja,Tintay Puncu,NO GANA,NO GANA,NO GANA,20.58,26.04,5.39,0,False
+090719,080528,Huancavelica,Tayacaja,Quichuas,,NO GANA,NO GANA,,22.61,5.69,0,False
+090720,080529,Huancavelica,Tayacaja,Andaymarca,,NO GANA,NO GANA,,39.16,6.86,0,False
+090721,080530,Huancavelica,Tayacaja,Roble,,,NO GANA,,,3.32,0,False
+090722,080531,Huancavelica,Tayacaja,Pichos,,,NO GANA,,,2.83,0,False
+090723,080532,Huancavelica,Tayacaja,Santiago de Tucuma,,,NO GANA,,,3.93,0,False
+100101,090101,Huánuco,Huánuco,Huánuco,NO GANA,GANA,NO GANA,17.38,36.26,9.67,1,False
+100102,090110,Huánuco,Huánuco,Amarilis,NO GANA,GANA,NO GANA,19.63,38.19,10.06,1,False
+100103,090102,Huánuco,Huánuco,Chinchao,GANA,GANA,NO GANA,45.21,64.64,24.18,2,False
+100104,090103,Huánuco,Huánuco,Churubamba,NO GANA,GANA,NO GANA,20.63,40.33,7.99,1,False
+100105,090104,Huánuco,Huánuco,Margos,NO GANA,NO GANA,NO GANA,4.85,16.21,3.17,0,False
+100106,090105,Huánuco,Huánuco,Quisqui (Kichki),NO GANA,NO GANA,NO GANA,10.83,27.76,5.79,0,False
+100107,090106,Huánuco,Huánuco,San Francisco de Cayrán,NO GANA,NO GANA,NO GANA,19.44,37.97,10.34,0,False
+100108,090107,Huánuco,Huánuco,San Pedro de Chaulán,NO GANA,NO GANA,NO GANA,7.56,15.21,2.53,0,False
+100109,090108,Huánuco,Huánuco,Santa María del Valle,NO GANA,GANA,NO GANA,22.12,44.17,10.81,1,False
+100110,090109,Huánuco,Huánuco,Yarumayo,NO GANA,NO GANA,NO GANA,6.4,20.78,3.57,0,False
+100111,090111,Huánuco,Huánuco,Pillco Marca,NO GANA,GANA,NO GANA,19.04,35.29,8.17,1,False
+100112,090112,Huánuco,Huánuco,Yacus,,NO GANA,NO GANA,,18.26,3.34,0,False
+100113,090113,Huánuco,Huánuco,San Pablo de Pillao,,,NO GANA,,,9.77,0,False
+100201,090201,Huánuco,Ambo,Ambo,NO GANA,GANA,NO GANA,25.72,46.59,13.35,1,False
+100202,090202,Huánuco,Ambo,Cayna,NO GANA,GANA,NO GANA,12.98,37.23,10.88,1,False
+100203,090203,Huánuco,Ambo,Colpas,NO GANA,NO GANA,NO GANA,7.79,21.74,5.08,0,False
+100204,090204,Huánuco,Ambo,Conchamarca,NO GANA,GANA,NO GANA,33.6,52.6,16.21,1,False
+100205,090205,Huánuco,Ambo,Huácar,NO GANA,GANA,NO GANA,23.21,55.09,18.57,1,False
+100206,090206,Huánuco,Ambo,San Francisco,GANA,GANA,NO GANA,41.76,59.06,18.7,2,False
+100207,090207,Huánuco,Ambo,San Rafael,NO GANA,GANA,NO GANA,17.14,42.32,10.1,1,False
+100208,090208,Huánuco,Ambo,Tomay Kichwa,GANA,GANA,NO GANA,32.43,49.57,16.29,2,False
+100301,090301,Huánuco,Dos de Mayo,La Unión,NO GANA,NO GANA,NO GANA,10.95,22.64,5.02,0,False
+100307,090307,Huánuco,Dos de Mayo,Chuquis,NO GANA,NO GANA,NO GANA,5.85,16.6,2.33,0,False
+100311,090312,Huánuco,Dos de Mayo,Marías,NO GANA,NO GANA,NO GANA,6.36,21.51,3.09,0,False
+100313,090314,Huánuco,Dos de Mayo,Pachas,NO GANA,NO GANA,NO GANA,15.8,29.15,5.77,0,False
+100316,090316,Huánuco,Dos de Mayo,Quivilla,NO GANA,NO GANA,NO GANA,6.86,14.49,5.0,0,False
+100317,090317,Huánuco,Dos de Mayo,Ripán,NO GANA,GANA,NO GANA,18.16,39.93,8.28,1,False
+100321,090321,Huánuco,Dos de Mayo,Shunqui,NO GANA,NO GANA,NO GANA,20.12,37.65,8.83,0,False
+100322,090322,Huánuco,Dos de Mayo,Sillapata,NO GANA,NO GANA,NO GANA,6.45,15.62,2.11,0,False
+100323,090323,Huánuco,Dos de Mayo,Yanas,NO GANA,NO GANA,NO GANA,11.85,31.12,7.98,0,False
+100401,090901,Huánuco,Huacaybamba,Huacaybamba,NO GANA,NO GANA,NO GANA,8.23,20.62,4.95,0,False
+100402,090903,Huánuco,Huacaybamba,Canchabamba,NO GANA,NO GANA,NO GANA,12.37,20.46,5.62,0,False
+100403,090904,Huánuco,Huacaybamba,Cochabamba,NO GANA,NO GANA,NO GANA,19.8,30.15,8.92,0,False
+100404,090902,Huánuco,Huacaybamba,Pinra,NO GANA,NO GANA,NO GANA,5.84,16.18,5.89,0,False
+100501,090401,Huánuco,Huamalíes,Llata,NO GANA,NO GANA,NO GANA,10.86,21.05,5.78,0,False
+100502,090402,Huánuco,Huamalíes,Arancay,NO GANA,NO GANA,NO GANA,13.64,28.65,5.43,0,False
+100503,090403,Huánuco,Huamalíes,Chavín de Pariarca,NO GANA,NO GANA,NO GANA,9.12,22.96,5.02,0,False
+100504,090404,Huánuco,Huamalíes,Jacas Grande,NO GANA,NO GANA,NO GANA,8.7,20.94,4.38,0,False
+100505,090405,Huánuco,Huamalíes,Jircán,NO GANA,GANA,NO GANA,8.1,37.96,6.67,1,False
+100506,090406,Huánuco,Huamalíes,Miraflores,NO GANA,NO GANA,NO GANA,5.74,16.94,3.17,0,False
+100507,090407,Huánuco,Huamalíes,Monzón,NO GANA,NO GANA,NO GANA,7.41,25.14,8.24,0,False
+100508,090408,Huánuco,Huamalíes,Punchao,NO GANA,NO GANA,NO GANA,5.9,18.65,3.68,0,False
+100509,090409,Huánuco,Huamalíes,Puños,NO GANA,NO GANA,NO GANA,8.53,16.89,3.0,0,False
+100510,090410,Huánuco,Huamalíes,Singa,NO GANA,GANA,NO GANA,11.55,33.12,6.54,1,False
+100511,090411,Huánuco,Huamalíes,Tantamayo,NO GANA,GANA,NO GANA,14.21,30.61,7.13,1,False
+100601,090601,Huánuco,Leoncio Prado,Rupa-Rupa,GANA,GANA,GANA,38.25,54.19,19.74,3,True
+100602,090602,Huánuco,Leoncio Prado,Daniel Alomía Robles,NO GANA,GANA,NO GANA,27.48,44.2,14.51,1,False
+100603,090603,Huánuco,Leoncio Prado,Hermilio Valdizán,NO GANA,GANA,NO GANA,41.48,54.42,18.77,1,False
+100604,090606,Huánuco,Leoncio Prado,José Crespo y Castillo,NO GANA,GANA,NO GANA,30.7,44.25,18.11,1,False
+100605,090604,Huánuco,Leoncio Prado,Luyando,NO GANA,GANA,GANA,38.15,56.51,23.46,2,False
+100606,090605,Huánuco,Leoncio Prado,Mariano Damaso Beraun,NO GANA,GANA,NO GANA,42.56,61.71,24.52,1,False
+100607,090607,Huánuco,Leoncio Prado,Pucayacu,,,NO GANA,,,12.89,0,False
+100608,090608,Huánuco,Leoncio Prado,Castillo Grande,,,GANA,,,21.44,1,False
+100609,090609,Huánuco,Leoncio Prado,Pueblo Nuevo,,,NO GANA,,,16.99,0,False
+100610,090610,Huánuco,Leoncio Prado,Santo Domingo de Anda,,,NO GANA,,,10.91,0,False
+100701,090501,Huánuco,Marañón,Huacrachuco,NO GANA,NO GANA,NO GANA,19.62,32.99,11.12,0,False
+100702,090502,Huánuco,Marañón,Cholón,NO GANA,NO GANA,NO GANA,12.39,26.22,9.23,0,False
+100703,090505,Huánuco,Marañón,San Buenaventura,NO GANA,NO GANA,NO GANA,3.12,15.37,4.0,0,False
+100704,090506,Huánuco,Marañón,La Morada,,,NO GANA,,,4.11,0,False
+100705,090507,Huánuco,Marañón,Santa Rosa de Alto Yanajanca,,,NO GANA,,,10.48,0,False
+100801,090701,Huánuco,Pachitea,Panao,NO GANA,GANA,NO GANA,21.6,37.58,4.17,1,False
+100802,090702,Huánuco,Pachitea,Chaglla,NO GANA,GANA,NO GANA,33.52,57.98,14.47,1,False
+100803,090704,Huánuco,Pachitea,Molino,NO GANA,NO GANA,NO GANA,15.25,29.85,4.84,0,False
+100804,090706,Huánuco,Pachitea,Umari,NO GANA,NO GANA,NO GANA,13.24,25.14,3.25,0,False
+100901,090802,Huánuco,Puerto Inca,Puerto Inca,NO GANA,GANA,NO GANA,30.1,58.75,20.4,1,False
+100902,090803,Huánuco,Puerto Inca,Codo del Pozuzo,GANA,GANA,GANA,58.77,74.06,30.14,3,True
+100903,090801,Huánuco,Puerto Inca,Honoria,NO GANA,GANA,NO GANA,35.51,58.32,25.28,1,False
+100904,090804,Huánuco,Puerto Inca,Tournavista,NO GANA,GANA,NO GANA,23.24,42.81,16.06,1,False
+100905,090805,Huánuco,Puerto Inca,Yuyapichis,NO GANA,GANA,NO GANA,25.78,59.83,21.08,1,False
+101001,091001,Huánuco,Lauricocha,Jesús,NO GANA,NO GANA,NO GANA,10.37,25.86,4.23,0,False
+101002,091002,Huánuco,Lauricocha,Baños,NO GANA,NO GANA,NO GANA,15.91,31.47,7.0,0,False
+101003,091007,Huánuco,Lauricocha,Jivia,NO GANA,NO GANA,NO GANA,9.09,20.1,4.72,0,False
+101004,091004,Huánuco,Lauricocha,Queropalca,NO GANA,NO GANA,NO GANA,5.29,22.25,4.68,0,False
+101005,091006,Huánuco,Lauricocha,Rondos,NO GANA,NO GANA,NO GANA,13.72,24.31,8.48,0,False
+101006,091003,Huánuco,Lauricocha,San Francisco de Asís,NO GANA,NO GANA,NO GANA,3.85,13.91,2.42,0,False
+101007,091005,Huánuco,Lauricocha,San Miguel de Cauri,NO GANA,NO GANA,NO GANA,7.09,13.1,2.21,0,False
+101101,091101,Huánuco,Yarowilca,Chavinillo,NO GANA,NO GANA,NO GANA,4.81,13.94,2.28,0,False
+101102,091103,Huánuco,Yarowilca,Cáhuac,NO GANA,NO GANA,NO GANA,5.92,19.97,3.9,0,False
+101103,091104,Huánuco,Yarowilca,Chacabamba,NO GANA,NO GANA,NO GANA,4.99,14.34,2.3,0,False
+101104,091102,Huánuco,Yarowilca,Aparicio Pomares,NO GANA,NO GANA,NO GANA,3.34,11.36,1.58,0,False
+101105,091105,Huánuco,Yarowilca,Jacas Chico,NO GANA,NO GANA,NO GANA,6.97,29.34,4.29,0,False
+101106,091106,Huánuco,Yarowilca,Obas,NO GANA,NO GANA,NO GANA,6.3,16.36,2.95,0,False
+101107,091107,Huánuco,Yarowilca,Pampamarca,NO GANA,NO GANA,NO GANA,3.69,13.02,1.81,0,False
+101108,091108,Huánuco,Yarowilca,Choras,NO GANA,NO GANA,NO GANA,3.96,9.9,1.63,0,False
+110101,100101,Ica,Ica,Ica,NO GANA,GANA,NO GANA,23.96,38.02,14.03,1,False
+110102,100102,Ica,Ica,La Tinguiña,GANA,GANA,NO GANA,34.56,51.27,18.14,2,False
+110103,100103,Ica,Ica,Los Aquijes,GANA,GANA,NO GANA,38.72,54.69,19.07,2,False
+110104,100114,Ica,Ica,Ocucaje,GANA,GANA,GANA,36.49,44.63,19.07,3,True
+110105,100113,Ica,Ica,Pachacútec,NO GANA,GANA,NO GANA,26.37,41.12,14.79,1,False
+110106,100104,Ica,Ica,Parcona,GANA,GANA,GANA,34.73,52.06,19.62,3,True
+110107,100105,Ica,Ica,Pueblo Nuevo,GANA,GANA,NO GANA,28.03,44.33,17.03,2,False
+110108,100106,Ica,Ica,Salas,GANA,GANA,NO GANA,37.12,48.48,13.88,2,False
+110109,100107,Ica,Ica,San José de Los Molinos,GANA,GANA,GANA,34.98,49.56,15.89,3,True
+110110,100108,Ica,Ica,San Juan Bautista,GANA,GANA,GANA,40.91,51.28,17.34,3,True
+110111,100109,Ica,Ica,Santiago,NO GANA,GANA,NO GANA,21.79,35.55,9.83,1,False
+110112,100110,Ica,Ica,Subtanjalla,GANA,GANA,NO GANA,30.5,46.84,15.92,2,False
+110113,100112,Ica,Ica,Tate,NO GANA,GANA,GANA,26.88,42.7,16.39,2,False
+110114,100111,Ica,Ica,Yauca del Rosario,GANA,GANA,GANA,41.05,58.75,25.43,3,True
+110201,100201,Ica,Chincha,Chincha Alta,NO GANA,GANA,NO GANA,19.52,38.26,12.0,1,False
+110202,100209,Ica,Chincha,Alto Larán,NO GANA,GANA,NO GANA,31.51,48.25,15.83,1,False
+110203,100202,Ica,Chincha,Chavín,NO GANA,NO GANA,NO GANA,13.84,31.08,10.46,0,False
+110204,100203,Ica,Chincha,Chincha Baja,NO GANA,GANA,NO GANA,19.32,35.99,10.35,1,False
+110205,100204,Ica,Chincha,El Carmen,NO GANA,GANA,NO GANA,19.91,37.96,11.13,1,False
+110206,100205,Ica,Chincha,Grocio Prado,NO GANA,GANA,NO GANA,25.91,45.88,13.19,1,False
+110207,100210,Ica,Chincha,Pueblo Nuevo,NO GANA,GANA,NO GANA,25.44,43.82,14.49,1,False
+110208,100211,Ica,Chincha,San Juan de Yanac,NO GANA,GANA,NO GANA,29.43,47.91,19.43,1,False
+110209,100206,Ica,Chincha,San Pedro de Huacarpana,GANA,GANA,NO GANA,48.27,57.73,19.83,2,False
+110210,100207,Ica,Chincha,Sunampe,NO GANA,GANA,NO GANA,21.42,41.04,12.02,1,False
+110211,100208,Ica,Chincha,Tambo de Mora,GANA,GANA,NO GANA,32.3,52.42,16.76,2,False
+110301,100301,Ica,Nasca,Nasca,GANA,GANA,GANA,31.87,56.2,18.67,3,True
+110302,100302,Ica,Nasca,Changuillo,NO GANA,GANA,NO GANA,33.43,49.64,21.48,1,False
+110303,100303,Ica,Nasca,El Ingenio,GANA,GANA,GANA,48.19,70.56,26.11,3,True
+110304,100304,Ica,Nasca,Marcona,NO GANA,NO GANA,NO GANA,13.94,23.97,6.75,0,False
+110305,100305,Ica,Nasca,Vista Alegre,GANA,GANA,GANA,39.48,64.82,22.05,3,True
+110401,100501,Ica,Palpa,Palpa,GANA,GANA,GANA,36.31,54.39,24.88,3,True
+110402,100502,Ica,Palpa,Llipata,GANA,GANA,GANA,34.36,56.52,23.57,3,True
+110403,100503,Ica,Palpa,Río Grande,GANA,GANA,GANA,30.9,47.34,24.65,3,True
+110404,100504,Ica,Palpa,Santa Cruz,GANA,GANA,GANA,37.43,55.09,21.73,3,True
+110405,100505,Ica,Palpa,Tibillo,GANA,GANA,GANA,44.79,65.7,31.58,3,True
+110501,100401,Ica,Pisco,Pisco,NO GANA,GANA,GANA,25.9,45.13,15.12,2,False
+110502,100402,Ica,Pisco,Huancano,GANA,GANA,NO GANA,53.73,69.03,23.66,2,False
+110503,100403,Ica,Pisco,Humay,NO GANA,GANA,NO GANA,33.36,48.68,16.57,1,False
+110504,100404,Ica,Pisco,Independencia,NO GANA,GANA,NO GANA,30.57,44.6,16.22,1,False
+110505,100405,Ica,Pisco,Paracas,NO GANA,GANA,NO GANA,36.07,50.48,15.58,1,False
+110506,100406,Ica,Pisco,San Andrés,GANA,GANA,GANA,37.35,59.22,21.64,3,True
+110507,100407,Ica,Pisco,San Clemente,NO GANA,GANA,NO GANA,35.54,50.26,16.93,1,False
+110508,100408,Ica,Pisco,Túpac Amaru Inca,NO GANA,GANA,GANA,32.65,49.71,16.1,2,False
+120101,110101,Junín,Huancayo,Huancayo,NO GANA,GANA,NO GANA,17.17,32.38,9.25,1,False
+120104,110103,Junín,Huancayo,Carhuacallanga,NO GANA,NO GANA,NO GANA,16.18,36.68,10.67,0,False
+120105,110106,Junín,Huancayo,Chacapampa,NO GANA,NO GANA,NO GANA,21.15,36.74,9.07,0,False
+120106,110107,Junín,Huancayo,Chicche,GANA,GANA,NO GANA,49.64,61.96,19.22,2,False
+120107,110108,Junín,Huancayo,Chilca,NO GANA,GANA,NO GANA,18.08,33.84,9.49,1,False
+120108,110109,Junín,Huancayo,Chongos Alto,NO GANA,GANA,NO GANA,37.16,55.9,16.44,1,False
+120111,110112,Junín,Huancayo,Chupuro,NO GANA,GANA,NO GANA,17.77,39.95,12.5,1,False
+120112,110104,Junín,Huancayo,Colca,NO GANA,GANA,NO GANA,18.89,48.17,17.92,1,False
+120113,110105,Junín,Huancayo,Cullhuas,NO GANA,GANA,NO GANA,20.75,43.65,13.02,1,False
+120114,110113,Junín,Huancayo,El Tambo,NO GANA,NO GANA,NO GANA,16.26,30.56,8.14,0,False
+120116,110114,Junín,Huancayo,Huacrapuquio,NO GANA,GANA,NO GANA,32.69,51.65,19.05,1,False
+120117,110116,Junín,Huancayo,Hualhuas,NO GANA,GANA,NO GANA,25.54,41.7,12.02,1,False
+120119,110118,Junín,Huancayo,Huancán,NO GANA,NO GANA,NO GANA,17.9,33.09,7.87,0,False
+120120,110119,Junín,Huancayo,Huasicancha,NO GANA,NO GANA,NO GANA,18.69,23.96,5.2,0,False
+120121,110120,Junín,Huancayo,Huayucachi,NO GANA,GANA,NO GANA,25.6,43.1,12.71,1,False
+120122,110121,Junín,Huancayo,Ingenio,NO GANA,GANA,NO GANA,41.11,61.22,20.94,1,False
+120124,110122,Junín,Huancayo,Pariahuanca,NO GANA,NO GANA,NO GANA,5.6,19.02,5.44,0,False
+120125,110123,Junín,Huancayo,Pilcomayo,NO GANA,GANA,NO GANA,21.74,38.6,10.92,1,False
+120126,110124,Junín,Huancayo,Pucará,NO GANA,GANA,NO GANA,18.93,41.68,13.44,1,False
+120127,110125,Junín,Huancayo,Quichuay,NO GANA,GANA,NO GANA,30.2,51.45,10.11,1,False
+120128,110126,Junín,Huancayo,Quilcas,NO GANA,GANA,NO GANA,23.36,38.09,9.38,1,False
+120129,110127,Junín,Huancayo,San Agustín,NO GANA,GANA,NO GANA,25.56,44.25,12.73,1,False
+120130,110128,Junín,Huancayo,San Jerónimo de Tunán,NO GANA,GANA,NO GANA,24.24,43.2,13.78,1,False
+120132,110132,Junín,Huancayo,Saño,NO GANA,GANA,NO GANA,23.88,43.49,12.85,1,False
+120133,110133,Junín,Huancayo,Sapallanga,NO GANA,GANA,NO GANA,20.1,40.28,11.67,1,False
+120134,110134,Junín,Huancayo,Sicaya,NO GANA,GANA,NO GANA,29.35,47.31,12.63,1,False
+120135,110131,Junín,Huancayo,Santo Domingo de Acobamba,NO GANA,NO GANA,NO GANA,13.4,25.41,8.62,0,False
+120136,110136,Junín,Huancayo,Viques,NO GANA,GANA,NO GANA,28.98,47.8,15.43,1,False
+120201,110201,Junín,Concepción,Concepción,NO GANA,GANA,NO GANA,23.9,40.77,11.76,1,False
+120202,110202,Junín,Concepción,Aco,NO GANA,GANA,NO GANA,21.55,52.96,20.47,1,False
+120203,110203,Junín,Concepción,Andamarca,NO GANA,NO GANA,NO GANA,14.09,36.19,10.78,0,False
+120204,110206,Junín,Concepción,Chambara,NO GANA,GANA,NO GANA,30.42,46.99,22.04,1,False
+120205,110205,Junín,Concepción,Cochas,NO GANA,GANA,NO GANA,41.91,58.88,26.24,1,False
+120206,110204,Junín,Concepción,Comas,NO GANA,GANA,GANA,42.21,68.8,29.84,2,False
+120207,110207,Junín,Concepción,Heroínas Toledo,GANA,GANA,GANA,37.24,60.17,27.11,3,True
+120208,110208,Junín,Concepción,Manzanares,NO GANA,NO GANA,NO GANA,18.7,33.25,9.69,0,False
+120209,110209,Junín,Concepción,Mariscal Castilla,NO GANA,GANA,NO GANA,43.11,69.59,21.07,1,False
+120210,110210,Junín,Concepción,Matahuasi,GANA,GANA,GANA,39.71,54.94,21.35,3,True
+120211,110211,Junín,Concepción,Mito,NO GANA,GANA,NO GANA,29.3,53.69,18.22,1,False
+120212,110212,Junín,Concepción,Nueve de Julio,NO GANA,GANA,NO GANA,31.97,55.92,19.5,1,False
+120213,110213,Junín,Concepción,Orcotuna,NO GANA,GANA,NO GANA,29.07,52.22,18.34,1,False
+120214,110215,Junín,Concepción,San José de Quero,GANA,GANA,GANA,56.46,74.76,33.72,3,True
+120215,110214,Junín,Concepción,Santa Rosa de Ocopa,GANA,GANA,GANA,38.43,60.53,22.43,3,True
+120301,110801,Junín,Chanchamayo,Chanchamayo,GANA,GANA,GANA,37.56,57.46,17.87,3,True
+120302,110806,Junín,Chanchamayo,Perené,GANA,GANA,NO GANA,46.57,65.14,22.02,2,False
+120303,110805,Junín,Chanchamayo,Pichanaqui,GANA,GANA,NO GANA,50.7,65.35,20.51,2,False
+120304,110804,Junín,Chanchamayo,San Luis de Shuaro,GANA,GANA,GANA,53.41,70.29,23.02,3,True
+120305,110802,Junín,Chanchamayo,San Ramón,GANA,GANA,GANA,38.68,57.37,17.9,3,True
+120306,110803,Junín,Chanchamayo,Vítoc,GANA,GANA,NO GANA,44.86,59.35,19.94,2,False
+120401,110301,Junín,Jauja,Jauja,NO GANA,GANA,NO GANA,18.05,33.07,10.33,1,False
+120402,110302,Junín,Jauja,Acolla,NO GANA,GANA,NO GANA,25.38,43.96,17.41,1,False
+120403,110303,Junín,Jauja,Apata,GANA,GANA,GANA,39.52,57.48,27.64,3,True
+120404,110304,Junín,Jauja,Ataura,NO GANA,GANA,NO GANA,21.01,37.34,12.25,1,False
+120405,110305,Junín,Jauja,Canchayllo,GANA,GANA,NO GANA,39.21,59.31,19.5,2,False
+120406,110331,Junín,Jauja,Curicaca,GANA,GANA,NO GANA,51.76,61.42,19.97,2,False
+120407,110306,Junín,Jauja,El Mantaro,NO GANA,GANA,NO GANA,30.39,45.78,16.34,1,False
+120408,110307,Junín,Jauja,Huamalí,GANA,GANA,GANA,32.39,42.49,19.29,3,True
+120409,110308,Junín,Jauja,Huaripampa,NO GANA,GANA,NO GANA,21.0,40.42,14.42,1,False
+120410,110309,Junín,Jauja,Huertas,NO GANA,GANA,GANA,31.36,46.43,19.37,2,False
+120411,110310,Junín,Jauja,Janjaillo,NO GANA,GANA,NO GANA,27.49,40.0,14.51,1,False
+120412,110311,Junín,Jauja,Julcán,NO GANA,GANA,NO GANA,22.17,36.55,11.73,1,False
+120413,110312,Junín,Jauja,Leonor Ordóñez,NO GANA,GANA,GANA,19.39,40.77,18.59,2,False
+120414,110313,Junín,Jauja,Llocllapampa,GANA,GANA,NO GANA,30.8,47.4,15.91,2,False
+120415,110314,Junín,Jauja,Marco,NO GANA,GANA,NO GANA,17.22,36.04,14.72,1,False
+120416,110315,Junín,Jauja,Masma,NO GANA,GANA,GANA,25.63,46.8,19.04,2,False
+120417,110332,Junín,Jauja,Masma Chicche,GANA,GANA,GANA,40.4,49.21,28.68,3,True
+120418,110316,Junín,Jauja,Molinos,NO GANA,GANA,NO GANA,31.34,47.22,13.5,1,False
+120419,110317,Junín,Jauja,Monobamba,GANA,GANA,GANA,47.43,68.4,35.31,3,True
+120420,110318,Junín,Jauja,Muqui,NO GANA,GANA,NO GANA,25.51,38.68,13.48,1,False
+120421,110319,Junín,Jauja,Muquiyauyo,NO GANA,NO GANA,NO GANA,17.69,31.47,10.59,0,False
+120422,110320,Junín,Jauja,Paca,NO GANA,NO GANA,NO GANA,17.47,29.56,13.08,0,False
+120423,110321,Junín,Jauja,Paccha,NO GANA,NO GANA,NO GANA,20.48,28.92,12.58,0,False
+120424,110322,Junín,Jauja,Pancán,NO GANA,GANA,GANA,25.57,42.14,16.43,2,False
+120425,110323,Junín,Jauja,Parco,NO GANA,GANA,NO GANA,16.24,33.29,12.06,1,False
+120426,110324,Junín,Jauja,Pomacancha,GANA,GANA,GANA,50.93,69.24,31.37,3,True
+120427,110325,Junín,Jauja,Ricrán,GANA,GANA,GANA,47.2,68.19,38.82,3,True
+120428,110326,Junín,Jauja,San Lorenzo,NO GANA,GANA,GANA,27.22,45.39,16.29,2,False
+120429,110327,Junín,Jauja,San Pedro de Chunán,NO GANA,GANA,NO GANA,27.14,47.18,20.0,1,False
+120430,110333,Junín,Jauja,Sausa,NO GANA,GANA,NO GANA,27.06,43.68,12.96,1,False
+120431,110328,Junín,Jauja,Sincos,NO GANA,GANA,GANA,29.02,51.22,23.85,2,False
+120432,110329,Junín,Jauja,Tunan Marca,NO GANA,GANA,GANA,37.11,46.12,24.04,2,False
+120433,110330,Junín,Jauja,Yauli,NO GANA,GANA,NO GANA,27.13,38.0,13.65,1,False
+120434,110334,Junín,Jauja,Yauyos,NO GANA,GANA,NO GANA,19.59,33.79,11.55,1,False
+120501,110401,Junín,Junín,Junín,NO GANA,GANA,NO GANA,24.81,37.2,9.04,1,False
+120502,110402,Junín,Junín,Carhuamayo,GANA,GANA,NO GANA,39.07,54.96,12.3,2,False
+120503,110403,Junín,Junín,Ondores,NO GANA,GANA,NO GANA,24.25,37.55,10.61,1,False
+120504,110404,Junín,Junín,Ulcumayo,NO GANA,GANA,NO GANA,40.78,57.55,21.3,1,False
+120601,110701,Junín,Satipo,Satipo,NO GANA,GANA,GANA,37.12,54.35,19.07,2,False
+120602,110702,Junín,Satipo,Coviriali,NO GANA,GANA,NO GANA,27.68,43.82,13.1,1,False
+120603,110703,Junín,Satipo,Llaylla,NO GANA,GANA,NO GANA,34.67,44.63,11.57,1,False
+120604,110704,Junín,Satipo,Mazamari,GANA,GANA,NO GANA,49.11,60.51,21.96,2,False
+120605,110705,Junín,Satipo,Pampa Hermosa,NO GANA,GANA,NO GANA,28.43,51.49,16.91,1,False
+120606,110706,Junín,Satipo,Pangoa,NO GANA,GANA,NO GANA,40.08,57.18,20.24,1,False
+120607,110707,Junín,Satipo,Río Negro,NO GANA,GANA,NO GANA,40.79,55.22,19.21,1,False
+120608,110708,Junín,Satipo,Río Tambo,GANA,GANA,GANA,63.05,78.3,41.79,3,True
+120609,110709,Junín,Satipo,Vizcatán del Ene,,,NO GANA,,,6.18,0,False
+120701,110501,Junín,Tarma,Tarma,NO GANA,GANA,NO GANA,28.4,50.02,16.14,1,False
+120702,110502,Junín,Tarma,Acobamba,GANA,GANA,GANA,44.61,69.5,35.25,3,True
+120703,110503,Junín,Tarma,Huaricolca,NO GANA,GANA,GANA,26.77,58.27,24.56,2,False
+120704,110504,Junín,Tarma,Huasahuasi,GANA,GANA,GANA,44.71,73.55,27.94,3,True
+120705,110505,Junín,Tarma,La Unión,GANA,GANA,NO GANA,38.87,59.33,18.71,2,False
+120706,110506,Junín,Tarma,Palca,GANA,GANA,GANA,46.59,78.08,35.17,3,True
+120707,110507,Junín,Tarma,Palcamayo,GANA,GANA,GANA,44.17,65.69,30.63,3,True
+120708,110508,Junín,Tarma,San Pedro de Cajas,GANA,GANA,GANA,50.86,68.19,29.32,3,True
+120709,110509,Junín,Tarma,Tapo,NO GANA,GANA,GANA,29.27,63.72,26.69,2,False
+120801,110601,Junín,Yauli,La Oroya,NO GANA,NO GANA,NO GANA,14.52,27.57,8.69,0,False
+120802,110602,Junín,Yauli,Chacapalpa,NO GANA,GANA,NO GANA,31.76,43.98,16.9,1,False
+120803,110603,Junín,Yauli,Huay-Huay,NO GANA,NO GANA,NO GANA,21.97,24.3,5.08,0,False
+120804,110604,Junín,Yauli,Marcapomacocha,NO GANA,GANA,GANA,35.75,69.37,28.48,2,False
+120805,110605,Junín,Yauli,Morococha,NO GANA,GANA,NO GANA,23.2,37.04,8.86,1,False
+120806,110606,Junín,Yauli,Paccha,NO GANA,GANA,NO GANA,25.61,40.0,10.7,1,False
+120807,110607,Junín,Yauli,Santa Bárbara de Carhuacayán,GANA,GANA,NO GANA,44.32,59.25,22.03,2,False
+120808,110610,Junín,Yauli,Santa Rosa de Sacco,NO GANA,NO GANA,NO GANA,15.63,31.24,8.82,0,False
+120809,110608,Junín,Yauli,Suitucancha,NO GANA,GANA,NO GANA,29.0,30.09,7.31,1,False
+120810,110609,Junín,Yauli,Yauli,NO GANA,GANA,NO GANA,21.2,36.01,9.8,1,False
+120901,110901,Junín,Chupaca,Chupaca,NO GANA,GANA,NO GANA,20.08,36.62,11.26,1,False
+120902,110902,Junín,Chupaca,Ahuac,NO GANA,NO GANA,NO GANA,16.19,34.69,9.56,0,False
+120903,110903,Junín,Chupaca,Chongos Bajo,NO GANA,GANA,NO GANA,25.85,46.25,11.98,1,False
+120904,110904,Junín,Chupaca,Huáchac,NO GANA,GANA,NO GANA,26.97,45.23,14.74,1,False
+120905,110905,Junín,Chupaca,Huamancaca Chico,NO GANA,GANA,NO GANA,32.48,52.86,15.55,1,False
+120906,110906,Junín,Chupaca,San Juan de Iscos,NO GANA,NO GANA,NO GANA,14.21,34.98,9.29,0,False
+120907,110907,Junín,Chupaca,San Juan de Jarpa,NO GANA,GANA,NO GANA,32.1,56.35,14.85,1,False
+120908,110908,Junín,Chupaca,Tres de Diciembre,NO GANA,GANA,NO GANA,25.69,46.9,11.9,1,False
+120909,110909,Junín,Chupaca,Yanacancha,NO GANA,GANA,NO GANA,33.09,50.96,15.39,1,False
+130101,120101,La Libertad,Trujillo,Trujillo,NO GANA,GANA,NO GANA,20.59,36.23,10.67,1,False
+130102,120110,La Libertad,Trujillo,El Porvenir,GANA,GANA,NO GANA,32.87,55.09,20.16,2,False
+130103,120112,La Libertad,Trujillo,Florencia de Mora,GANA,GANA,NO GANA,34.94,55.75,19.15,2,False
+130104,120102,La Libertad,Trujillo,Huanchaco,GANA,GANA,NO GANA,35.93,56.4,18.72,2,False
+130105,120111,La Libertad,Trujillo,La Esperanza,GANA,GANA,NO GANA,29.83,51.1,16.14,2,False
+130106,120103,La Libertad,Trujillo,Laredo,GANA,GANA,NO GANA,33.16,54.92,18.92,2,False
+130107,120104,La Libertad,Trujillo,Moche,GANA,GANA,NO GANA,26.75,47.6,14.98,2,False
+130108,120109,La Libertad,Trujillo,Poroto,GANA,GANA,GANA,52.51,67.99,34.47,3,True
+130109,120105,La Libertad,Trujillo,Salaverry,NO GANA,GANA,NO GANA,19.98,41.36,13.53,1,False
+130110,120106,La Libertad,Trujillo,Simbal,GANA,GANA,GANA,54.2,70.79,33.12,3,True
+130111,120107,La Libertad,Trujillo,Víctor Larco Herrera,NO GANA,GANA,NO GANA,20.96,36.9,10.75,1,False
+130201,120801,La Libertad,Ascope,Ascope,GANA,GANA,NO GANA,30.4,57.51,21.67,2,False
+130202,120802,La Libertad,Ascope,Chicama,NO GANA,GANA,NO GANA,24.58,51.71,17.84,1,False
+130203,120803,La Libertad,Ascope,Chocope,NO GANA,GANA,NO GANA,25.94,50.6,18.15,1,False
+130204,120805,La Libertad,Ascope,Magdalena de Cao,NO GANA,GANA,NO GANA,27.26,52.04,18.05,1,False
+130205,120806,La Libertad,Ascope,Paiján,GANA,GANA,GANA,41.84,61.41,30.85,3,True
+130206,120807,La Libertad,Ascope,Rázuri,NO GANA,GANA,NO GANA,27.39,55.36,17.56,1,False
+130207,120804,La Libertad,Ascope,Santiago de Cao,NO GANA,GANA,NO GANA,15.26,38.65,11.96,1,False
+130208,120808,La Libertad,Ascope,Casa Grande,NO GANA,GANA,NO GANA,23.03,50.6,16.43,1,False
+130301,120201,La Libertad,Bolívar,Bolívar,GANA,GANA,NO GANA,51.37,58.2,16.16,2,False
+130302,120202,La Libertad,Bolívar,Bambamarca,NO GANA,GANA,NO GANA,29.76,55.38,18.12,1,False
+130303,120203,La Libertad,Bolívar,Condormarca,NO GANA,GANA,NO GANA,17.98,48.55,11.29,1,False
+130304,120204,La Libertad,Bolívar,Longotea,GANA,GANA,NO GANA,38.73,45.94,20.72,2,False
+130305,120206,La Libertad,Bolívar,Uchumarca,NO GANA,GANA,NO GANA,16.14,36.23,9.96,1,False
+130306,120205,La Libertad,Bolívar,Ucuncha,NO GANA,NO GANA,NO GANA,11.88,10.38,3.22,0,False
+130401,120901,La Libertad,Chepén,Chepén,NO GANA,GANA,NO GANA,34.49,56.55,21.23,1,False
+130402,120902,La Libertad,Chepén,Pacanga,GANA,GANA,NO GANA,42.25,61.25,23.09,2,False
+130403,120903,La Libertad,Chepén,Pueblo Nuevo,GANA,GANA,GANA,41.96,58.54,23.6,3,True
+130501,121001,La Libertad,Julcán,Julcán,NO GANA,GANA,NO GANA,25.84,49.08,18.29,1,False
+130502,121003,La Libertad,Julcán,Calamarca,NO GANA,GANA,NO GANA,21.0,49.52,17.5,1,False
+130503,121002,La Libertad,Julcán,Carabamba,NO GANA,GANA,GANA,27.74,52.33,27.27,2,False
+130504,121004,La Libertad,Julcán,Huaso,NO GANA,GANA,NO GANA,10.72,33.5,6.8,1,False
+130601,120401,La Libertad,Otuzco,Otuzco,GANA,GANA,NO GANA,36.13,53.57,19.88,2,False
+130602,120402,La Libertad,Otuzco,Agallpampa,GANA,GANA,NO GANA,37.78,56.35,22.81,2,False
+130604,120403,La Libertad,Otuzco,Charat,GANA,GANA,GANA,45.84,64.12,25.09,3,True
+130605,120404,La Libertad,Otuzco,Huaranchal,GANA,GANA,GANA,55.41,74.19,40.99,3,True
+130606,120405,La Libertad,Otuzco,La Cuesta,GANA,GANA,NO GANA,36.03,50.54,18.79,2,False
+130608,120413,La Libertad,Otuzco,Mache,NO GANA,GANA,GANA,27.83,51.9,22.6,2,False
+130610,120408,La Libertad,Otuzco,Paranday,NO GANA,GANA,NO GANA,18.99,55.17,13.41,1,False
+130611,120409,La Libertad,Otuzco,Salpo,NO GANA,GANA,GANA,29.24,49.85,25.09,2,False
+130613,120410,La Libertad,Otuzco,Sinsicap,NO GANA,GANA,NO GANA,24.65,53.05,13.53,1,False
+130614,120411,La Libertad,Otuzco,Usquil,GANA,GANA,NO GANA,42.69,59.71,22.41,2,False
+130701,120501,La Libertad,Pacasmayo,San Pedro de Lloc,NO GANA,GANA,NO GANA,23.57,44.28,13.67,1,False
+130702,120503,La Libertad,Pacasmayo,Guadalupe,GANA,GANA,GANA,33.1,61.1,23.98,3,True
+130703,120504,La Libertad,Pacasmayo,Jequetepeque,GANA,GANA,NO GANA,28.86,53.95,14.64,2,False
+130704,120506,La Libertad,Pacasmayo,Pacasmayo,GANA,GANA,NO GANA,25.4,49.68,15.45,2,False
+130705,120508,La Libertad,Pacasmayo,San José,GANA,GANA,GANA,35.99,64.27,26.98,3,True
+130801,120601,La Libertad,Pataz,Tayabamba,NO GANA,GANA,NO GANA,27.72,49.12,14.39,1,False
+130802,120602,La Libertad,Pataz,Buldibuyo,NO GANA,GANA,NO GANA,28.67,56.65,21.0,1,False
+130803,120603,La Libertad,Pataz,Chillia,NO GANA,GANA,GANA,13.99,60.06,26.28,2,False
+130804,120605,La Libertad,Pataz,Huancaspata,NO GANA,GANA,NO GANA,19.61,45.52,11.97,1,False
+130805,120604,La Libertad,Pataz,Huaylillas,NO GANA,GANA,NO GANA,18.82,43.88,7.11,1,False
+130806,120606,La Libertad,Pataz,Huayo,NO GANA,GANA,NO GANA,6.49,41.42,8.8,1,False
+130807,120607,La Libertad,Pataz,Ongón,NO GANA,EMPATE,NO GANA,10.06,41.18,9.97,0,False
+130808,120608,La Libertad,Pataz,Parcoy,NO GANA,GANA,GANA,31.39,72.81,19.58,2,False
+130809,120609,La Libertad,Pataz,Pataz,GANA,GANA,NO GANA,43.44,56.92,17.26,2,False
+130810,120610,La Libertad,Pataz,Pías,NO GANA,GANA,NO GANA,16.03,37.79,7.87,1,False
+130811,120613,La Libertad,Pataz,Santiago de Challas,NO GANA,GANA,NO GANA,17.89,42.09,11.5,1,False
+130812,120611,La Libertad,Pataz,Taurija,NO GANA,GANA,NO GANA,25.81,44.27,13.22,1,False
+130813,120612,La Libertad,Pataz,Urpay,NO GANA,GANA,NO GANA,22.16,48.8,13.48,1,False
+130901,120301,La Libertad,Sánchez Carrión,Huamachuco,GANA,GANA,GANA,39.08,65.75,24.13,3,True
+130902,120304,La Libertad,Sánchez Carrión,Chugay,NO GANA,GANA,NO GANA,27.25,62.79,20.73,1,False
+130903,120302,La Libertad,Sánchez Carrión,Cochorco,NO GANA,GANA,NO GANA,24.48,55.63,15.12,1,False
+130904,120303,La Libertad,Sánchez Carrión,Curgos,NO GANA,GANA,NO GANA,30.1,68.47,21.67,1,False
+130905,120305,La Libertad,Sánchez Carrión,Marcabal,GANA,GANA,NO GANA,49.4,75.72,28.02,2,False
+130906,120306,La Libertad,Sánchez Carrión,Sanagorán,NO GANA,GANA,NO GANA,23.02,46.63,14.87,1,False
+130907,120307,La Libertad,Sánchez Carrión,Sarín,NO GANA,GANA,GANA,26.6,73.83,28.17,2,False
+130908,120308,La Libertad,Sánchez Carrión,Sartimbamba,NO GANA,GANA,NO GANA,9.33,30.38,10.54,1,False
+131001,120701,La Libertad,Santiago de Chuco,Santiago de Chuco,NO GANA,GANA,NO GANA,17.75,45.43,12.25,1,False
+131002,120708,La Libertad,Santiago de Chuco,Angasmarca,GANA,GANA,GANA,44.77,71.62,27.79,3,True
+131003,120702,La Libertad,Santiago de Chuco,Cachicadán,GANA,GANA,NO GANA,36.44,59.24,19.53,2,False
+131004,120703,La Libertad,Santiago de Chuco,Mollebamba,NO GANA,GANA,NO GANA,30.03,64.48,20.21,1,False
+131005,120704,La Libertad,Santiago de Chuco,Mollepata,NO GANA,GANA,NO GANA,22.31,53.15,15.46,1,False
+131006,120705,La Libertad,Santiago de Chuco,Quiruvilca,NO GANA,GANA,NO GANA,27.29,46.25,14.83,1,False
+131007,120706,La Libertad,Santiago de Chuco,Santa Cruz de Chuca,GANA,GANA,NO GANA,41.51,69.07,22.81,2,False
+131008,120707,La Libertad,Santiago de Chuco,Sitabamba,NO GANA,GANA,NO GANA,14.02,57.41,15.81,1,False
+131101,121101,La Libertad,Gran Chimú,Cascas,GANA,GANA,GANA,58.72,67.59,37.35,3,True
+131102,121102,La Libertad,Gran Chimú,Lucma,GANA,GANA,GANA,67.2,77.57,39.09,3,True
+131103,121103,La Libertad,Gran Chimú,Marmot,GANA,GANA,GANA,51.85,68.82,33.26,3,True
+131104,121104,La Libertad,Gran Chimú,Sayapullo,GANA,GANA,GANA,53.06,74.08,28.51,3,True
+131201,121201,La Libertad,Virú,Virú,NO GANA,GANA,NO GANA,33.42,50.11,14.89,1,False
+131202,121202,La Libertad,Virú,Chao,NO GANA,GANA,NO GANA,30.3,50.22,12.1,1,False
+131203,121203,La Libertad,Virú,Guadalupito,NO GANA,GANA,NO GANA,31.97,58.72,18.31,1,False
+140101,130101,Lambayeque,Chiclayo,Chiclayo,NO GANA,GANA,NO GANA,17.54,39.61,14.19,1,False
+140102,130102,Lambayeque,Chiclayo,Chongoyape,NO GANA,GANA,NO GANA,27.29,45.74,17.76,1,False
+140103,130103,Lambayeque,Chiclayo,Éten,NO GANA,GANA,GANA,29.72,53.31,23.78,2,False
+140104,130104,Lambayeque,Chiclayo,Eten Puerto,NO GANA,NO GANA,NO GANA,6.72,25.0,10.17,0,False
+140105,130112,Lambayeque,Chiclayo,José Leonardo Ortíz,NO GANA,GANA,GANA,27.46,53.16,20.21,2,False
+140106,130115,Lambayeque,Chiclayo,La Victoria,NO GANA,GANA,GANA,27.05,53.03,19.17,2,False
+140107,130105,Lambayeque,Chiclayo,Lagunas,NO GANA,GANA,GANA,30.95,53.29,25.34,2,False
+140108,130106,Lambayeque,Chiclayo,Monsefú,GANA,GANA,GANA,42.09,63.36,35.79,3,True
+140109,130107,Lambayeque,Chiclayo,Nueva Arica,NO GANA,GANA,GANA,23.58,45.92,20.49,2,False
+140110,130108,Lambayeque,Chiclayo,Oyotún,NO GANA,GANA,GANA,23.96,48.43,25.04,2,False
+140111,130109,Lambayeque,Chiclayo,Picsi,NO GANA,GANA,GANA,27.59,49.73,19.0,2,False
+140112,130110,Lambayeque,Chiclayo,Pimentel,NO GANA,GANA,NO GANA,19.36,47.72,16.23,1,False
+140113,130111,Lambayeque,Chiclayo,Reque,NO GANA,GANA,GANA,28.86,52.38,20.88,2,False
+140114,130113,Lambayeque,Chiclayo,Santa Rosa,GANA,GANA,GANA,40.95,61.88,30.17,3,True
+140115,130114,Lambayeque,Chiclayo,Saña,GANA,GANA,GANA,30.66,51.45,21.36,3,True
+140116,130116,Lambayeque,Chiclayo,Cayaltí,GANA,GANA,GANA,37.64,59.05,27.95,3,True
+140117,130117,Lambayeque,Chiclayo,Pátapo,NO GANA,GANA,GANA,33.5,59.17,21.93,2,False
+140118,130118,Lambayeque,Chiclayo,Pomalca,NO GANA,GANA,NO GANA,19.99,38.79,11.09,1,False
+140119,130119,Lambayeque,Chiclayo,Pucalá,NO GANA,GANA,GANA,33.78,57.67,21.67,2,False
+140120,130120,Lambayeque,Chiclayo,Tumán,NO GANA,GANA,NO GANA,23.15,43.12,12.1,1,False
+140201,130201,Lambayeque,Ferreñafe,Ferreñafe,NO GANA,GANA,GANA,24.34,47.67,18.15,2,False
+140202,130203,Lambayeque,Ferreñafe,Cañaris,NO GANA,NO GANA,NO GANA,23.63,34.55,10.04,0,False
+140203,130202,Lambayeque,Ferreñafe,Incahuasi,NO GANA,GANA,NO GANA,28.67,44.0,11.56,1,False
+140204,130206,Lambayeque,Ferreñafe,Manuel Antonio Mesones Muro,GANA,GANA,GANA,37.35,59.92,22.49,3,True
+140205,130204,Lambayeque,Ferreñafe,Pítipo,GANA,GANA,NO GANA,46.11,60.79,24.58,2,False
+140206,130205,Lambayeque,Ferreñafe,Pueblo Nuevo,GANA,GANA,GANA,32.82,59.15,25.5,3,True
+140301,130301,Lambayeque,Lambayeque,Lambayeque,NO GANA,GANA,GANA,21.28,45.95,17.67,2,False
+140302,130302,Lambayeque,Lambayeque,Chóchope,GANA,GANA,GANA,34.88,59.5,27.9,3,True
+140303,130303,Lambayeque,Lambayeque,Íllimo,GANA,GANA,GANA,49.18,67.79,40.07,3,True
+140304,130304,Lambayeque,Lambayeque,Jayanca,GANA,GANA,GANA,31.79,54.18,29.63,3,True
+140305,130305,Lambayeque,Lambayeque,Mochumí,GANA,GANA,GANA,35.25,59.72,37.59,3,True
+140306,130306,Lambayeque,Lambayeque,Mórrope,GANA,GANA,GANA,65.81,78.56,51.86,3,True
+140307,130307,Lambayeque,Lambayeque,Motupe,NO GANA,GANA,GANA,27.01,53.76,26.21,2,False
+140308,130308,Lambayeque,Lambayeque,Olmos,GANA,GANA,NO GANA,43.99,61.51,21.38,2,False
+140309,130309,Lambayeque,Lambayeque,Pacora,GANA,GANA,GANA,43.1,62.5,40.77,3,True
+140310,130310,Lambayeque,Lambayeque,Salas,GANA,GANA,GANA,45.46,58.08,30.47,3,True
+140311,130311,Lambayeque,Lambayeque,San José,GANA,GANA,GANA,47.65,65.71,31.64,3,True
+140312,130312,Lambayeque,Lambayeque,Túcume,GANA,GANA,GANA,56.88,73.13,47.42,3,True
+150101,140101,Lima,Lima,Lima,NO GANA,GANA,NO GANA,17.56,34.53,12.81,1,False
+150102,140102,Lima,Lima,Ancón,GANA,GANA,GANA,30.7,52.93,18.29,3,True
+150103,140103,Lima,Lima,Ate,GANA,GANA,GANA,29.7,47.94,15.19,3,True
+150104,140125,Lima,Lima,Barranco,NO GANA,NO GANA,NO GANA,15.89,28.66,10.84,0,False
+150105,140104,Lima,Lima,Breña,NO GANA,NO GANA,NO GANA,14.09,28.83,10.36,0,False
+150106,140105,Lima,Lima,Carabayllo,NO GANA,GANA,GANA,22.36,44.85,14.94,2,False
+150107,140107,Lima,Lima,Chaclacayo,NO GANA,GANA,NO GANA,26.13,42.77,13.5,1,False
+150108,140108,Lima,Lima,Chorrillos,NO GANA,GANA,NO GANA,25.45,41.76,14.57,1,False
+150109,140139,Lima,Lima,Cieneguilla,GANA,GANA,NO GANA,31.18,49.13,15.06,2,False
+150110,140106,Lima,Lima,Comas,NO GANA,GANA,NO GANA,21.88,42.57,14.84,1,False
+150111,140135,Lima,Lima,El Agustino,NO GANA,GANA,GANA,27.4,48.24,17.86,2,False
+150112,140134,Lima,Lima,Independencia,NO GANA,GANA,NO GANA,22.02,43.39,14.96,1,False
+150113,140133,Lima,Lima,Jesús María,NO GANA,NO GANA,NO GANA,11.52,22.17,7.56,0,False
+150114,140110,Lima,Lima,La Molina,NO GANA,NO GANA,NO GANA,13.35,24.19,8.13,0,False
+150115,140109,Lima,Lima,La Victoria,NO GANA,GANA,NO GANA,21.79,40.74,15.4,1,False
+150116,140111,Lima,Lima,Lince,NO GANA,NO GANA,NO GANA,12.28,25.24,9.02,0,False
+150117,140142,Lima,Lima,Los Olivos,NO GANA,GANA,NO GANA,18.57,35.64,11.53,1,False
+150118,140112,Lima,Lima,Lurigancho,GANA,GANA,NO GANA,26.89,45.64,14.36,2,False
+150119,140113,Lima,Lima,Lurín,GANA,GANA,GANA,32.45,53.58,17.53,3,True
+150120,140114,Lima,Lima,Magdalena del Mar,NO GANA,NO GANA,NO GANA,12.7,24.22,8.15,0,False
+150121,140117,Lima,Lima,Pueblo Libre,NO GANA,NO GANA,NO GANA,11.81,22.56,7.85,0,False
+150122,140115,Lima,Lima,Miraflores,NO GANA,NO GANA,NO GANA,11.23,19.21,6.85,0,False
+150123,140116,Lima,Lima,Pachacámac,GANA,GANA,NO GANA,30.86,53.13,16.39,2,False
+150124,140118,Lima,Lima,Pucusana,GANA,GANA,GANA,33.15,56.07,19.03,3,True
+150125,140119,Lima,Lima,Puente Piedra,GANA,GANA,GANA,27.64,49.24,15.93,3,True
+150126,140120,Lima,Lima,Punta Hermosa,NO GANA,NO GANA,NO GANA,22.85,37.98,10.56,0,False
+150127,140121,Lima,Lima,Punta Negra,NO GANA,GANA,NO GANA,22.96,40.75,12.71,1,False
+150128,140122,Lima,Lima,Rímac,NO GANA,GANA,NO GANA,19.59,39.92,15.12,1,False
+150129,140123,Lima,Lima,San Bartolo,NO GANA,GANA,NO GANA,23.16,44.37,12.72,1,False
+150130,140140,Lima,Lima,San Borja,NO GANA,NO GANA,NO GANA,10.98,20.1,6.96,0,False
+150131,140124,Lima,Lima,San Isidro,NO GANA,NO GANA,NO GANA,11.68,17.71,7.66,0,False
+150132,140137,Lima,Lima,San Juan de Lurigancho,NO GANA,GANA,NO GANA,26.46,45.22,14.95,1,False
+150133,140136,Lima,Lima,San Juan de Miraflores,GANA,GANA,NO GANA,24.56,44.26,15.07,2,False
+150134,140138,Lima,Lima,San Luis,NO GANA,GANA,NO GANA,19.61,36.3,12.2,1,False
+150135,140126,Lima,Lima,San Martín de Porres,NO GANA,GANA,NO GANA,19.66,38.41,12.73,1,False
+150136,140127,Lima,Lima,San Miguel,NO GANA,NO GANA,NO GANA,12.55,24.75,8.59,0,False
+150137,140143,Lima,Lima,Santa Anita,NO GANA,GANA,NO GANA,25.12,43.29,13.54,1,False
+150138,140128,Lima,Lima,Santa María del Mar,NO GANA,NO GANA,NO GANA,21.84,25.51,8.77,0,False
+150139,140129,Lima,Lima,Santa Rosa,NO GANA,GANA,NO GANA,25.74,49.75,15.05,1,False
+150140,140130,Lima,Lima,Santiago de Surco,NO GANA,NO GANA,NO GANA,14.05,25.1,8.51,0,False
+150141,140131,Lima,Lima,Surquillo,NO GANA,NO GANA,NO GANA,15.08,29.71,10.12,0,False
+150142,140141,Lima,Lima,Villa El Salvador,GANA,GANA,GANA,28.69,49.3,17.75,3,True
+150143,140132,Lima,Lima,Villa María del Triunfo,GANA,GANA,GANA,28.71,49.42,17.34,3,True
+150201,140901,Lima,Barranca,Barranca,GANA,GANA,GANA,37.84,56.59,23.03,3,True
+150202,140902,Lima,Barranca,Paramonga,NO GANA,GANA,GANA,19.66,40.07,15.42,2,False
+150203,140903,Lima,Barranca,Pativilca,GANA,GANA,GANA,39.81,58.42,25.71,3,True
+150204,140904,Lima,Barranca,Supe,GANA,GANA,GANA,43.73,62.26,28.08,3,True
+150205,140905,Lima,Barranca,Supe Puerto,GANA,GANA,GANA,29.2,50.21,18.69,3,True
+150301,140201,Lima,Cajatambo,Cajatambo,NO GANA,GANA,NO GANA,32.56,54.1,18.56,1,False
+150302,140205,Lima,Cajatambo,Copa,GANA,GANA,GANA,45.16,72.31,40.28,3,True
+150303,140206,Lima,Cajatambo,Gorgor,GANA,GANA,GANA,66.02,80.61,40.66,3,True
+150304,140207,Lima,Cajatambo,Huancapón,GANA,GANA,GANA,48.32,61.58,32.57,3,True
+150305,140208,Lima,Cajatambo,Manás,GANA,GANA,GANA,52.72,68.39,35.24,3,True
+150401,140301,Lima,Canta,Canta,NO GANA,GANA,NO GANA,31.67,50.72,22.83,1,False
+150402,140302,Lima,Canta,Arahuay,GANA,GANA,GANA,46.87,71.33,52.8,3,True
+150403,140303,Lima,Canta,Huamantanga,GANA,GANA,GANA,54.75,71.64,41.76,3,True
+150404,140304,Lima,Canta,Huaros,GANA,GANA,GANA,46.73,64.81,30.15,3,True
+150405,140305,Lima,Canta,Lachaqui,GANA,GANA,GANA,40.36,58.67,28.12,3,True
+150406,140306,Lima,Canta,San Buenaventura,GANA,GANA,GANA,39.32,62.46,28.79,3,True
+150407,140307,Lima,Canta,Santa Rosa de Quives,NO GANA,GANA,NO GANA,29.87,53.17,20.04,1,False
+150501,140401,Lima,Cañete,San Vicente de Cañete,NO GANA,GANA,GANA,27.95,50.02,16.73,2,False
+150502,140416,Lima,Cañete,Asia,GANA,GANA,GANA,25.48,48.92,16.4,3,True
+150503,140402,Lima,Cañete,Calango,GANA,GANA,GANA,44.64,60.52,26.05,3,True
+150504,140403,Lima,Cañete,Cerro Azul,GANA,GANA,GANA,35.34,55.6,20.45,3,True
+150505,140405,Lima,Cañete,Chilca,GANA,GANA,GANA,31.79,51.06,15.27,3,True
+150506,140404,Lima,Cañete,Coayllo,GANA,GANA,GANA,41.27,58.93,32.15,3,True
+150507,140406,Lima,Cañete,Imperial,NO GANA,GANA,GANA,29.68,55.53,20.4,2,False
+150508,140407,Lima,Cañete,Lunahuaná,GANA,GANA,GANA,52.36,66.63,30.1,3,True
+150509,140408,Lima,Cañete,Mala,GANA,GANA,GANA,28.08,47.13,14.47,3,True
+150510,140409,Lima,Cañete,Nuevo Imperial,GANA,GANA,GANA,36.9,63.29,24.07,3,True
+150511,140410,Lima,Cañete,Pacarán,GANA,GANA,GANA,43.94,58.83,29.18,3,True
+150512,140411,Lima,Cañete,Quilmaná,GANA,GANA,GANA,34.72,59.84,21.15,3,True
+150513,140412,Lima,Cañete,San Antonio,GANA,GANA,GANA,28.45,43.91,13.76,3,True
+150514,140413,Lima,Cañete,San Luis,NO GANA,GANA,GANA,32.45,59.52,23.62,2,False
+150515,140414,Lima,Cañete,Santa Cruz de Flores,GANA,GANA,GANA,25.35,42.87,14.35,3,True
+150516,140415,Lima,Cañete,Zúñiga,GANA,GANA,NO GANA,34.37,56.51,20.42,2,False
+150601,140801,Lima,Huaral,Huaral,GANA,GANA,GANA,36.17,56.45,22.15,3,True
+150602,140802,Lima,Huaral,Atavillos Alto,GANA,GANA,GANA,53.61,71.43,51.16,3,True
+150603,140803,Lima,Huaral,Atavillos Bajo,GANA,GANA,GANA,43.43,59.49,31.64,3,True
+150604,140804,Lima,Huaral,Aucallama,GANA,GANA,GANA,43.87,66.1,28.01,3,True
+150605,140805,Lima,Huaral,Chancay,GANA,GANA,GANA,34.67,54.79,18.83,3,True
+150606,140806,Lima,Huaral,Ihuarí,GANA,GANA,GANA,53.22,72.74,44.52,3,True
+150607,140807,Lima,Huaral,Lampián,GANA,GANA,GANA,47.07,61.56,41.39,3,True
+150608,140808,Lima,Huaral,Pacaraos,GANA,GANA,GANA,70.42,84.18,52.32,3,True
+150609,140809,Lima,Huaral,San Miguel de Acos,GANA,GANA,GANA,51.19,68.82,31.5,3,True
+150610,140811,Lima,Huaral,Santa Cruz de Andamarca,GANA,GANA,GANA,62.62,73.33,53.16,3,True
+150611,140812,Lima,Huaral,Sumbilca,GANA,GANA,GANA,61.21,79.31,46.69,3,True
+150612,140810,Lima,Huaral,Veintisiete de Noviembre,GANA,GANA,GANA,44.97,66.57,32.84,3,True
+150701,140601,Lima,Huarochirí,Matucana,GANA,GANA,GANA,30.75,50.24,19.52,3,True
+150702,140602,Lima,Huarochirí,Antioquía,GANA,GANA,GANA,50.29,64.56,27.74,3,True
+150703,140603,Lima,Huarochirí,Callahuanca,GANA,GANA,NO GANA,34.54,52.01,22.46,2,False
+150704,140604,Lima,Huarochirí,Carampoma,NO GANA,GANA,NO GANA,27.36,46.54,12.61,1,False
+150705,140607,Lima,Huarochirí,Chicla,NO GANA,GANA,NO GANA,25.94,42.96,12.25,1,False
+150706,140606,Lima,Huarochirí,Cuenca,GANA,GANA,GANA,44.84,62.17,20.4,3,True
+150707,140630,Lima,Huarochirí,Huachupampa,NO GANA,GANA,NO GANA,37.05,53.41,20.97,1,False
+150708,140608,Lima,Huarochirí,Huanza,NO GANA,GANA,NO GANA,22.95,46.14,21.79,1,False
+150709,140609,Lima,Huarochirí,Huarochirí,GANA,GANA,GANA,51.43,63.13,26.74,3,True
+150710,140610,Lima,Huarochirí,Lahuaytambo,GANA,GANA,NO GANA,44.13,53.26,23.88,2,False
+150711,140611,Lima,Huarochirí,Langa,GANA,GANA,NO GANA,32.9,50.28,19.86,2,False
+150712,140631,Lima,Huarochirí,San Pedro de Laraos,NO GANA,GANA,NO GANA,29.27,54.02,27.78,1,False
+150713,140612,Lima,Huarochirí,Mariatana,GANA,GANA,GANA,41.28,54.42,24.9,3,True
+150714,140613,Lima,Huarochirí,Ricardo Palma,GANA,GANA,GANA,29.73,51.48,17.09,3,True
+150715,140614,Lima,Huarochirí,San Andrés de Tupicocha,GANA,GANA,NO GANA,38.33,50.12,25.95,2,False
+150716,140615,Lima,Huarochirí,San Antonio,NO GANA,GANA,NO GANA,35.66,54.53,18.53,1,False
+150717,140616,Lima,Huarochirí,San Bartolomé,NO GANA,GANA,NO GANA,31.31,47.26,17.01,1,False
+150718,140617,Lima,Huarochirí,San Damián,GANA,GANA,GANA,68.66,80.18,54.26,3,True
+150719,140632,Lima,Huarochirí,San Juan de Iris,NO GANA,GANA,GANA,28.7,52.01,20.74,2,False
+150720,140619,Lima,Huarochirí,San Juan de Tantaranche,GANA,GANA,GANA,42.49,60.62,36.14,3,True
+150721,140620,Lima,Huarochirí,San Lorenzo de Quinti,NO GANA,GANA,NO GANA,27.79,53.36,20.0,1,False
+150722,140621,Lima,Huarochirí,San Mateo,GANA,GANA,NO GANA,45.63,64.17,21.53,2,False
+150723,140622,Lima,Huarochirí,San Mateo de Otao,GANA,GANA,GANA,62.38,70.57,40.54,3,True
+150724,140605,Lima,Huarochirí,San Pedro de Casta,NO GANA,GANA,NO GANA,26.71,42.84,16.25,1,False
+150725,140623,Lima,Huarochirí,San Pedro de Huancayre,GANA,GANA,NO GANA,38.06,51.61,19.47,2,False
+150726,140618,Lima,Huarochirí,Sangallaya,GANA,GANA,GANA,54.91,69.38,41.25,3,True
+150727,140624,Lima,Huarochirí,Santa Cruz de Cocachacra,GANA,GANA,GANA,38.22,56.82,21.21,3,True
+150728,140625,Lima,Huarochirí,Santa Eulalia,GANA,GANA,NO GANA,29.16,48.31,16.27,2,False
+150729,140626,Lima,Huarochirí,Santiago de Anchucaya,GANA,GANA,GANA,56.97,67.81,34.3,3,True
+150730,140627,Lima,Huarochirí,Santiago de Tuna,GANA,GANA,GANA,56.36,75.61,40.32,3,True
+150731,140628,Lima,Huarochirí,Santo Domingo de Los Olleros,GANA,GANA,GANA,49.42,61.65,25.08,3,True
+150732,140629,Lima,Huarochirí,Surco,GANA,GANA,GANA,36.41,49.55,18.71,3,True
+150801,140501,Lima,Huaura,Huacho,NO GANA,GANA,GANA,26.31,43.36,15.77,2,False
+150802,140502,Lima,Huaura,Ámbar,GANA,GANA,GANA,61.07,78.39,52.16,3,True
+150803,140504,Lima,Huaura,Caleta de Carquín,GANA,GANA,GANA,53.35,69.07,29.02,3,True
+150804,140505,Lima,Huaura,Checras,GANA,GANA,GANA,57.18,75.93,50.51,3,True
+150805,140506,Lima,Huaura,Hualmay,GANA,GANA,GANA,33.65,50.55,18.91,3,True
+150806,140507,Lima,Huaura,Huaura,NO GANA,GANA,NO GANA,30.31,52.44,17.98,1,False
+150807,140508,Lima,Huaura,Leoncio Prado,GANA,GANA,GANA,69.95,83.27,61.04,3,True
+150808,140509,Lima,Huaura,Paccho,GANA,GANA,GANA,55.4,69.85,46.28,3,True
+150809,140511,Lima,Huaura,Santa Leonor,GANA,GANA,GANA,67.52,78.3,52.22,3,True
+150810,140512,Lima,Huaura,Santa María,GANA,GANA,GANA,37.23,53.79,22.33,3,True
+150811,140513,Lima,Huaura,Sayán,NO GANA,GANA,NO GANA,30.18,49.13,16.59,1,False
+150812,140516,Lima,Huaura,Végueta,GANA,GANA,GANA,44.4,62.29,23.62,3,True
+150901,141001,Lima,Oyón,Oyón,GANA,GANA,NO GANA,38.83,49.91,13.85,2,False
+150902,141004,Lima,Oyón,Andajes,GANA,GANA,GANA,72.08,82.09,27.54,3,True
+150903,141003,Lima,Oyón,Caujul,GANA,GANA,GANA,71.73,79.56,49.02,3,True
+150904,141006,Lima,Oyón,Cochamarca,GANA,GANA,GANA,57.63,69.42,39.88,3,True
+150905,141002,Lima,Oyón,Naván,GANA,GANA,GANA,49.49,62.58,27.4,3,True
+150906,141005,Lima,Oyón,Pachangara,GANA,GANA,GANA,55.44,69.65,37.53,3,True
+151001,140701,Lima,Yauyos,Yauyos,NO GANA,GANA,NO GANA,25.44,40.66,10.79,1,False
+151002,140702,Lima,Yauyos,Alis,NO GANA,GANA,NO GANA,21.38,30.61,9.39,1,False
+151003,140703,Lima,Yauyos,Allauca,NO GANA,GANA,NO GANA,21.76,48.93,16.04,1,False
+151004,140704,Lima,Yauyos,Ayavirí,GANA,GANA,GANA,62.41,63.48,35.98,3,True
+151005,140705,Lima,Yauyos,Azángaro,NO GANA,GANA,NO GANA,32.56,57.89,19.11,1,False
+151006,140706,Lima,Yauyos,Cacra,NO GANA,GANA,NO GANA,31.45,52.0,14.22,1,False
+151007,140707,Lima,Yauyos,Carania,GANA,GANA,NO GANA,32.48,53.68,10.99,2,False
+151008,140733,Lima,Yauyos,Catahuasi,NO GANA,GANA,NO GANA,35.89,55.92,15.51,1,False
+151009,140710,Lima,Yauyos,Chocos,NO GANA,GANA,NO GANA,26.29,52.69,17.79,1,False
+151010,140708,Lima,Yauyos,Cochas,GANA,GANA,GANA,44.3,61.45,45.83,3,True
+151011,140709,Lima,Yauyos,Colonia,NO GANA,GANA,NO GANA,33.86,52.55,19.09,1,False
+151012,140730,Lima,Yauyos,Hongos,GANA,GANA,NO GANA,56.16,69.27,26.98,2,False
+151013,140711,Lima,Yauyos,Huampara,GANA,GANA,GANA,34.93,54.07,38.46,3,True
+151014,140712,Lima,Yauyos,Huancaya,GANA,GANA,GANA,45.21,60.73,25.81,3,True
+151015,140713,Lima,Yauyos,Huangáscar,NO GANA,GANA,NO GANA,26.18,48.12,19.2,1,False
+151016,140714,Lima,Yauyos,Huantán,GANA,GANA,NO GANA,47.22,55.16,24.77,2,False
+151017,140715,Lima,Yauyos,Huañec,GANA,GANA,GANA,38.89,58.16,26.98,3,True
+151018,140716,Lima,Yauyos,Laraos,GANA,GANA,NO GANA,37.15,49.83,11.9,2,False
+151019,140717,Lima,Yauyos,Lincha,NO GANA,GANA,NO GANA,34.54,54.03,19.67,1,False
+151020,140731,Lima,Yauyos,Madean,GANA,GANA,NO GANA,46.59,68.42,19.94,2,False
+151021,140718,Lima,Yauyos,Miraflores,NO GANA,GANA,NO GANA,17.88,46.46,13.21,1,False
+151022,140719,Lima,Yauyos,Omas,GANA,GANA,GANA,33.47,50.42,25.57,3,True
+151023,140732,Lima,Yauyos,Putinza,NO GANA,GANA,NO GANA,27.95,43.61,19.65,1,False
+151024,140720,Lima,Yauyos,Quinches,GANA,GANA,GANA,46.17,64.81,32.61,3,True
+151025,140721,Lima,Yauyos,Quinocay,GANA,GANA,GANA,44.47,68.09,33.45,3,True
+151026,140722,Lima,Yauyos,San Joaquín,GANA,GANA,GANA,53.25,58.95,34.78,3,True
+151027,140723,Lima,Yauyos,San Pedro de Pilas,GANA,GANA,GANA,48.62,51.92,31.65,3,True
+151028,140724,Lima,Yauyos,Tanta,GANA,GANA,GANA,56.83,75.76,32.97,3,True
+151029,140725,Lima,Yauyos,Tauripampa,NO GANA,GANA,NO GANA,24.07,43.26,13.99,1,False
+151030,140727,Lima,Yauyos,Tomás,NO GANA,GANA,NO GANA,31.33,54.23,21.52,1,False
+151031,140726,Lima,Yauyos,Tupe,NO GANA,NO GANA,NO GANA,13.64,28.15,7.95,0,False
+151032,140728,Lima,Yauyos,Viñac,NO GANA,GANA,NO GANA,39.82,60.84,21.95,1,False
+151033,140729,Lima,Yauyos,Vitis,NO GANA,NO GANA,NO GANA,12.18,27.39,7.96,0,False
+160101,150101,Loreto,Maynas,Iquitos,NO GANA,GANA,NO GANA,16.87,33.35,13.68,1,False
+160102,150102,Loreto,Maynas,Alto Nanay,GANA,GANA,GANA,37.53,63.49,25.68,3,True
+160103,150103,Loreto,Maynas,Fernando Lores,NO GANA,GANA,NO GANA,22.33,37.31,12.99,1,False
+160104,150110,Loreto,Maynas,Indiana,NO GANA,GANA,NO GANA,24.35,42.85,18.41,1,False
+160105,150104,Loreto,Maynas,Las Amazonas,NO GANA,GANA,NO GANA,16.11,40.18,16.82,1,False
+160106,150105,Loreto,Maynas,Mazán,NO GANA,GANA,NO GANA,7.94,27.16,9.68,1,False
+160107,150106,Loreto,Maynas,Napo,NO GANA,GANA,NO GANA,14.84,47.21,8.75,1,False
+160108,150111,Loreto,Maynas,Punchana,NO GANA,GANA,GANA,20.75,41.07,20.15,2,False
+160109,150107,Loreto,Maynas,Putumayo,GANA,,,26.92,,,1,False
+160110,150108,Loreto,Maynas,Torres Causana,NO GANA,GANA,NO GANA,13.62,55.64,9.65,1,False
+160112,150112,Loreto,Maynas,Belén,NO GANA,GANA,GANA,24.75,45.95,22.58,2,False
+160113,150113,Loreto,Maynas,San Juan Bautista,NO GANA,GANA,GANA,23.07,42.01,18.04,2,False
+160114,150114,Loreto,Maynas,Teniente Manuel Clavero,GANA,,,81.16,,,1,False
+160201,150201,Loreto,Alto Amazonas,Yurimaguas,NO GANA,GANA,NO GANA,12.8,32.62,10.26,1,False
+160202,150202,Loreto,Alto Amazonas,Balsapuerto,NO GANA,NO GANA,NO GANA,3.15,14.6,2.87,0,False
+160205,150205,Loreto,Alto Amazonas,Jeberos,NO GANA,NO GANA,NO GANA,1.48,24.61,3.0,0,False
+160206,150206,Loreto,Alto Amazonas,Lagunas,NO GANA,NO GANA,NO GANA,3.4,22.69,3.87,0,False
+160210,150210,Loreto,Alto Amazonas,Santa Cruz,NO GANA,NO GANA,NO GANA,3.87,24.89,5.93,0,False
+160211,150211,Loreto,Alto Amazonas,Teniente César López Rojas,NO GANA,NO GANA,NO GANA,7.14,27.81,6.69,0,False
+160301,150301,Loreto,Loreto,Nauta,NO GANA,GANA,NO GANA,18.71,38.75,13.63,1,False
+160302,150302,Loreto,Loreto,Parinari,NO GANA,GANA,NO GANA,31.26,55.29,21.08,1,False
+160303,150303,Loreto,Loreto,Tigre,GANA,GANA,GANA,39.85,77.35,32.16,3,True
+160304,150305,Loreto,Loreto,Trompeteros,NO GANA,GANA,GANA,10.39,47.19,18.73,2,False
+160305,150304,Loreto,Loreto,Urarinas,NO GANA,GANA,NO GANA,19.82,59.87,20.35,1,False
+160401,150601,Loreto,Mariscal Ramón Castilla,Ramón Castilla,GANA,GANA,GANA,45.35,66.86,26.91,3,True
+160402,150602,Loreto,Mariscal Ramón Castilla,Pebas,GANA,GANA,GANA,56.0,69.99,26.52,3,True
+160403,150603,Loreto,Mariscal Ramón Castilla,Yavarí,GANA,GANA,GANA,58.57,82.25,51.78,3,True
+160404,150604,Loreto,Mariscal Ramón Castilla,San Pablo,GANA,GANA,GANA,42.03,61.3,30.23,3,True
+160501,150401,Loreto,Requena,Requena,GANA,GANA,NO GANA,36.39,50.31,15.57,2,False
+160502,150402,Loreto,Requena,Alto Tapiche,GANA,GANA,GANA,51.13,66.18,37.99,3,True
+160503,150403,Loreto,Requena,Capelo,NO GANA,GANA,NO GANA,29.11,74.95,28.25,1,False
+160504,150404,Loreto,Requena,Emilio San Martín,NO GANA,GANA,NO GANA,21.44,60.14,20.01,1,False
+160505,150405,Loreto,Requena,Maquía,NO GANA,GANA,NO GANA,23.65,50.98,19.82,1,False
+160506,150406,Loreto,Requena,Puinahua,GANA,GANA,GANA,45.88,73.5,39.23,3,True
+160507,150407,Loreto,Requena,Saquena,NO GANA,GANA,NO GANA,16.44,42.87,9.41,1,False
+160508,150408,Loreto,Requena,Soplín,GANA,GANA,GANA,40.72,69.41,32.39,3,True
+160509,150409,Loreto,Requena,Tapiche,NO GANA,GANA,NO GANA,22.19,70.86,14.0,1,False
+160510,150410,Loreto,Requena,Jenaro Herrera,GANA,GANA,GANA,37.54,65.74,45.88,3,True
+160511,150411,Loreto,Requena,Yaquerana,GANA,GANA,GANA,62.44,80.47,33.33,3,True
+160601,150501,Loreto,Ucayali,Contamana,NO GANA,GANA,NO GANA,19.83,42.41,15.91,1,False
+160602,150506,Loreto,Ucayali,Inahuaya,NO GANA,GANA,NO GANA,30.61,61.53,26.43,1,False
+160603,150503,Loreto,Ucayali,Padre Márquez,NO GANA,GANA,NO GANA,22.4,39.46,13.96,1,False
+160604,150504,Loreto,Ucayali,Pampa Hermosa,NO GANA,GANA,NO GANA,25.61,51.88,15.29,1,False
+160605,150505,Loreto,Ucayali,Sarayacu,NO GANA,GANA,NO GANA,25.2,50.82,20.76,1,False
+160606,150502,Loreto,Ucayali,Vargas Guerra,NO GANA,GANA,NO GANA,12.57,35.0,11.58,1,False
+160701,150701,Loreto,Datem del Marañón,Barranca,NO GANA,GANA,NO GANA,17.96,37.3,11.07,1,False
+160702,150703,Loreto,Datem del Marañón,Cahuapanas,NO GANA,NO GANA,NO GANA,2.22,18.78,3.87,0,False
+160703,150704,Loreto,Datem del Marañón,Manseriche,GANA,GANA,GANA,42.5,49.54,29.16,3,True
+160704,150705,Loreto,Datem del Marañón,Morona,NO GANA,GANA,NO GANA,14.97,52.54,15.74,1,False
+160705,150706,Loreto,Datem del Marañón,Pastaza,NO GANA,GANA,NO GANA,21.49,55.4,8.78,1,False
+160706,150702,Loreto,Datem del Marañón,Andoas,NO GANA,GANA,NO GANA,20.59,48.42,13.16,1,False
+160801,150901,Loreto,Putumayo,Putumayo,,GANA,NO GANA,,64.64,10.27,1,False
+160802,150902,Loreto,Putumayo,Rosa Panduro,,GANA,NO GANA,,86.75,29.25,1,False
+160803,150903,Loreto,Putumayo,Teniente Manuel Clavero,,GANA,GANA,,71.97,36.28,2,False
+160804,150904,Loreto,Putumayo,Yaguas,,GANA,NO GANA,,74.76,8.55,1,False
+170101,160101,Madre de Dios,Tambopata,Tambopata,NO GANA,GANA,NO GANA,14.8,41.94,11.15,1,False
+170102,160102,Madre de Dios,Tambopata,Inambari,NO GANA,GANA,NO GANA,21.2,51.9,8.59,1,False
+170103,160103,Madre de Dios,Tambopata,Las Piedras,NO GANA,GANA,NO GANA,13.69,41.14,12.26,1,False
+170104,160104,Madre de Dios,Tambopata,Laberinto,NO GANA,GANA,NO GANA,11.8,47.03,9.11,1,False
+170201,160201,Madre de Dios,Manu,Manu,NO GANA,NO GANA,NO GANA,14.19,25.74,5.42,0,False
+170202,160202,Madre de Dios,Manu,Fitzcarrald,NO GANA,GANA,NO GANA,10.16,47.37,20.57,1,False
+170203,160203,Madre de Dios,Manu,Madre de Dios,NO GANA,GANA,NO GANA,19.1,63.87,11.78,1,False
+170204,160204,Madre de Dios,Manu,Huepetuhe,NO GANA,GANA,NO GANA,24.65,64.65,10.92,1,False
+170301,160301,Madre de Dios,Tahuamanu,Iñapari,NO GANA,GANA,GANA,19.07,53.66,23.15,2,False
+170302,160302,Madre de Dios,Tahuamanu,Iberia,NO GANA,GANA,NO GANA,15.86,36.36,13.9,1,False
+170303,160303,Madre de Dios,Tahuamanu,Tahuamanu,NO GANA,GANA,NO GANA,24.4,56.07,20.02,1,False
+180101,170101,Moquegua,Mariscal Nieto,Moquegua,NO GANA,NO GANA,NO GANA,13.67,22.91,3.89,0,False
+180102,170102,Moquegua,Mariscal Nieto,Carumas,NO GANA,NO GANA,NO GANA,11.88,25.12,1.5,0,False
+180103,170103,Moquegua,Mariscal Nieto,Cuchumbaya,NO GANA,NO GANA,NO GANA,8.26,16.97,1.57,0,False
+180104,170106,Moquegua,Mariscal Nieto,Samegua,NO GANA,NO GANA,NO GANA,14.37,25.44,4.34,0,False
+180105,170104,Moquegua,Mariscal Nieto,San Cristóbal,NO GANA,NO GANA,NO GANA,7.77,15.56,2.75,0,False
+180106,170105,Moquegua,Mariscal Nieto,Torata,NO GANA,NO GANA,NO GANA,14.43,25.86,3.38,0,False
+180201,170201,Moquegua,General Sánchez Cerro,Omate,NO GANA,GANA,NO GANA,27.48,48.32,11.68,1,False
+180202,170203,Moquegua,General Sánchez Cerro,Chojata,NO GANA,NO GANA,NO GANA,2.64,16.92,2.72,0,False
+180203,170202,Moquegua,General Sánchez Cerro,Coalaque,NO GANA,NO GANA,NO GANA,16.36,31.92,8.96,0,False
+180204,170204,Moquegua,General Sánchez Cerro,Ichuña,NO GANA,NO GANA,NO GANA,4.12,14.72,1.45,0,False
+180205,170205,Moquegua,General Sánchez Cerro,La Capilla,NO GANA,GANA,NO GANA,16.1,41.19,13.35,1,False
+180206,170206,Moquegua,General Sánchez Cerro,Lloque,NO GANA,NO GANA,NO GANA,1.9,15.21,1.52,0,False
+180207,170207,Moquegua,General Sánchez Cerro,Matalaque,NO GANA,NO GANA,NO GANA,9.83,21.99,4.38,0,False
+180208,170208,Moquegua,General Sánchez Cerro,Puquina,NO GANA,NO GANA,NO GANA,11.66,29.99,6.49,0,False
+180209,170209,Moquegua,General Sánchez Cerro,Quinistaquillas,NO GANA,NO GANA,NO GANA,8.12,18.18,1.91,0,False
+180210,170210,Moquegua,General Sánchez Cerro,Ubinas,NO GANA,NO GANA,NO GANA,12.71,26.48,3.51,0,False
+180211,170211,Moquegua,General Sánchez Cerro,Yunga,NO GANA,NO GANA,NO GANA,8.84,18.73,2.82,0,False
+180301,170301,Moquegua,Ilo,Ilo,NO GANA,NO GANA,NO GANA,11.38,26.06,5.83,0,False
+180302,170302,Moquegua,Ilo,El Algarrobal,NO GANA,NO GANA,NO GANA,12.43,21.65,4.02,0,False
+180303,170303,Moquegua,Ilo,Pacocha,NO GANA,NO GANA,NO GANA,5.15,13.26,3.19,0,False
+190101,180101,Pasco,Pasco,Chaupimarca,NO GANA,NO GANA,NO GANA,19.03,30.73,6.53,0,False
+190102,180103,Pasco,Pasco,Huachón,GANA,GANA,NO GANA,57.65,73.9,30.89,2,False
+190103,180104,Pasco,Pasco,Huariaca,NO GANA,GANA,NO GANA,23.4,37.45,6.92,1,False
+190104,180105,Pasco,Pasco,Huayllay,NO GANA,GANA,NO GANA,27.46,33.1,7.79,1,False
+190105,180106,Pasco,Pasco,Ninacaca,GANA,GANA,NO GANA,37.68,50.84,9.07,2,False
+190106,180107,Pasco,Pasco,Pallanchacra,NO GANA,GANA,NO GANA,22.4,32.44,7.8,1,False
+190107,180108,Pasco,Pasco,Paucartambo,GANA,GANA,NO GANA,41.98,44.68,9.75,2,False
+190108,180109,Pasco,Pasco,San Francisco de Asís de Yarusyacán,NO GANA,GANA,NO GANA,24.14,33.8,7.08,1,False
+190109,180110,Pasco,Pasco,Simón Bolívar,NO GANA,GANA,NO GANA,21.03,32.59,7.0,1,False
+190110,180111,Pasco,Pasco,Ticlacayán,NO GANA,GANA,NO GANA,32.19,46.23,8.43,1,False
+190111,180112,Pasco,Pasco,Tinyahuarco,GANA,GANA,NO GANA,24.96,36.19,6.98,2,False
+190112,180113,Pasco,Pasco,Vicco,GANA,GANA,NO GANA,42.1,56.67,13.67,2,False
+190113,180114,Pasco,Pasco,Yanacancha,NO GANA,NO GANA,NO GANA,15.28,24.74,5.52,0,False
+190201,180201,Pasco,Daniel Alcides Carrión,Yanahuanca,NO GANA,NO GANA,NO GANA,21.55,24.24,4.88,0,False
+190202,180202,Pasco,Daniel Alcides Carrión,Chacayán,NO GANA,NO GANA,NO GANA,16.83,27.01,3.91,0,False
+190203,180203,Pasco,Daniel Alcides Carrión,Goyllarisquizga,NO GANA,NO GANA,NO GANA,16.21,26.75,5.56,0,False
+190204,180204,Pasco,Daniel Alcides Carrión,Páucar,NO GANA,NO GANA,NO GANA,23.29,31.98,5.26,0,False
+190205,180205,Pasco,Daniel Alcides Carrión,San Pedro de Pillao,NO GANA,NO GANA,NO GANA,12.73,17.4,4.26,0,False
+190206,180206,Pasco,Daniel Alcides Carrión,Santa Ana de Tusi,NO GANA,NO GANA,NO GANA,19.56,25.76,3.96,0,False
+190207,180207,Pasco,Daniel Alcides Carrión,Tápuc,NO GANA,NO GANA,NO GANA,15.66,19.06,4.18,0,False
+190208,180208,Pasco,Daniel Alcides Carrión,Vilcabamba,NO GANA,NO GANA,NO GANA,23.77,31.13,7.21,0,False
+190301,180301,Pasco,Oxapampa,Oxapampa,GANA,GANA,GANA,51.07,63.87,23.48,3,True
+190302,180302,Pasco,Oxapampa,Chontabamba,GANA,GANA,GANA,55.23,66.73,26.71,3,True
+190303,180303,Pasco,Oxapampa,Huancabamba,GANA,GANA,GANA,71.11,84.41,48.77,3,True
+190304,180307,Pasco,Oxapampa,Palcazú,GANA,GANA,GANA,52.1,69.25,28.49,3,True
+190305,180306,Pasco,Oxapampa,Pozuzo,GANA,GANA,GANA,64.91,75.31,27.61,3,True
+190306,180304,Pasco,Oxapampa,Puerto Bermúdez,NO GANA,GANA,NO GANA,39.05,63.68,17.68,1,False
+190307,180305,Pasco,Oxapampa,Villa Rica,GANA,GANA,GANA,50.75,67.83,23.37,3,True
+190308,180308,Pasco,Oxapampa,Constitución,NO GANA,GANA,NO GANA,36.59,50.04,15.78,1,False
+200101,190101,Piura,Piura,Piura,NO GANA,GANA,NO GANA,23.92,43.31,15.52,1,False
+200104,190103,Piura,Piura,Castilla,GANA,GANA,GANA,26.57,51.76,21.23,3,True
+200105,190104,Piura,Piura,Catacaos,GANA,GANA,GANA,39.57,60.84,31.73,3,True
+200107,190113,Piura,Piura,Cura Mori,GANA,GANA,GANA,44.0,58.22,30.41,3,True
+200108,190114,Piura,Piura,El Tallán,NO GANA,GANA,GANA,36.04,53.4,28.56,2,False
+200109,190105,Piura,Piura,La Arena,NO GANA,GANA,GANA,34.71,59.01,31.17,2,False
+200110,190106,Piura,Piura,La Unión,GANA,GANA,GANA,42.61,61.8,30.18,3,True
+200111,190107,Piura,Piura,Las Lomas,NO GANA,GANA,GANA,32.2,54.56,28.18,2,False
+200114,190109,Piura,Piura,Tambo Grande,GANA,GANA,GANA,37.91,67.74,36.92,3,True
+200115,190115,Piura,Piura,Veintiséis de Octubre,,GANA,GANA,,57.15,22.72,2,False
+200201,190201,Piura,Ayabaca,Ayabaca,NO GANA,NO GANA,NO GANA,9.85,24.26,4.76,0,False
+200202,190202,Piura,Ayabaca,Frías,NO GANA,GANA,NO GANA,19.81,36.99,10.81,1,False
+200203,190209,Piura,Ayabaca,Jililí,NO GANA,NO GANA,NO GANA,19.78,43.54,19.61,0,False
+200204,190203,Piura,Ayabaca,Lagunas,NO GANA,NO GANA,NO GANA,18.32,27.31,4.49,0,False
+200205,190204,Piura,Ayabaca,Montero,NO GANA,NO GANA,NO GANA,20.56,38.87,12.06,0,False
+200206,190205,Piura,Ayabaca,Pacaipampa,NO GANA,NO GANA,NO GANA,10.86,18.89,3.81,0,False
+200207,190210,Piura,Ayabaca,Paimás,NO GANA,GANA,NO GANA,27.24,56.45,18.19,1,False
+200208,190206,Piura,Ayabaca,Sapillica,NO GANA,NO GANA,NO GANA,9.33,22.59,5.65,0,False
+200209,190207,Piura,Ayabaca,Sícchez,NO GANA,NO GANA,NO GANA,17.24,40.86,16.86,0,False
+200210,190208,Piura,Ayabaca,Suyo,GANA,GANA,GANA,48.67,75.63,38.51,3,True
+200301,190301,Piura,Huancabamba,Huancabamba,NO GANA,GANA,NO GANA,34.49,42.97,15.72,1,False
+200302,190302,Piura,Huancabamba,Canchaque,NO GANA,GANA,NO GANA,23.34,47.74,14.9,1,False
+200303,190306,Piura,Huancabamba,El Carmen de La Frontera,NO GANA,NO GANA,NO GANA,28.14,34.17,10.0,0,False
+200304,190303,Piura,Huancabamba,Huarmaca,NO GANA,GANA,NO GANA,39.22,53.34,17.22,1,False
+200305,190308,Piura,Huancabamba,Lalaquiz,NO GANA,NO GANA,NO GANA,11.79,27.94,5.13,0,False
+200306,190307,Piura,Huancabamba,San Miguel de El Faique,NO GANA,GANA,NO GANA,13.46,28.48,8.07,1,False
+200307,190304,Piura,Huancabamba,Sóndor,NO GANA,NO GANA,NO GANA,24.19,30.55,10.92,0,False
+200308,190305,Piura,Huancabamba,Sondorillo,NO GANA,NO GANA,NO GANA,38.53,43.54,13.67,0,False
+200401,190401,Piura,Morropón,Chulucanas,GANA,GANA,GANA,41.81,65.11,34.25,3,True
+200402,190402,Piura,Morropón,Buenos Aires,GANA,GANA,GANA,47.41,68.93,36.3,3,True
+200403,190403,Piura,Morropón,Chalaco,NO GANA,GANA,NO GANA,28.83,45.69,12.04,1,False
+200404,190408,Piura,Morropón,La Matanza,NO GANA,GANA,GANA,28.92,58.74,21.33,2,False
+200405,190404,Piura,Morropón,Morropón,NO GANA,GANA,GANA,28.54,47.78,20.55,2,False
+200406,190405,Piura,Morropón,Salitral,GANA,GANA,GANA,49.58,68.96,38.12,3,True
+200407,190410,Piura,Morropón,San Juan de Bigote,NO GANA,GANA,NO GANA,31.35,47.19,18.85,1,False
+200408,190406,Piura,Morropón,Santa Catalina de Mossa,NO GANA,NO GANA,NO GANA,33.98,39.7,10.91,0,False
+200409,190407,Piura,Morropón,Santo Domingo,NO GANA,GANA,NO GANA,27.42,42.63,14.78,1,False
+200410,190409,Piura,Morropón,Yamango,NO GANA,GANA,NO GANA,18.04,34.66,10.07,1,False
+200501,190501,Piura,Paita,Paita,GANA,GANA,GANA,37.33,62.39,23.92,3,True
+200502,190502,Piura,Paita,Amotape,NO GANA,GANA,NO GANA,18.44,44.58,14.89,1,False
+200503,190503,Piura,Paita,Arenal,NO GANA,GANA,NO GANA,10.99,34.06,11.41,1,False
+200504,190505,Piura,Paita,Colán,NO GANA,GANA,NO GANA,14.31,34.54,10.5,1,False
+200505,190504,Piura,Paita,La Huaca,NO GANA,GANA,GANA,28.1,54.91,19.54,2,False
+200506,190506,Piura,Paita,Tamarindo,NO GANA,GANA,NO GANA,15.71,40.54,13.5,1,False
+200507,190507,Piura,Paita,Vichayal,NO GANA,GANA,GANA,29.75,46.04,21.17,2,False
+200601,190601,Piura,Sullana,Sullana,GANA,GANA,GANA,38.84,64.45,30.56,3,True
+200602,190602,Piura,Sullana,Bellavista,GANA,GANA,GANA,44.62,71.89,40.68,3,True
+200603,190608,Piura,Sullana,Ignacio Escudero,NO GANA,GANA,GANA,26.73,53.48,26.68,2,False
+200604,190603,Piura,Sullana,Lancones,GANA,GANA,GANA,68.32,87.01,52.15,3,True
+200605,190604,Piura,Sullana,Marcavelica,GANA,GANA,GANA,41.9,71.18,34.7,3,True
+200606,190605,Piura,Sullana,Miguel Checa,GANA,GANA,GANA,35.93,65.13,30.54,3,True
+200607,190606,Piura,Sullana,Querecotillo,GANA,GANA,GANA,44.88,73.84,38.1,3,True
+200608,190607,Piura,Sullana,Salitral,NO GANA,GANA,NO GANA,26.37,51.72,17.28,1,False
+200701,190701,Piura,Talara,Pariñas,NO GANA,GANA,NO GANA,16.18,34.01,11.84,1,False
+200702,190702,Piura,Talara,El Alto,GANA,GANA,GANA,41.22,57.03,23.32,3,True
+200703,190703,Piura,Talara,La Brea,NO GANA,GANA,NO GANA,14.91,33.21,12.29,1,False
+200704,190704,Piura,Talara,Lobitos,GANA,GANA,GANA,57.37,70.65,35.41,3,True
+200705,190706,Piura,Talara,Los Órganos,NO GANA,GANA,GANA,25.48,53.78,28.86,2,False
+200706,190705,Piura,Talara,Máncora,GANA,GANA,GANA,66.07,77.97,57.51,3,True
+200801,190801,Piura,Sechura,Sechura,GANA,GANA,GANA,49.01,65.6,26.69,3,True
+200802,190804,Piura,Sechura,Bellavista de La Unión,GANA,GANA,GANA,49.43,63.9,36.9,3,True
+200803,190803,Piura,Sechura,Bernal,GANA,GANA,GANA,34.63,51.94,27.21,3,True
+200804,190805,Piura,Sechura,Cristo Nos Valga,GANA,GANA,GANA,42.62,56.86,29.89,3,True
+200805,190802,Piura,Sechura,Vice,GANA,GANA,GANA,60.29,76.53,44.74,3,True
+200806,190806,Piura,Sechura,Rinconada Llicuar,GANA,GANA,GANA,29.15,46.23,23.08,3,True
+210101,200101,Puno,Puno,Puno,NO GANA,NO GANA,NO GANA,15.53,25.03,2.74,0,False
+210102,200102,Puno,Puno,Acora,NO GANA,NO GANA,NO GANA,7.81,10.83,1.71,0,False
+210103,200115,Puno,Puno,Amantaní,NO GANA,NO GANA,NO GANA,37.45,37.42,7.8,0,False
+210104,200103,Puno,Puno,Atuncolla,NO GANA,NO GANA,NO GANA,11.95,14.55,2.03,0,False
+210105,200104,Puno,Puno,Capachica,NO GANA,NO GANA,NO GANA,16.77,22.17,3.36,0,False
+210106,200106,Puno,Puno,Chucuito,NO GANA,NO GANA,NO GANA,15.88,22.07,3.77,0,False
+210107,200105,Puno,Puno,Coata,NO GANA,NO GANA,NO GANA,14.21,15.32,2.11,0,False
+210108,200107,Puno,Puno,Huata,NO GANA,NO GANA,NO GANA,16.99,21.62,3.49,0,False
+210109,200108,Puno,Puno,Mañazo,NO GANA,NO GANA,NO GANA,21.06,29.4,2.59,0,False
+210110,200109,Puno,Puno,Paucarcolla,NO GANA,NO GANA,NO GANA,13.6,24.52,2.76,0,False
+210111,200110,Puno,Puno,Pichacani,NO GANA,NO GANA,NO GANA,17.44,23.85,2.45,0,False
+210112,200114,Puno,Puno,Platería,NO GANA,NO GANA,NO GANA,8.6,11.9,1.66,0,False
+210113,200111,Puno,Puno,San Antonio,NO GANA,NO GANA,NO GANA,14.22,21.23,2.42,0,False
+210114,200112,Puno,Puno,Tiquillaca,NO GANA,NO GANA,NO GANA,21.29,32.96,3.62,0,False
+210115,200113,Puno,Puno,Vilque,NO GANA,NO GANA,NO GANA,19.52,28.34,3.86,0,False
+210201,200201,Puno,Azángaro,Azángaro,NO GANA,NO GANA,NO GANA,9.34,13.5,0.71,0,False
+210202,200202,Puno,Azángaro,Achaya,NO GANA,NO GANA,NO GANA,13.49,16.32,2.11,0,False
+210203,200203,Puno,Azángaro,Arapa,NO GANA,NO GANA,NO GANA,14.9,17.58,1.77,0,False
+210204,200204,Puno,Azángaro,Asillo,NO GANA,NO GANA,NO GANA,6.79,10.74,1.01,0,False
+210205,200205,Puno,Azángaro,Caminaca,NO GANA,NO GANA,NO GANA,16.64,18.48,2.86,0,False
+210206,200206,Puno,Azángaro,Chupa,NO GANA,NO GANA,NO GANA,5.82,8.82,1.07,0,False
+210207,200207,Puno,Azángaro,José Domingo Choquehuanca,NO GANA,NO GANA,NO GANA,20.25,22.92,2.02,0,False
+210208,200208,Puno,Azángaro,Muñani,NO GANA,NO GANA,NO GANA,14.93,24.98,1.38,0,False
+210209,200210,Puno,Azángaro,Potoni,NO GANA,NO GANA,NO GANA,17.43,25.78,0.96,0,False
+210210,200212,Puno,Azángaro,Samán,NO GANA,NO GANA,NO GANA,16.72,17.29,2.82,0,False
+210211,200213,Puno,Azángaro,San Antón,NO GANA,NO GANA,NO GANA,17.53,24.54,1.93,0,False
+210212,200214,Puno,Azángaro,San José,NO GANA,NO GANA,NO GANA,11.42,19.99,1.34,0,False
+210213,200215,Puno,Azángaro,San Juan de Salinas,NO GANA,NO GANA,NO GANA,10.11,14.94,0.82,0,False
+210214,200216,Puno,Azángaro,Santiago de Pupuja,NO GANA,NO GANA,NO GANA,12.71,14.12,1.95,0,False
+210215,200217,Puno,Azángaro,Tirapata,NO GANA,NO GANA,NO GANA,8.48,8.62,0.73,0,False
+210301,200301,Puno,Carabaya,Macusani,NO GANA,GANA,NO GANA,25.05,39.0,3.14,1,False
+210302,200302,Puno,Carabaya,Ajoyani,NO GANA,NO GANA,NO GANA,28.97,35.21,2.8,0,False
+210303,200303,Puno,Carabaya,Ayapata,NO GANA,NO GANA,NO GANA,9.38,31.41,3.38,0,False
+210304,200304,Puno,Carabaya,Coasa,NO GANA,NO GANA,NO GANA,14.15,30.02,1.72,0,False
+210305,200305,Puno,Carabaya,Corani,NO GANA,NO GANA,NO GANA,23.41,35.8,3.48,0,False
+210306,200306,Puno,Carabaya,Crucero,NO GANA,NO GANA,NO GANA,21.1,28.36,2.24,0,False
+210307,200307,Puno,Carabaya,Ituata,NO GANA,NO GANA,NO GANA,17.02,37.58,2.96,0,False
+210308,200308,Puno,Carabaya,Ollachea,NO GANA,GANA,NO GANA,28.94,46.57,7.79,1,False
+210309,200309,Puno,Carabaya,San Gabán,NO GANA,GANA,NO GANA,28.49,45.39,6.66,1,False
+210310,200310,Puno,Carabaya,Usicayos,NO GANA,NO GANA,NO GANA,9.07,19.94,1.87,0,False
+210401,200401,Puno,Chucuito,Juli,NO GANA,NO GANA,NO GANA,12.16,14.27,2.06,0,False
+210402,200402,Puno,Chucuito,Desaguadero,NO GANA,NO GANA,NO GANA,20.49,30.06,2.65,0,False
+210403,200403,Puno,Chucuito,Huacullani,NO GANA,NO GANA,NO GANA,12.42,13.07,1.68,0,False
+210404,200412,Puno,Chucuito,Kelluyo,NO GANA,NO GANA,NO GANA,4.77,8.64,0.63,0,False
+210405,200406,Puno,Chucuito,Pisacoma,NO GANA,NO GANA,NO GANA,9.14,12.91,1.43,0,False
+210406,200407,Puno,Chucuito,Pomata,NO GANA,NO GANA,NO GANA,13.02,16.53,2.09,0,False
+210407,200410,Puno,Chucuito,Zepita,NO GANA,NO GANA,NO GANA,7.57,12.96,1.35,0,False
+210501,201201,Puno,El Collao,Ilave,NO GANA,NO GANA,NO GANA,6.64,10.49,1.57,0,False
+210502,201204,Puno,El Collao,Capazo,NO GANA,NO GANA,NO GANA,30.64,27.15,3.12,0,False
+210503,201202,Puno,El Collao,Pilcuyo,NO GANA,NO GANA,NO GANA,6.03,9.62,1.2,0,False
+210504,201203,Puno,El Collao,Santa Rosa,NO GANA,NO GANA,NO GANA,21.06,21.99,2.3,0,False
+210505,201205,Puno,El Collao,Conduriri,NO GANA,NO GANA,NO GANA,15.07,13.04,1.96,0,False
+210601,200501,Puno,Huancané,Huancane,NO GANA,NO GANA,NO GANA,6.07,10.45,2.06,0,False
+210602,200502,Puno,Huancané,Cojata,NO GANA,NO GANA,NO GANA,27.4,27.28,3.12,0,False
+210603,200511,Puno,Huancané,Huatasani,NO GANA,NO GANA,NO GANA,10.51,17.61,2.03,0,False
+210604,200504,Puno,Huancané,Inchupalla,NO GANA,NO GANA,NO GANA,3.97,10.28,0.58,0,False
+210605,200506,Puno,Huancané,Pusi,NO GANA,NO GANA,NO GANA,10.21,11.34,1.43,0,False
+210606,200507,Puno,Huancané,Rosaspata,NO GANA,NO GANA,NO GANA,6.02,10.26,1.71,0,False
+210607,200508,Puno,Huancané,Taraco,NO GANA,NO GANA,NO GANA,10.2,11.53,1.93,0,False
+210608,200509,Puno,Huancané,Vilque Chico,NO GANA,NO GANA,NO GANA,4.97,9.11,1.82,0,False
+210701,200601,Puno,Lampa,Lampa,NO GANA,NO GANA,NO GANA,12.87,17.01,3.01,0,False
+210702,200602,Puno,Lampa,Cabanilla,NO GANA,NO GANA,NO GANA,16.43,17.76,2.41,0,False
+210703,200603,Puno,Lampa,Calapuja,NO GANA,NO GANA,NO GANA,25.43,26.94,5.25,0,False
+210704,200604,Puno,Lampa,Nicasio,NO GANA,NO GANA,NO GANA,17.7,22.43,3.11,0,False
+210705,200605,Puno,Lampa,Ocuviri,NO GANA,NO GANA,NO GANA,34.79,32.4,4.04,0,False
+210706,200606,Puno,Lampa,Palca,NO GANA,NO GANA,NO GANA,22.5,21.34,1.63,0,False
+210707,200607,Puno,Lampa,Paratía,NO GANA,NO GANA,NO GANA,17.17,19.58,2.25,0,False
+210708,200608,Puno,Lampa,Pucará,NO GANA,NO GANA,NO GANA,20.87,25.71,2.8,0,False
+210709,200609,Puno,Lampa,Santa Lucía,NO GANA,NO GANA,NO GANA,31.83,33.93,5.1,0,False
+210710,200610,Puno,Lampa,Vilavila,NO GANA,NO GANA,NO GANA,14.72,20.23,2.49,0,False
+210801,200701,Puno,Melgar,Ayaviri,NO GANA,NO GANA,NO GANA,11.67,15.8,1.83,0,False
+210802,200702,Puno,Melgar,Antauta,NO GANA,NO GANA,NO GANA,18.17,23.69,1.51,0,False
+210803,200703,Puno,Melgar,Cupi,NO GANA,NO GANA,NO GANA,17.13,23.75,1.57,0,False
+210804,200704,Puno,Melgar,Llalli,NO GANA,NO GANA,NO GANA,17.45,19.74,0.51,0,False
+210805,200705,Puno,Melgar,Macari,NO GANA,NO GANA,NO GANA,9.01,11.69,1.5,0,False
+210806,200706,Puno,Melgar,Nuñoa,NO GANA,NO GANA,NO GANA,15.61,23.04,1.86,0,False
+210807,200707,Puno,Melgar,Orurillo,NO GANA,NO GANA,NO GANA,7.35,12.65,0.96,0,False
+210808,200708,Puno,Melgar,Santa Rosa,NO GANA,NO GANA,NO GANA,11.19,16.44,1.68,0,False
+210809,200709,Puno,Melgar,Umachiri,NO GANA,NO GANA,NO GANA,14.85,22.37,2.12,0,False
+210901,201301,Puno,Moho,Moho,NO GANA,NO GANA,NO GANA,8.4,15.54,2.13,0,False
+210902,201302,Puno,Moho,Conima,NO GANA,NO GANA,NO GANA,10.31,13.2,2.19,0,False
+210903,201304,Puno,Moho,Huayrapata,NO GANA,NO GANA,NO GANA,7.97,16.9,1.96,0,False
+210904,201303,Puno,Moho,Tilali,NO GANA,NO GANA,NO GANA,8.78,16.12,1.96,0,False
+211001,201101,Puno,San Antonio de Putina,Putina,NO GANA,GANA,NO GANA,28.58,35.01,2.05,1,False
+211002,201104,Puno,San Antonio de Putina,Ananea,NO GANA,GANA,NO GANA,30.19,39.22,2.36,1,False
+211003,201102,Puno,San Antonio de Putina,Pedro Vilca Apaza,NO GANA,NO GANA,NO GANA,8.81,13.09,1.39,0,False
+211004,201103,Puno,San Antonio de Putina,Quilcapuncu,NO GANA,NO GANA,NO GANA,12.76,21.09,0.59,0,False
+211005,201105,Puno,San Antonio de Putina,Sina,NO GANA,NO GANA,NO GANA,15.02,29.97,2.23,0,False
+211101,200901,Puno,San Román,Juliaca,NO GANA,GANA,NO GANA,21.83,30.51,4.52,1,False
+211102,200902,Puno,San Román,Cabana,NO GANA,NO GANA,NO GANA,16.36,20.35,3.56,0,False
+211103,200903,Puno,San Román,Cabanillas,NO GANA,NO GANA,NO GANA,15.46,21.71,2.59,0,False
+211104,200904,Puno,San Román,Caracoto,NO GANA,NO GANA,NO GANA,20.58,25.26,3.39,0,False
+211105,200905,Puno,San Román,San Miguel,,,NO GANA,,,3.22,0,False
+211201,200801,Puno,Sandia,Sandia,NO GANA,GANA,NO GANA,18.49,39.64,3.26,1,False
+211202,200803,Puno,Sandia,Cuyocuyo,NO GANA,NO GANA,NO GANA,14.27,29.75,1.69,0,False
+211203,200804,Puno,Sandia,Limbani,NO GANA,GANA,NO GANA,33.64,52.56,5.25,1,False
+211204,200806,Puno,Sandia,Patambuco,NO GANA,NO GANA,NO GANA,23.23,34.15,2.54,0,False
+211205,200805,Puno,Sandia,Phara,NO GANA,GANA,NO GANA,34.16,56.59,9.5,1,False
+211206,200807,Puno,Sandia,Quiaca,NO GANA,GANA,NO GANA,10.49,33.6,2.82,1,False
+211207,200808,Puno,Sandia,San Juan del Oro,NO GANA,NO GANA,NO GANA,19.31,30.54,4.43,0,False
+211208,200810,Puno,Sandia,Yanahuaya,NO GANA,NO GANA,NO GANA,15.69,29.32,3.16,0,False
+211209,200811,Puno,Sandia,Alto Inambari,NO GANA,GANA,NO GANA,24.95,42.1,2.55,1,False
+211210,200812,Puno,Sandia,San Pedro de Putina Punco,NO GANA,NO GANA,NO GANA,9.47,19.9,2.5,0,False
+211301,201001,Puno,Yunguyo,Yunguyo,NO GANA,NO GANA,NO GANA,10.6,22.51,2.31,0,False
+211302,201003,Puno,Yunguyo,Anapia,NO GANA,NO GANA,NO GANA,12.94,26.09,1.86,0,False
+211303,201004,Puno,Yunguyo,Copani,NO GANA,NO GANA,NO GANA,8.75,14.36,1.16,0,False
+211304,201005,Puno,Yunguyo,Cuturapi,NO GANA,NO GANA,NO GANA,18.18,25.93,6.13,0,False
+211305,201006,Puno,Yunguyo,Ollaraya,NO GANA,NO GANA,NO GANA,9.69,27.2,4.55,0,False
+211306,201007,Puno,Yunguyo,Tinicachi,NO GANA,NO GANA,NO GANA,19.51,29.01,4.33,0,False
+211307,201002,Puno,Yunguyo,Unicachi,NO GANA,NO GANA,NO GANA,14.19,28.63,4.29,0,False
+220101,210101,San Martín,Moyobamba,Moyobamba,GANA,GANA,NO GANA,35.46,45.92,12.24,2,False
+220102,210102,San Martín,Moyobamba,Calzada,GANA,GANA,NO GANA,32.07,36.68,7.54,2,False
+220103,210103,San Martín,Moyobamba,Habana,GANA,GANA,NO GANA,37.13,42.78,10.52,2,False
+220104,210104,San Martín,Moyobamba,Jepelacio,GANA,GANA,NO GANA,45.24,52.07,14.72,2,False
+220105,210105,San Martín,Moyobamba,Soritor,GANA,GANA,NO GANA,47.86,56.45,14.63,2,False
+220106,210106,San Martín,Moyobamba,Yantalo,GANA,GANA,NO GANA,51.64,56.49,17.03,2,False
+220201,210701,San Martín,Bellavista,Bellavista,NO GANA,GANA,NO GANA,29.98,48.26,14.48,1,False
+220202,210704,San Martín,Bellavista,Alto Biavo,NO GANA,GANA,NO GANA,35.91,48.13,12.86,1,False
+220203,210706,San Martín,Bellavista,Bajo Biavo,NO GANA,GANA,NO GANA,31.77,48.95,12.66,1,False
+220204,210705,San Martín,Bellavista,Huallaga,NO GANA,GANA,GANA,25.59,58.0,25.94,2,False
+220205,210703,San Martín,Bellavista,San Pablo,NO GANA,GANA,NO GANA,27.18,47.71,14.58,1,False
+220206,210702,San Martín,Bellavista,San Rafael,NO GANA,GANA,NO GANA,38.12,51.27,15.45,1,False
+220301,211001,San Martín,El Dorado,San José de Sisa,GANA,GANA,GANA,36.86,54.58,17.72,3,True
+220302,211002,San Martín,El Dorado,Agua Blanca,NO GANA,GANA,GANA,34.9,60.28,25.99,2,False
+220303,211004,San Martín,El Dorado,San Martín,NO GANA,GANA,NO GANA,28.39,48.92,11.04,1,False
+220304,211005,San Martín,El Dorado,Santa Rosa,NO GANA,GANA,NO GANA,35.11,58.66,15.25,1,False
+220305,211003,San Martín,El Dorado,Shatoja,GANA,GANA,NO GANA,33.96,54.57,13.47,2,False
+220401,210201,San Martín,Huallaga,Saposoa,NO GANA,GANA,NO GANA,30.48,45.04,13.0,1,False
+220402,210205,San Martín,Huallaga,Alto Saposoa,GANA,GANA,NO GANA,41.61,60.54,14.77,2,False
+220403,210206,San Martín,Huallaga,El Eslabón,GANA,GANA,GANA,34.33,58.54,18.62,3,True
+220404,210202,San Martín,Huallaga,Piscoyacu,NO GANA,GANA,NO GANA,32.58,53.75,12.91,1,False
+220405,210203,San Martín,Huallaga,Sacanche,NO GANA,GANA,NO GANA,17.93,32.26,10.13,1,False
+220406,210204,San Martín,Huallaga,Tingo de Saposoa,NO GANA,GANA,NO GANA,15.94,40.4,8.4,1,False
+220501,210301,San Martín,Lamas,Lamas,NO GANA,GANA,NO GANA,26.46,44.27,15.3,1,False
+220502,210315,San Martín,Lamas,Alonso de Alvarado,GANA,GANA,NO GANA,46.26,58.82,17.49,2,False
+220503,210303,San Martín,Lamas,Barranquita,NO GANA,GANA,NO GANA,19.28,44.92,14.47,1,False
+220504,210304,San Martín,Lamas,Caynarachi,NO GANA,GANA,GANA,34.63,61.07,23.42,2,False
+220505,210305,San Martín,Lamas,Cuñumbuqui,GANA,GANA,GANA,43.5,63.95,23.8,3,True
+220506,210306,San Martín,Lamas,Pinto Recodo,NO GANA,GANA,GANA,36.31,49.82,18.38,2,False
+220507,210307,San Martín,Lamas,Rumisapa,GANA,GANA,GANA,34.8,54.48,17.09,3,True
+220508,210316,San Martín,Lamas,San Roque de Cumbaza,NO GANA,NO GANA,NO GANA,16.75,31.46,11.26,0,False
+220509,210311,San Martín,Lamas,Shanao,NO GANA,GANA,NO GANA,35.91,57.38,17.22,1,False
+220510,210313,San Martín,Lamas,Tabalosos,GANA,GANA,GANA,39.69,55.65,21.37,3,True
+220511,210314,San Martín,Lamas,Zapatero,GANA,GANA,GANA,38.31,58.51,20.5,3,True
+220601,210401,San Martín,Mariscal Cáceres,Juanjuí,NO GANA,GANA,NO GANA,32.05,47.72,18.09,1,False
+220602,210402,San Martín,Mariscal Cáceres,Campanilla,NO GANA,NO GANA,NO GANA,19.94,32.07,10.91,0,False
+220603,210403,San Martín,Mariscal Cáceres,Huicungo,NO GANA,GANA,NO GANA,25.84,44.07,14.17,1,False
+220604,210404,San Martín,Mariscal Cáceres,Pachiza,NO GANA,GANA,NO GANA,17.02,50.03,16.19,1,False
+220605,210405,San Martín,Mariscal Cáceres,Pajarillo,NO GANA,GANA,NO GANA,24.36,43.74,14.86,1,False
+220701,210901,San Martín,Picota,Picota,GANA,GANA,NO GANA,32.83,45.82,18.39,2,False
+220702,210902,San Martín,Picota,Buenos Aires,GANA,GANA,GANA,47.41,65.92,29.08,3,True
+220703,210903,San Martín,Picota,Caspisapa,EMPATE,GANA,GANA,31.79,39.3,22.95,2,False
+220704,210904,San Martín,Picota,Pilluana,GANA,GANA,NO GANA,39.69,47.58,18.22,2,False
+220705,210905,San Martín,Picota,Pucacaca,GANA,GANA,GANA,45.56,57.51,27.95,3,True
+220706,210906,San Martín,Picota,San Cristóbal,NO GANA,GANA,NO GANA,35.73,48.86,14.48,1,False
+220707,210907,San Martín,Picota,San Hilarión,NO GANA,GANA,GANA,42.45,56.66,26.51,2,False
+220708,210910,San Martín,Picota,Shamboyacu,NO GANA,GANA,NO GANA,36.04,59.86,19.06,1,False
+220709,210908,San Martín,Picota,Tingo de Ponasa,GANA,GANA,GANA,42.9,59.8,24.16,3,True
+220710,210909,San Martín,Picota,Tres Unidos,NO GANA,GANA,NO GANA,27.06,40.91,18.12,1,False
+220801,210501,San Martín,Rioja,Rioja,GANA,GANA,NO GANA,32.6,41.14,11.93,2,False
+220802,210509,San Martín,Rioja,Awajún,NO GANA,GANA,NO GANA,43.83,52.38,18.68,1,False
+220803,210506,San Martín,Rioja,Elías Soplín Vargas,GANA,GANA,NO GANA,57.18,58.58,13.22,2,False
+220804,210505,San Martín,Rioja,Nueva Cajamarca,GANA,GANA,NO GANA,49.7,59.57,17.4,2,False
+220805,210508,San Martín,Rioja,Pardo Miguel,GANA,GANA,NO GANA,49.97,57.23,18.0,2,False
+220806,210502,San Martín,Rioja,Posic,NO GANA,NO GANA,NO GANA,26.43,34.38,10.21,0,False
+220807,210507,San Martín,Rioja,San Fernando,GANA,GANA,NO GANA,45.96,52.46,11.63,2,False
+220808,210503,San Martín,Rioja,Yorongos,NO GANA,GANA,NO GANA,37.64,40.22,7.02,1,False
+220809,210504,San Martín,Rioja,Yuracyacu,GANA,GANA,NO GANA,39.94,46.69,10.15,2,False
+220901,210601,San Martín,San Martín,Tarapoto,GANA,GANA,NO GANA,30.8,42.99,12.84,2,False
+220902,210602,San Martín,San Martín,Alberto Leveau,NO GANA,GANA,GANA,31.95,47.11,22.01,2,False
+220903,210604,San Martín,San Martín,Cacatachi,NO GANA,GANA,NO GANA,27.52,41.67,15.04,1,False
+220904,210606,San Martín,San Martín,Chazuta,NO GANA,NO GANA,NO GANA,17.83,33.16,11.12,0,False
+220905,210607,San Martín,San Martín,Chipurana,NO GANA,GANA,NO GANA,13.54,33.43,7.93,1,False
+220906,210608,San Martín,San Martín,El Porvenir,NO GANA,GANA,NO GANA,24.34,42.97,13.91,1,False
+220907,210609,San Martín,San Martín,Huimbayoc,NO GANA,GANA,NO GANA,16.11,47.18,17.68,1,False
+220908,210610,San Martín,San Martín,Juan Guerra,NO GANA,GANA,NO GANA,21.35,38.51,11.81,1,False
+220909,210621,San Martín,San Martín,La Banda de Shilcayo,GANA,GANA,GANA,35.63,50.93,15.76,3,True
+220910,210611,San Martín,San Martín,Morales,GANA,GANA,NO GANA,32.17,45.53,13.73,2,False
+220911,210612,San Martín,San Martín,Papaplaya,NO GANA,GANA,NO GANA,16.73,34.88,8.78,1,False
+220912,210616,San Martín,San Martín,San Antonio,GANA,GANA,NO GANA,36.22,52.7,15.02,2,False
+220913,210619,San Martín,San Martín,Sauce,GANA,GANA,GANA,42.39,62.17,19.1,3,True
+220914,210620,San Martín,San Martín,Shapaja,NO GANA,GANA,NO GANA,28.81,45.78,14.59,1,False
+221001,210801,San Martín,Tocache,Tocache,NO GANA,GANA,NO GANA,31.91,45.55,15.27,1,False
+221002,210802,San Martín,Tocache,Nuevo Progreso,NO GANA,GANA,NO GANA,26.99,47.22,14.16,1,False
+221003,210803,San Martín,Tocache,Polvora,NO GANA,GANA,NO GANA,19.72,40.28,14.16,1,False
+221004,210804,San Martín,Tocache,Shunte,NO GANA,GANA,NO GANA,23.19,35.33,9.85,1,False
+221005,210805,San Martín,Tocache,Uchiza,NO GANA,NO GANA,NO GANA,18.58,38.39,10.45,0,False
+230101,220101,Tacna,Tacna,Tacna,NO GANA,NO GANA,NO GANA,9.8,20.64,5.27,0,False
+230102,220111,Tacna,Tacna,Alto de La Alianza,NO GANA,NO GANA,NO GANA,9.62,20.96,4.95,0,False
+230103,220102,Tacna,Tacna,Calana,NO GANA,NO GANA,NO GANA,6.62,18.26,3.34,0,False
+230104,220112,Tacna,Tacna,Ciudad Nueva,NO GANA,NO GANA,NO GANA,9.21,19.53,4.25,0,False
+230105,220104,Tacna,Tacna,Inclán,NO GANA,NO GANA,NO GANA,14.3,23.62,4.32,0,False
+230106,220107,Tacna,Tacna,Pachía,NO GANA,NO GANA,NO GANA,9.19,19.71,5.32,0,False
+230107,220108,Tacna,Tacna,Palca,NO GANA,NO GANA,NO GANA,10.76,20.04,4.43,0,False
+230108,220109,Tacna,Tacna,Pocollay,NO GANA,NO GANA,NO GANA,10.08,20.97,5.32,0,False
+230109,220110,Tacna,Tacna,Sama,NO GANA,NO GANA,NO GANA,16.1,27.58,6.62,0,False
+230110,220113,Tacna,Tacna,Coronel Gregorio Albarracín Lanchipa,NO GANA,NO GANA,NO GANA,10.75,21.71,4.59,0,False
+230111,220114,Tacna,Tacna,La Yarada Los Palos,,,NO GANA,,,4.42,0,False
+230201,220401,Tacna,Candarave,Candarave,NO GANA,NO GANA,NO GANA,12.75,20.5,4.83,0,False
+230202,220402,Tacna,Candarave,Cairani,NO GANA,NO GANA,NO GANA,15.65,35.1,1.62,0,False
+230203,220406,Tacna,Candarave,Camilaca,NO GANA,NO GANA,NO GANA,15.42,31.76,4.31,0,False
+230204,220403,Tacna,Candarave,Curibaya,NO GANA,NO GANA,NO GANA,7.69,24.79,1.88,0,False
+230205,220404,Tacna,Candarave,Huanuara,NO GANA,NO GANA,NO GANA,16.4,20.36,6.48,0,False
+230206,220405,Tacna,Candarave,Quilahuani,NO GANA,NO GANA,NO GANA,5.44,10.61,1.99,0,False
+230301,220301,Tacna,Jorge Basadre,Locumba,NO GANA,NO GANA,NO GANA,11.07,21.55,4.3,0,False
+230302,220303,Tacna,Jorge Basadre,Ilabaya,NO GANA,NO GANA,NO GANA,12.84,24.03,3.8,0,False
+230303,220302,Tacna,Jorge Basadre,Ite,NO GANA,NO GANA,NO GANA,8.62,22.5,4.58,0,False
+230401,220201,Tacna,Tarata,Tarata,NO GANA,NO GANA,NO GANA,14.94,21.75,2.49,0,False
+230402,220205,Tacna,Tarata,Héroes Albarracín,NO GANA,NO GANA,NO GANA,15.71,22.26,5.46,0,False
+230403,220206,Tacna,Tarata,Estique,NO GANA,NO GANA,NO GANA,8.64,22.73,5.23,0,False
+230404,220207,Tacna,Tarata,Estique-Pampa,NO GANA,NO GANA,NO GANA,12.22,25.29,3.63,0,False
+230405,220210,Tacna,Tarata,Sitajara,NO GANA,NO GANA,NO GANA,12.54,18.5,4.55,0,False
+230406,220211,Tacna,Tarata,Susapaya,NO GANA,NO GANA,NO GANA,12.68,20.05,3.77,0,False
+230407,220212,Tacna,Tarata,Tarucachi,NO GANA,NO GANA,NO GANA,10.98,18.98,5.58,0,False
+230408,220213,Tacna,Tarata,Ticaco,NO GANA,NO GANA,NO GANA,19.6,25.61,6.71,0,False
+240101,230101,Tumbes,Tumbes,Tumbes,NO GANA,GANA,GANA,26.09,58.01,29.79,2,False
+240102,230102,Tumbes,Tumbes,Corrales,NO GANA,GANA,GANA,26.17,58.18,32.3,2,False
+240103,230103,Tumbes,Tumbes,La Cruz,GANA,GANA,GANA,35.37,64.08,37.72,3,True
+240104,230104,Tumbes,Tumbes,Pampas de Hospital,GANA,GANA,GANA,46.34,69.85,46.46,3,True
+240105,230105,Tumbes,Tumbes,San Jacinto,NO GANA,GANA,GANA,31.91,66.78,35.64,2,False
+240106,230106,Tumbes,Tumbes,San Juan de La Virgen,NO GANA,GANA,GANA,27.07,62.99,38.19,2,False
+240201,230201,Tumbes,Contralmirante Villar,Zorritos,GANA,GANA,GANA,46.33,68.15,42.44,3,True
+240202,230202,Tumbes,Contralmirante Villar,Casitas,NO GANA,GANA,GANA,30.36,68.19,42.95,2,False
+240203,230203,Tumbes,Contralmirante Villar,Canoas de Punta Sal,GANA,GANA,GANA,45.44,77.95,52.44,3,True
+240301,230301,Tumbes,Zarumilla,Zarumilla,GANA,GANA,GANA,58.45,76.31,48.88,3,True
+240302,230304,Tumbes,Zarumilla,Aguas Verdes,GANA,GANA,GANA,66.23,82.04,55.47,3,True
+240303,230302,Tumbes,Zarumilla,Matapalo,GANA,GANA,NO GANA,39.02,62.21,22.37,2,False
+240304,230303,Tumbes,Zarumilla,Papayal,GANA,GANA,GANA,66.19,80.56,55.64,3,True
+250101,250101,Ucayali,Coronel Portillo,Callería,NO GANA,GANA,GANA,28.47,49.53,19.63,2,False
+250102,250104,Ucayali,Coronel Portillo,Campoverde,NO GANA,GANA,GANA,31.63,57.99,24.78,2,False
+250103,250105,Ucayali,Coronel Portillo,Iparia,NO GANA,GANA,NO GANA,22.8,39.52,16.01,1,False
+250104,250103,Ucayali,Coronel Portillo,Masisea,NO GANA,GANA,GANA,31.12,45.36,24.19,2,False
+250105,250102,Ucayali,Coronel Portillo,Yarinacocha,NO GANA,GANA,GANA,32.25,54.51,21.44,2,False
+250106,250106,Ucayali,Coronel Portillo,Nueva Requena,NO GANA,GANA,GANA,24.86,54.62,23.12,2,False
+250107,250107,Ucayali,Coronel Portillo,Manantay,NO GANA,GANA,GANA,33.86,58.57,26.37,2,False
+250201,250301,Ucayali,Atalaya,Raimondi,GANA,GANA,GANA,50.78,66.16,26.82,3,True
+250202,250304,Ucayali,Atalaya,Sepahua,GANA,GANA,GANA,51.11,75.76,38.49,3,True
+250203,250302,Ucayali,Atalaya,Tahuania,NO GANA,GANA,GANA,27.22,51.53,21.38,2,False
+250204,250303,Ucayali,Atalaya,Yurua,GANA,GANA,GANA,70.13,96.93,52.16,3,True
+250301,250201,Ucayali,Padre Abad,Padre Abad,NO GANA,NO GANA,NO GANA,22.56,38.22,13.21,0,False
+250302,250202,Ucayali,Padre Abad,Irazola,NO GANA,GANA,NO GANA,31.37,51.85,22.99,1,False
+250303,250203,Ucayali,Padre Abad,Curimana,NO GANA,GANA,NO GANA,27.96,47.23,18.11,1,False
+250304,250204,Ucayali,Padre Abad,Neshuya,,GANA,NO GANA,,56.17,20.7,1,False
+250305,250205,Ucayali,Padre Abad,Alexander Von Humboldt,,NO GANA,NO GANA,,41.27,13.61,0,False
+250401,250401,Ucayali,Purús,Purús,GANA,GANA,NO GANA,54.59,74.88,23.64,2,False

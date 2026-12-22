@@ -38,15 +38,19 @@ O abre `censosperu.Rproj` en RStudio y ejecuta los mismos scripts.
 
 **En línea:** https://censosperu.streamlit.app/
 
-Mapa interactivo del Perú con tres pestañas (2007, 2017 y 2025). La vista principal es por
-**departamento** (26 unidades: Lima Metropolitana va separada del resto de Lima y el Callao aparte),
-con **provincias** como nivel opcional (al elegir una provincia se lista el detalle de sus distritos). Al hacer clic en una unidad (o buscarla) el mapa se acerca a ella y se muestran sus
-indicadores frente al Perú. Incluye un ranking por departamento con Lima
-Metropolitana separada. Lee las tablas de `outputs/tables/` y los límites de `dashboard/data/`,
-así que no necesita las bases pesadas.
+Mapa interactivo del Perú con dos páginas:
 
-Los límites departamentales se generan con `dashboard/preparar_departamentos.py` (ver
-`data/raw/FUENTES.md`).
+- **Fuerza Popular** (principal): porcentaje de distritos donde Fuerza Popular fue la lista más
+  votada en la primera vuelta de 2011, 2016 y 2021, más una pestaña con los distritos donde ganó
+  en las tres. Datos: `outputs/tables/fp_resultados_distrital.csv`, generado con
+  `dashboard/preparar_fp.py` a partir de `data/reference/fp_resultados.xlsx` (ubigeo de RENIEC
+  convertido al del INEI).
+- **Censos**: indicadores comparables de los censos 2007, 2017 y 2025.
+
+Ambas se ven por **departamento** (26 unidades: Lima Metropolitana separada del resto de Lima y el
+Callao aparte) o por **provincia**; al elegir una unidad el mapa se acerca y se muestra el detalle
+de sus provincias o distritos. Los límites departamentales se generan con
+`dashboard/preparar_departamentos.py` (ver `data/raw/FUENTES.md`).
 
 ```bash
 pip install -r dashboard/requirements.txt
