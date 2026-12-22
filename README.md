@@ -1,7 +1,7 @@
 # Fuerza Popular en el Perú: primera vuelta 2011, 2016 y 2021
 
 Mapa interactivo de los resultados de **Fuerza Popular** por distrito en la primera vuelta
-presidencial de 2011, 2016 y 2021.
+presidencial de 2011, 2016 y 2021, y su cruce con los censos de población de 2007, 2017 y 2025.
 
 **En línea:** https://fuerzapopular-2011-2021.streamlit.app/
 
@@ -19,18 +19,26 @@ presidencial de 2011, 2016 y 2021.
 Los empates cuentan como no ganados y los distritos sin resultados en un año (porque aún no
 existían) no se cuentan.
 
+La página **Perfil censal** cruza esos resultados con los censos: compara, en cada elección, los
+distritos donde ganó con el resto (2011 con el censo 2007, 2016 con el de 2017 y 2021 con el de
+2025) y sigue en los tres censos a los distritos según cuántas veces ganó. Se puede resumir por
+personas (porcentaje sobre toda la población del grupo) o por distrito típico (mediana), y filtrar
+por departamento.
+
 ## Estructura
 
 ```
 dashboard/
   app.py                     Punto de entrada de Streamlit
-  fp.py                      Página de resultados de Fuerza Popular
+  fp.py                      Página «Mapa»: resultados de Fuerza Popular
+  perfil.py                  Página «Perfil censal»: cruce con los censos
   comun.py                   Funciones comunes (límites, encuadre del mapa, formato)
   preparar_fp.py             Genera la tabla de resultados con ubigeo del INEI
   preparar_departamentos.py  Genera los límites departamentales
   data/                      Límites de departamentos, provincias y distritos (GeoJSON)
 data/reference/              Archivo de resultados, equivalencia de ubigeos y nombres (ver FUENTES.md)
 outputs/tables/              fp_resultados_distrital.csv: resultados por distrito con ubigeo INEI
+                             censo_<año>_distrital.csv: indicadores de los censos 2007, 2017 y 2025
 ```
 
 ## Cómo ejecutarlo
