@@ -362,9 +362,7 @@ nivel = c_niv.segmented_control("Nivel", ["Departamentos", "Provincias", "Distri
 datos = cargar()
 with st.expander("Cómo leer este mapa"):
     st.markdown(NARRATIVA)
-    st.markdown("**Notas técnicas**")
-    for n in NOTAS:
-        st.markdown(f"- {n}")
+    st.markdown("**Notas técnicas**\n\n" + "\n".join(f"- {n}" for n in NOTAS))
 
 for pestana, tab in zip(st.tabs(ANIOS + [TRES]), ANIOS + [TRES]):
     with pestana:
